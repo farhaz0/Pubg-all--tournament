@@ -101,9 +101,9 @@ def contacts(text, links):
 class Refused(Exception): pass
 
 
-def get(url):
+def get(url, site='youtube.com'):
     with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=25) as r:
-        if 'youtube.com' not in r.geturl(): raise Refused(r.geturl()[:60])
+        if site not in r.geturl(): raise Refused(r.geturl()[:60])
         return r.read().decode('utf-8', 'replace')
 
 
@@ -171,6 +171,8 @@ def add(data, video, found, today):
         known['contacts'] = found['contacts'] + [{'label': 'YouTube: ' + handle, 'url': channel}]
         known['why'] = [f'Last seen streaming on {dt.date.fromisoformat(today):%-d %b %Y}', 'Nobody has checked whether winners are really paid, so ask past winners before you pay']
         known['seen'] = today
+    # An organiser added by hand already has its own line, and nobody wants to see the same tournament twice.
+    if not known['id'].startswith(AUTO) and any(e['org'] == known['id'] and not e['id'].startswith(AUTO) for e in data['events']): return
     way = (known['contacts'] or [{'url': channel}])[0]['url']
     note = f"Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\n{found['about']}"
     event = {'id': AUTO + handle, 'name': found['name'], 'org': known['id'], 'orgName': known['name'], 'regions': known['regions'], 'start': '', 'end': '', 'regEnd': '',
@@ -183,6 +185,37 @@ def prune(data, today):
     old = lambda x, days: x['id'].startswith(AUTO) and x.get('seen', today) < str(dt.date.fromisoformat(today) - dt.timedelta(days))
     data['events'] = [e for e in data['events'] if not old(e, KEEP_EVENT)]
     data['orgs'] = [o for o in data['orgs'] if not old(o, KEEP_ORG)]
+
+
+SSP = 'https://sspstatify.com/tournaments'
+
+
+def ssp(data, listed):
+    """SSP Statify shows open registrations of many South Asian organisers, with exact prizes, fees and free slots."""
+    data['events'] = [e for e in data['events'] if not e['id'].startswith('sspreg-')]
+    if not any(o['id'] == 'sspreg' for o in data['orgs']):
+        data['orgs'].append({'id': 'sspreg', 'name': 'SSP Statify open registrations', 'regions': ['Pakistan', 'Nepal', 'Bangladesh'], 'members': '',
+            'about': 'Tournament site where South Asian organisers open their registration. Each tournament is run by its own organiser, SSP only hosts the page.',
+            'contacts': [{'label': 'Open registrations', 'url': SSP}, {'label': 'WhatsApp: +92 317 7176144', 'url': 'https://wa.me/923177176144'}, {'label': 'Discord', 'url': 'https://discord.gg/t6Yg62F5xr'}],
+            'trust': 'SOME', 'why': ['Keeps public results, team pages and a list of banned teams', 'The organiser pays the prize, not SSP, so ask past winners of that organiser first'],
+            'logo': '', 'lang': 'ur', 'youtube': '', 'added': ''})
+    india = dt.timezone(dt.timedelta(hours=5.5))
+    for t in listed:
+        amount, fee = (float(re.sub(r'[^0-9.]', '', str(t.get(k) or '')) or 0) for k in ('prizepool', 'entry'))
+        if not t.get('canRegister') or amount < 10: continue
+        first, last, closes = (dt.datetime.fromtimestamp(t[k] / 1000, india) for k in ('startAt', 'finishAt', 'regClosesAt'))
+        # The site writes plain numbers. The currency is only certain when the split names it.
+        split = ' '.join((t.get('prizeDist') or '').split())
+        currency = next((c for c in ('NPR', 'BDT', 'INR') if c in split.upper()), 'PKR')
+        clock = lambda x: x.strftime('%-d %B, %-I:%M %p')
+        event = {'id': 'sspreg-' + t['id'], 'name': t['name'].strip().title() if t['name'].isupper() else t['name'].strip(), 'org': 'sspreg', 'orgName': t.get('organization') or 'SSP Statify',
+            'regions': ['Pakistan', 'Nepal', 'Bangladesh'], 'start': str(first.date()), 'end': str(last.date()), 'regEnd': str(closes.date()), 'ongoing': False, 'days': (last.date() - first.date()).days + 1,
+            'prize': {'a': amount, 'c': currency, 'k': 'total'}, 'prizeText': '', 'fee': {'a': 0 if t.get('feeFree') else fee, 'c': currency}, 'feeText': '' if t.get('feeFree') else 'per team',
+            'register': SSP, 'page': SSP, 'results': [], 'logo': '', 'stages': [], 'sched': None,
+            'about': f"Starts {clock(first)} Indian time. Registration closes {clock(closes)}. {t.get('slotsAvail')} of {t.get('totalSlots')} slots are free. Prizes: {split}. " + ('' if currency in split.upper() else f'The site does not name the currency, I took {currency}. ')
+                     + ('You need a team login on the site. ' if t.get('requireLogin') != 'none' else '') + 'Ask if a team from your country can join before you pay.'}
+        event['keep'] = [k for k in event if k != 'id']
+        data['events'].append(event)
 
 
 def main(count, start=None):
@@ -210,6 +243,8 @@ def main(count, start=None):
             time.sleep(5)
     except Refused as error: print('YouTube said no, stopping:', error)
     except OSError as error: print('stopping:', error)
+    try: ssp(data, json.loads(get('https://sspstatify.com/api/public/reg-tournaments-all', 'sspstatify.com')))
+    except (Refused, OSError, ValueError, KeyError, TypeError) as error: print('SSP could not be read:', error)
     prune(data, today)
     if searched: data['checked'] = now.strftime('%Y-%m-%dT%H:%MZ')
     with open('data.json', 'w', encoding='utf-8') as f: json.dump(data, f, ensure_ascii=False, indent=1)

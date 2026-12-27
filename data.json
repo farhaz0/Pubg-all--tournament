@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T21:26Z",
+ "checked": "2026-12-27T22:45Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -17553,10 +17553,10 @@
    "regions": [
     "Bangladesh"
    ],
-   "start": "",
-   "end": "",
+   "start": "2026-12-26",
+   "end": "2027-01-04",
    "regEnd": "",
-   "ongoing": true,
+   "ongoing": false,
    "days": 0,
    "prize": {
     "a": 100000,
@@ -17565,10 +17565,10 @@
    },
    "prizeText": "",
    "fee": null,
-   "feeText": "Not stated",
+   "feeText": "Slots already filled",
    "register": "https://www.facebook.com/profile.php?id=100063652597814",
    "page": "https://www.youtube.com/watch?v=eIGtdg67j9U",
-   "about": "Classic maps, TDM and WOW maps, open for all. Matches have already begun, so ask if a slot is left or when the next one opens.",
+   "about": "The quarter-finals were on 26 and 27 December, the semi-finals are on 29 and 30 December and the final starts on 2 January. Nobody new can join. Ask when the next one opens.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -18238,13 +18238,120 @@
    ]
   },
   {
-   "id": "auto-Maalooiy",
-   "name": "Смотрим и комментируем New Year's tournament Prize Pool: 26.000р",
-   "org": "murphy",
-   "orgName": "Murphy Brothers (Tajikistan)",
+   "id": "asiaplay-s1",
+   "name": "AsiaPlayLive Cup Season 1",
+   "org": "asiaplay",
+   "orgName": "AsiaPlayLive (Indonesia)",
    "regions": [
-    "Central Asia",
-    "Russia"
+    "Asia"
+   ],
+   "start": "2027-01-04",
+   "end": "2027-01-06",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 3,
+   "prize": {
+    "a": 5000000,
+    "c": "IDR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "IDR"
+   },
+   "feeText": "",
+   "register": "https://asiaplaylive.com/turnamen/asiaplaylive-cup-s1",
+   "page": "https://asiaplaylive.com/turnamen/asiaplaylive-cup-s1",
+   "about": "Online, three days. 74 of the 100 team slots were taken on 28 December, so register soon. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "gt2-s1",
+   "name": "GT2 Season 1, Series 1",
+   "org": "gt2",
+   "orgName": "GT2.GG (UAE)",
+   "regions": [
+    "Middle East"
+   ],
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 150,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://www.gt2.gg/schedule?date=2027-01-17&month=1&year=2027",
+   "page": "",
+   "about": "100 dollars for first and 50 for second. Up to 32 squads, 4 matches. Registration closes at 3:00 PM Indian time on the same day.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1800183600000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "cyberhero-squad",
+   "name": "CyberHero Weekend Premium Cup, squad",
+   "org": "cyberhero",
+   "orgName": "CyberHero",
+   "regions": [
+    "Russia",
+    "Central Asia"
    ],
    "start": "",
    "end": "",
@@ -18252,27 +18359,285 @@
    "ongoing": true,
    "days": 0,
    "prize": {
-    "a": 26000.0,
+    "a": 45000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "RUB"
+   },
+   "feeText": "",
+   "register": "https://cyberhero.t2.ru/cups",
+   "page": "",
+   "about": "One day, every Sunday in December. The January dates are not posted yet, and the organiser is Russian. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "17:00"
+    ],
+    "zone": "Europe/Moscow",
+    "on": "sun"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "cyberhero-duo",
+   "name": "CyberHero Weekend Cup, duo",
+   "org": "cyberhero",
+   "orgName": "CyberHero",
+   "regions": [
+    "Russia",
+    "Central Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 22500,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "RUB"
+   },
+   "feeText": "",
+   "register": "https://cyberhero.t2.ru/cups",
+   "page": "",
+   "about": "One day, every Saturday in December. The January dates are not posted yet, and the organiser is Russian. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "17:00"
+    ],
+    "zone": "Europe/Moscow",
+    "on": "sat"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "cyberhero-solo",
+   "name": "CyberHero Weekend Cup, solo",
+   "org": "cyberhero",
+   "orgName": "CyberHero",
+   "regions": [
+    "Russia",
+    "Central Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "RUB"
+   },
+   "feeText": "",
+   "register": "https://cyberhero.t2.ru/cups",
+   "page": "",
+   "about": "One day, every Saturday in December. The January dates are not posted yet, and the organiser is Russian. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "20:00"
+    ],
+    "zone": "Europe/Moscow",
+    "on": "sat"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "virtuocity-next",
+   "name": "Virtuocity Battleground",
+   "org": "virtuocity",
+   "orgName": "Virtuocity (Doha, Qatar)",
+   "regions": [
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 25000,
+    "c": "USD",
+    "k": "in the last one"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "mailto:info@virtuocitybattleground.com",
+   "page": "https://virtuocitybattleground.com",
+   "about": "The last one was in September 2026, so the next is probably later in 2027. Write to them to hear about it early.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "primex-mrynix",
+   "name": "PRIME X x MRYNIX final",
+   "org": "primex",
+   "orgName": "PRIME X",
+   "regions": [
+    "Russia",
+    "Europe",
+    "Central Asia"
+   ],
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 15000,
     "c": "RUB",
     "k": "total"
    },
    "prizeText": "",
    "fee": null,
-   "feeText": "Not stated",
-   "register": "https://t.me/RoninPM_pubg",
-   "page": "https://www.youtube.com/watch?v=UdL-OKZFgQY",
-   "about": "Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\nПривет! Я Артём и я комментатор в сфере киберспорта!\n------------------------------------------------------------------------------------------------------------ \n         New Year's tournament\n                        𝑭𝑰𝑵𝑨𝑳\n       𝑫𝐚𝐭𝐞: 𝟏𝟗-𝟐𝟎.𝟏𝟐 - 𝟏𝟖:𝟎𝟎\n ------------------------------------------------------------------------------------------------------------\n\n𝟏. 𝒇𝒓𝒆𝒆\n𝟐. 𝒇𝒓𝒆𝒆\n𝟑. 𝐃𝐄𝐌𝐍𝐈𝐆 𝐓𝐄𝐀𝐌\n𝟒. 𝟕𝐊𝐇𝐀𝐀𝐍 𝐓𝐄𝐀𝐌\n𝟓. 𝐗𝐎𝐏𝐀𝐌 𝐓𝐄𝐀𝐌\n𝟔. 𝐋𝐄𝐆𝐄𝐍𝐃 𝐓𝐄𝐀𝐌\n𝟕. 𝐖𝐎𝐋𝐅 𝐄𝐒𝐏𝐎𝐑𝐓𝐒\n𝟖. 𝐖𝐁𝐂 𝐓𝐄𝐀𝐌\n𝟗. 𝐕𝐈𝐏 | 𝐏𝐄𝐑𝐒𝐎𝐍\n𝟏𝟎. 𝐀𝐙𝐀\n𝟏𝟏. 𝐈𝐫𝐨𝐧𝐏𝐡𝐨𝐞𝐧𝐢𝐱\n𝟏𝟐. 𝐚𝐛𝐮 𝐭𝐞𝐚𝐦\n𝟏𝟑. 𝐋𝐆𝐍𝐃 𝐓𝐄𝐀𝐌\n𝟏𝟒. 𝐑𝐄𝐌𝐈𝐗\n𝟏𝟓. 𝐂𝐇𝐏𝐎𝐊𝐄𝐑 𝐓𝐄𝐀𝐌\n𝟏𝟔. 𝐕𝐈𝐏 | пчелки\n𝟏𝟕. 𝐃𝐒𝐓 \n𝟏𝟖. 𝐗𝐎𝐏𝐀𝐌 𝐠𝐢𝐫𝐥𝐬\n𝟏𝟗. 𝐗𝐎𝐏𝐀𝐌\n𝟐𝟎. 𝐌𝐈𝐃 𝐍𝐈𝐆𝐇𝐓\n𝟐𝟏. 𝐋𝐄𝐆𝐄𝐍𝐃 𝟐\n\nmaps RON | ERA | MIR | ERA | MIR\n\nPRIZEPOOL: 26.000₽\n▫️Top 1 — 12.000₽\n▫️Top 2 — 8.000₽\n▫️Top 3 — 6.000₽\n\n-----------------------------------------------\nДОНАТИК НА ЭКРАН, БЛАГОДАРНОСТЬ СТРИМЕРУ: https://www.donationalerts.com/r/maal...\n---------------------",
+   "feeText": "Not stated, ask on Telegram",
+   "register": "https://t.me/papillonochka",
+   "page": "",
+   "about": "The post does not name a time zone, so I took Moscow time. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
-   "seen": "2026-12-28"
+   "at": 1798581000000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
   },
   {
-   "id": "auto-KALAMBOOR",
-   "name": "MADBULLS, GOAT TEAM, ROYALL ESPORTS, DAGESTAN77 | DIAMONDS TOURNAMENT S4 | KALAMBOOR",
-   "org": "kalamboor",
-   "orgName": "KALAMBOOR",
+   "id": "limitless-finals",
+   "name": "LIMITLESS prize finals",
+   "org": "limitless",
+   "orgName": "LIMITLESS",
    "regions": [
     "Russia",
     "Europe",
@@ -18284,27 +18649,98 @@
    "ongoing": true,
    "days": 0,
    "prize": {
-    "a": 120.0,
+    "a": 120,
     "c": "USD",
-    "k": "total"
+    "k": "in the last one"
    },
    "prizeText": "",
-   "fee": null,
-   "feeText": "Not stated",
-   "register": "https://t.me/kalambooroff",
-   "page": "https://www.youtube.com/watch?v=zbAq7jqzz98",
-   "about": "Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\nGOAT TEAM\nROYALL ESPORTS\nMADBULLS\nTEAM AFGHANISTAN\nWORST GENERATION\nINTIM TEST\nQR 777\nBANTES\nVR ESPORTS\nFAMM FATALL\nMT TEAM\nZAGITOV TEAM\nDAGESTAN77\nROYAL GARRISON\nFREE TEAM\nSECRET WAY\nINTERTEAM 05\nBOARS GAMING\n\n💭 PRIZE POOL: 120$\n﻿🥇 Place - 60$\n﻿🥈 Place - 40$\n﻿🥉﻿﻿ Place - 20$\n\n\n📢 ПОЛЕЗЫНЕ ССЫЛКИ \n➤Оформить VIP подписку:    / @kalamboor  \n➤Донатик : https://donatepay.ru/don/kalamboor\n➤Донатик : https://donatello.to/KALAMBOOR\n➤Донатик :  https://www.donationalerts.com/r/kala...\n➤Мой телеграм: https://t.me/kalambooroff",
+   "fee": {
+    "a": 1.2,
+    "c": "USD"
+   },
+   "feeText": "for a slot in the 1/8 round",
+   "register": "https://t.me/ups_Lina",
+   "page": "",
+   "about": "Played several evenings a week. The next one is posted on the channel. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
-   "seen": "2026-12-28"
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   },
   {
-   "id": "auto-ammarop4488",
-   "name": "AMMAR OP × COMPIXA PUBG MOBILE GRAND FINALS | 3,000 PKR PRIZE POOL | LIVE SCRIMS | 2026",
-   "org": "ammarop",
-   "orgName": "Ammar Op scrims",
+   "id": "nxl-next",
+   "name": "NXL tournaments",
+   "org": "nxl",
+   "orgName": "NXL Entertainment (Sri Lanka)",
+   "regions": [
+    "Sri Lanka"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated, ask them",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://nxlentertainment.com",
+   "page": "",
+   "about": "Write to ask for the next PUBG Mobile event.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "compixa-next",
+   "name": "Compixa tournaments",
+   "org": "compixa",
+   "orgName": "Compixa",
    "regions": [
     "Pakistan"
    ],
@@ -18313,22 +18749,624 @@
    "regEnd": "",
    "ongoing": true,
    "days": 0,
+   "prize": null,
+   "prizeText": "Not stated, ask them",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://wa.me/447988563222",
+   "page": "",
+   "about": "",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "artistop-next",
+   "name": "Artist OP tournaments",
+   "org": "artistop",
+   "orgName": "Artist OP Esports",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated, see the website",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://artistopesports.com",
+   "page": "",
+   "about": "",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "arzeon-week",
+   "name": "ARZEON weekly tournament",
+   "org": "arzeon",
+   "orgName": "ARZEON",
+   "regions": [
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
    "prize": {
-    "a": 3000.0,
+    "a": 1000000,
+    "c": "IDR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 25000,
+    "c": "IDR"
+   },
+   "feeText": "per team",
+   "register": "https://wa.me/6281341411178",
+   "page": "",
+   "about": "Every week. Ask on WhatsApp for the day and time. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "sibujaya-26",
+   "name": "Sibu Jaya Showdown",
+   "org": "sibujaya",
+   "orgName": "Sibu Jaya Showdown (Malaysia)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 3000,
+    "c": "MYR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 30,
+    "c": "MYR"
+   },
+   "feeText": "",
+   "register": "https://gankerguild.com/",
+   "page": "",
+   "about": "Played in person in Sibu, Malaysia, so it only suits a team that is already there. New Malaysian events appear on the same site.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "piala-azh-27",
+   "name": "Piala Presiden AZH, PUBG Mobile open",
+   "org": "piala-azh",
+   "orgName": "Piala Presiden AZH (Malaysia)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "2027-01-09",
+   "end": "2027-01-24",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 6,
+   "prize": {
+    "a": 600000,
+    "c": "MYR",
+    "k": "for three games together"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Only for Malaysian citizens",
+   "register": "https://linktr.ee/PialaPresidenAZH",
+   "page": "https://klhype.com/kejohanan-esports-piala-presiden-azh-dilancar-tawar-hadiah-rm695500/",
+   "about": "Only Malaysian citizens aged 18 or more can play. Online round on 9 and 10 January, final in person from 21 to 24 January. Useful if you have a team or friends in Malaysia.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "zong-manhunt-3",
+   "name": "Zong Manhunt Series 3",
+   "org": "zongengage",
+   "orgName": "Zong Engage (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-02-01",
+   "regEnd": "2026-12-28",
+   "ongoing": false,
+   "days": 32,
+   "prize": {
+    "a": 1000000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "PKR"
+   },
+   "feeText": "",
+   "register": "https://www.zongengage.com.pk/tournaments/pubg-mobile-manhunt-series-3_2026_12_26",
+   "page": "",
+   "about": "Registration closes on the night of 28 December (12:25 AM on the 29th in India). One player in the squad needs a Zong Pakistan SIM. It runs for a month and more than a lakh people have signed up. The site also sells subscriptions, so do not press subscribe by mistake.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "umt-27",
+   "name": "UMT TechVerse PUBG Mobile LAN",
+   "org": "umt",
+   "orgName": "UMT TechVerse (Lahore)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 35000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 2500,
+    "c": "PKR"
+   },
+   "feeText": "per team",
+   "register": "https://umttechverse.com/competitions/pubg",
+   "page": "",
+   "about": "Played in person in Lahore. One page says 6 places are left, another says registration ended on 27 December, so write first.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "indus-smec-27",
+   "name": "SMEC 27 PUBG Mobile (Karachi)",
+   "org": "indus-smec",
+   "orgName": "Indus University SMEC (Karachi)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 30000,
     "c": "PKR",
     "k": "total"
    },
    "prizeText": "",
    "fee": null,
-   "feeText": "Not stated",
-   "register": "https://www.youtube.com/@ammarop4488",
-   "page": "https://www.youtube.com/watch?v=TnTIT9MP5Fg",
-   "about": "Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\n🏆 AMMAR OP × COMPIXA OFFICIAL PUBG MOBILE TOURNAMENT – LIVE STREAM!\n\nWelcome to the official live broadcast of the AMMAR OP × COMPIXA PUBG MOBILE TOURNAMENT with a total prize pool of 3,000 PKR!\n\nGet ready for intense squad battles, amazing sprays, clutch moments and competitive PUBG Mobile action!\n\n━━━━━━━━━━━━━━━━━━\n🏆 TOURNAMENT DETAILS\n━━━━━━━━━━━━━━━━━━\n\n💰 TOTAL PRIZE POOL: 3,000 PKR\n\n🔴 GROUP RED\n🕗 Match Starting Time: 8:00 PM\n🎮 Total Matches: 6\n\n🟢 GROUP GREEN\n🕥 Match Starting Time: 10:30 PM\n🎮 Total Matches: 6\n\n━━━━━━━━━━━━━━━━━━\n🗺️ MATCH MAP ROTATION\n━━━━━━━━━━━━━━━━━━\n\nMATCH 1 – RONDO \nMATCH 2 – ERANGEL\nMATCH 3 – ERANGEL\nMATCH 4 – ERANGEL\nMATCH 5– MIRAMAR\nMATCH 6– MIRAMAR\n\nBoth groups will play the same four-map rotation!\n\n━━━━━━━━━━━━━━━━━━\n🔥 LIVE STREAM FEATURES\n━━━━━━━━━━━━━━━━━━\n\n🎥 Professional Live Match Streaming\n🎮 Competitive PUBG Mobile Gameplay\n🔥 Live Squad Fights & Clutch",
+   "feeText": "Not stated, ask on WhatsApp",
+   "register": "https://wa.me/923052552519",
+   "page": "",
+   "about": "Played in person at Sir Syed University, Karachi.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
-   "seen": "2026-12-28"
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "helix-s1",
+   "name": "The Helix Season 1",
+   "org": "helix",
+   "orgName": "The Helix (Indonesia)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "2027-01-08",
+   "end": "2027-01-12",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 5,
+   "prize": {
+    "a": 10000000,
+    "c": "IDR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 30000,
+    "c": "IDR"
+   },
+   "feeText": "per team",
+   "register": "https://wa.me/6285921982891",
+   "page": "",
+   "about": "Qualifiers on 8 and 9 January. Invited teams join in the semi-final on 10 January and the final is on 11 and 12 January.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "nexus-27",
+   "name": "Nexus Esports Cup 2027",
+   "org": "nexus-np",
+   "orgName": "Nexus Esports Cup (Birgunj, Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 25000,
+    "c": "NPR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 2500,
+    "c": "NPR"
+   },
+   "feeText": "per team",
+   "register": "https://wa.me/9779820993599",
+   "page": "",
+   "about": "15,000 for the winner, 10,000 for second and a tablet for the MVP. The office is in Birgunj, close to the Indian border. Ask if it is played there or online.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "sspreg-mxfiik6h6h0a5",
+   "name": "Envy Showdown",
+   "org": "sspreg",
+   "orgName": "ENVY ESPORTS",
+   "regions": [
+    "Pakistan",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "regEnd": "2027-01-03",
+   "ongoing": false,
+   "days": 4,
+   "prize": {
+    "a": 10000.0,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 350.0,
+    "c": "PKR"
+   },
+   "feeText": "per team",
+   "register": "https://sspstatify.com/tournaments",
+   "page": "https://sspstatify.com/tournaments",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "about": "Starts 6 January, 12:00 PM Indian time. Registration closes 3 January, 5:30 AM. 20 of 32 slots are free. Prizes: 1st-PKR 5000 2nd - PKR 3000 3RD - PKR 2000. You need a team login on the site. Ask if a team from your country can join before you pay.",
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "about"
+   ]
+  },
+  {
+   "id": "sspreg-my5sfbcgwcw88",
+   "name": "Jok Esports Winter Tournament",
+   "org": "sspreg",
+   "orgName": "JOKESPORTS",
+   "regions": [
+    "Pakistan",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "regEnd": "2027-01-13",
+   "ongoing": false,
+   "days": 3,
+   "prize": {
+    "a": 6000.0,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 450.0,
+    "c": "PKR"
+   },
+   "feeText": "per team",
+   "register": "https://sspstatify.com/tournaments",
+   "page": "https://sspstatify.com/tournaments",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "about": "Starts 15 January, 8:30 PM Indian time. Registration closes 13 January, 12:30 AM. 31 of 32 slots are free. Prizes: 1st - 3000 2nd - 1500 3rd - 1000 4th - free slot TOP KILLS - 500. The site does not name the currency, I took PKR. Ask if a team from your country can join before you pay.",
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "about"
+   ]
   }
  ],
  "orgs": [
@@ -21047,11 +22085,20 @@
    "id": "cyberhero",
    "name": "CyberHero",
    "regions": [
+    "Russia",
     "Central Asia"
    ],
    "about": "Open cups for Russian-speaking countries, sponsored by Donatov.net. Teams get in through open qualifiers.",
    "members": "",
    "contacts": [
+    {
+     "label": "Weekly cups",
+     "url": "https://cyberhero.t2.ru/cups"
+    },
+    {
+     "label": "Telegram: cyberhero_pubg",
+     "url": "https://t.me/cyberhero_pubg"
+    },
     {
      "label": "Website: cyberhero.t2.ru",
      "url": "https://cyberhero.t2.ru/"
@@ -21064,6 +22111,7 @@
    "trust": "SOME",
    "why": [
     "2 finished cash tournaments with winners listed on Liquipedia",
+    "Run by the Russian phone company t2, but many users complain about it on Russian review sites",
     "I cannot see whether winners were actually paid, so ask past winners"
    ],
    "logo": "",
@@ -23874,6 +24922,488 @@
    "lang": "bn",
    "youtube": "MegalithPlays",
    "added": "2026-12-28"
+  },
+  {
+   "id": "asiaplay",
+   "name": "AsiaPlayLive (Indonesia)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Indonesian tournament site. Runs its cups together with Panboy Community.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: +62 815 4591 0291",
+     "url": "https://wa.me/6281545910291"
+    },
+    {
+     "label": "Tournament page",
+     "url": "https://asiaplaylive.com/turnamen/asiaplaylive-cup-s1"
+    },
+    {
+     "label": "Telegram group",
+     "url": "https://t.me/asiaplaylive"
+    },
+    {
+     "label": "Instagram: asiaplaylive_ofc",
+     "url": "https://www.instagram.com/asiaplaylive_ofc/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Has its own website that shows how many slots are taken, checked on 28 Dec 2026",
+    "This is its first cup, so it has no record yet",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "gt2",
+   "name": "GT2.GG (UAE)",
+   "regions": [
+    "Middle East"
+   ],
+   "about": "Tournament site from the UAE with a public schedule.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/V4SUyRvdeH"
+    },
+    {
+     "label": "Schedule",
+     "url": "https://www.gt2.gg/schedule?date=2027-01-17&month=1&year=2027"
+    },
+    {
+     "label": "Instagram: gt2website",
+     "url": "https://www.instagram.com/gt2website/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Has its own website with a schedule, checked on 28 Dec 2026",
+    "Has run several PUBG (PC) seasons. This is its first PUBG Mobile one",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "virtuocity",
+   "name": "Virtuocity (Doha, Qatar)",
+   "regions": [
+    "Middle East"
+   ],
+   "about": "Gaming centre in Doha with a big yearly PUBG Mobile tournament.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Email",
+     "url": "mailto:info@virtuocitybattleground.com"
+    },
+    {
+     "label": "Phone: +974 4042 0444",
+     "url": "tel:+97440420444"
+    },
+    {
+     "label": "Website",
+     "url": "https://virtuocitybattleground.com"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Known gaming centre with an office, a phone number and its own tournament site",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "limitless",
+   "name": "LIMITLESS",
+   "regions": [
+    "Russia",
+    "Europe",
+    "Central Asia"
+   ],
+   "about": "Clan with prize finals several times a week.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Slots: @ups_Lina",
+     "url": "https://t.me/ups_Lina"
+    },
+    {
+     "label": "Slots: @neMeow",
+     "url": "https://t.me/neMeow"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/Limitless_pubgm"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Posts the prize, the fee and who sells the slots on its public channel",
+    "Slots are sold by private message, so be careful",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "nxl",
+   "name": "NXL Entertainment (Sri Lanka)",
+   "regions": [
+    "Sri Lanka"
+   ],
+   "about": "Esports company from Sri Lanka that runs open tournaments.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Website",
+     "url": "https://nxlentertainment.com"
+    },
+    {
+     "label": "Instagram: nxl.events",
+     "url": "https://www.instagram.com/nxl.events/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Has its own website, checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "compixa",
+   "name": "Compixa",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Tournament site with cash events.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: +44 7988 563222",
+     "url": "https://wa.me/447988563222"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/compixa"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Has its own Discord and a WhatsApp number",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "artistop",
+   "name": "Artist OP Esports",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Pakistani streamer and organiser with its own site.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Website",
+     "url": "https://artistopesports.com"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Has its own website, checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "arzeon",
+   "name": "ARZEON",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Weekly paid tournament in Indonesia and Malaysia.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: +62 813 4141 1178",
+     "url": "https://wa.me/6281341411178"
+    },
+    {
+     "label": "WhatsApp: +60 13 464 2604",
+     "url": "https://wa.me/60134642604"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "States its fee and prize openly",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "sibujaya",
+   "name": "Sibu Jaya Showdown (Malaysia)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Local event in Sibu, Malaysia.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Ganker Guild, all Malaysian events",
+     "url": "https://gankerguild.com/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The poster is on the Malaysian site Ganker Guild",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "piala-azh",
+   "name": "Piala Presiden AZH (Malaysia)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "National esports cup in Malaysia with PUBG Mobile, Mobile Legends and eFootball.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: +60 11 1750 2543",
+     "url": "https://wa.me/601117502543"
+    },
+    {
+     "label": "Rules and registration",
+     "url": "https://linktr.ee/PialaPresidenAZH"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Launched by the Deputy Prime Minister of Malaysia and reported by the state broadcaster RTM",
+    "First time it is held, so there are no past winners to ask",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ms",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "zongengage",
+   "name": "Zong Engage (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Gaming site of the Pakistani phone company Zong.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Registration",
+     "url": "https://www.zongengage.com.pk/tournaments/pubg-mobile-manhunt-series-3_2026_12_26"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/tRpqU2kBss"
+    },
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/BlYji0gGUGp4Aq1Kmmbpvk"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a large phone company, third edition of this tournament",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "umt",
+   "name": "UMT TechVerse (Lahore)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Tech fest of a university in Lahore.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Registration",
+     "url": "https://umttechverse.com/competitions/pubg"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:techverse@umt.edu.pk"
+    },
+    {
+     "label": "Instagram: umt.techverse",
+     "url": "https://www.instagram.com/umt.techverse/"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a university, third edition",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "indus-smec",
+   "name": "Indus University SMEC (Karachi)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Student event with a PUBG Mobile tournament.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 0305 2552519",
+     "url": "https://wa.me/923052552519"
+    },
+    {
+     "label": "Instagram: indus_computing_event_society",
+     "url": "https://www.instagram.com/indus_computing_event_society/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Run by a university student society",
+    "Found only on Instagram, so call before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "helix",
+   "name": "The Helix (Indonesia)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "New Indonesian organiser, supported by Ren Events.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: +62 859 2198 2891",
+     "url": "https://wa.me/6285921982891"
+    },
+    {
+     "label": "Instagram: the_helix_official",
+     "url": "https://www.instagram.com/the_helix_official/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Found only on Instagram. Many Instagram organisers are fake, so talk to them and ask for past winners before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "nexus-np",
+   "name": "Nexus Esports Cup (Birgunj, Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Two-day cup by Nexus Education in Birgunj.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: +977 982 0993599",
+     "url": "https://wa.me/9779820993599"
+    },
+    {
+     "label": "Instagram: nexus.esport_cup",
+     "url": "https://www.instagram.com/nexus.esport_cup/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Has an office address on its poster: Birgunj Ghantaghar",
+    "Found only on Instagram. Many Instagram organisers are fake, so talk to them and ask for past winners before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "sspreg",
+   "name": "SSP Statify open registrations",
+   "regions": [
+    "Pakistan",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "members": "",
+   "about": "Tournament site where South Asian organisers open their registration. Each tournament is run by its own organiser, SSP only hosts the page.",
+   "contacts": [
+    {
+     "label": "Open registrations",
+     "url": "https://sspstatify.com/tournaments"
+    },
+    {
+     "label": "WhatsApp: +92 317 7176144",
+     "url": "https://wa.me/923177176144"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/t6Yg62F5xr"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Keeps public results, team pages and a list of banned teams",
+    "The organiser pays the prize, not SSP, so ask past winners of that organiser first"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": ""
   }
  ],
  "safety": [

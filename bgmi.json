@@ -1,0 +1,2035 @@
+{
+ "checked": "2026-12-27T22:43Z",
+ "events": [
+  {
+   "id": "bg-wiec-27",
+   "name": "WIEC BGMI championship (Welingkar, Mumbai)",
+   "org": "bg-welingkar",
+   "orgName": "WeSchool Welingkar, Webiz club",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-14",
+   "end": "2027-02-12",
+   "regEnd": "2027-01-14",
+   "ongoing": false,
+   "days": 11,
+   "prize": {
+    "a": 160000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "INR"
+   },
+   "feeText": "",
+   "register": "https://unstop.com/competitions/welingkar-institute-e-sports-championship-wiecbgmi-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-m-1849216",
+   "page": "",
+   "about": "1,00,000 rupees for the winner and 60,000 for second. Only for college students with a college ID, account level 45 or higher. Up to 128 teams. Online rounds are on 14 to 18 and 21 to 24 January. The final is on the campus in Mumbai, 10 to 12 February, so check the travel cost first.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-ojass-27",
+   "name": "OJASS 2027 BGMI",
+   "org": "bg-ojass",
+   "orgName": "OJASS, NIT Jamshedpur",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 40000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask before you join",
+   "register": "https://ojass27.org/events/bgmi",
+   "page": "",
+   "about": "Teams of four. Registration is open. The page does not state the date yet.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-alkemy-27",
+   "name": "ALKEMY 2027 BGMI",
+   "org": "bg-alkemy",
+   "orgName": "ALKEMY, BVDU DET Navi Mumbai",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-20",
+   "end": "2027-01-21",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 10000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 200,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://alkemy.org.in/events/bgmi",
+   "page": "",
+   "about": "80 squads. Qualifiers start at 2:30 PM. Needs a college ID. Part of it is played at the college in Navi Mumbai. The closing date is not stated.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-glitch-27",
+   "name": "Glitch Mob BGMI (Pune)",
+   "org": "bg-scit",
+   "orgName": "SCIT Pune (Graffiti fest)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "regEnd": "2027-01-08",
+   "ongoing": false,
+   "days": 2,
+   "prize": {
+    "a": 10000,
+    "c": "INR",
+    "k": "up to"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Paid entry, about 250 rupees. Check the page",
+   "register": "https://unstop.com/events/glitch-mob-bgmi-graffiti-27-symbiosis-center-for-information-technology-scit-pune-1846300",
+   "page": "",
+   "about": "Played at the college in Pune over two days. Prizes are worth up to 10,000 rupees in all.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-shinrai-1",
+   "name": "ShinRai Esports Season 1",
+   "org": "bg-shinrai",
+   "orgName": "ShinRai Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "regEnd": "2027-01-27",
+   "ongoing": false,
+   "days": 2,
+   "prize": {
+    "a": 9000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "INR"
+   },
+   "feeText": "",
+   "register": "https://shinraiesports.in",
+   "page": "",
+   "about": "32 squads, online, age 16 or more, 30 and 31 January. The poster says 15,000 rupees, but that is for two games. The BGMI part is 9,000.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-godsplan-daily",
+   "name": "Gods Plan daily scrims",
+   "org": "bg-godsplan",
+   "orgName": "Gods Plan Esports (Delhi)",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash scrims, amounts on the website",
+   "fee": null,
+   "feeText": "Paid, see the website",
+   "register": "https://godsplanesports.in",
+   "page": "",
+   "about": "Scrims every day. It also ran a 10,000 rupee showdown in December with a 199 rupee entry.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-pras-next",
+   "name": "Pras Esports tournaments",
+   "org": "bg-pras",
+   "orgName": "Pras Esports (Mumbai)",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prizes are listed for each tournament",
+   "fee": null,
+   "feeText": "See the website",
+   "register": "https://prasesports.in/tournaments",
+   "page": "",
+   "about": "Ask on WhatsApp which one opens next.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-rmc-10k",
+   "name": "RMC 10K Weekly War",
+   "org": "bg-rmc",
+   "orgName": "RMC Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 720,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://rmcesports.in/category/rmc-esports-weekly-war-championship",
+   "page": "https://rmcesports.in/category/rmc-esports-weekly-war-championship",
+   "about": "Session 7 had 8 of 10 slots free on 28 December. Room IDs come between 9:40 PM and 11:25 PM. See the site for the day.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-rmc-5k",
+   "name": "RMC 5K Weekly War",
+   "org": "bg-rmc",
+   "orgName": "RMC Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 5000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 399,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://rmcesports.in/category/rmc-esports-weekly-war-championship",
+   "page": "https://rmcesports.in/category/rmc-esports-weekly-war-championship",
+   "about": "Runs almost every week, four matches a night from about 9:40 PM. Slots fill fast, so check the site often.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-rmc-cu",
+   "name": "RMC x Chandigarh University 1 lakh LAN",
+   "org": "bg-rmc",
+   "orgName": "RMC Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-08",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 100000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Slots full: round 1 and the first quarter-finals are booked",
+   "register": "https://wa.me/918690017722",
+   "page": "https://rmcesports.in/category/rmc-chandigarh-university-chandigarh-bgmi-lan-event-tournament-100k",
+   "about": "The grand final is on 7 and 8 January at Chandigarh University. Instagram still says registration is open, but the site shows every round 1 slot as booked. Ask on WhatsApp if a slot becomes free.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-shera-open",
+   "name": "S&TPE BGMI Open",
+   "org": "bg-shera",
+   "orgName": "Shera Esports x Trigger Point Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-11",
+   "end": "2027-01-20",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 10,
+   "prize": {
+    "a": 25000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 50,
+    "c": "INR"
+   },
+   "feeText": "per team, free with a partner code",
+   "register": "https://sheraesports.com",
+   "page": "https://sheraesports.com",
+   "about": "Online. 128 teams expected, 5 stages, 16 teams in the final. The closing date is not stated.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-gaurang-27",
+   "name": "Gaurang Mobile Game Challenge, BGMI squad",
+   "org": "bg-gaurang",
+   "orgName": "Gaurang Festival (Kokrajhar, Assam)",
+   "regions": [
+    "India"
+   ],
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 8,
+   "prize": {
+    "a": 25000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 500,
+    "c": "INR"
+   },
+   "feeText": "per squad",
+   "register": "https://gaurangfestival.com",
+   "page": "",
+   "about": "Running now, until 3 January. Ask on WhatsApp which day the BGMI matches are and whether you must be there in person.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-clash-27",
+   "name": "Clash of Campus BGMI (Mehsana)",
+   "org": "bg-convergence",
+   "orgName": "Convergence, Ganpat University (Gujarat)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 39000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "from 100 rupees, check the full squad fee first",
+   "register": "https://convergence.uvpce.ac.in",
+   "page": "",
+   "about": "One day, 9 AM to 1 PM, played at the college. For college students.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-dhanak-27",
+   "name": "Dhanak 2027 BGMI Squad Showdown",
+   "org": "bg-iist",
+   "orgName": "Dhanak, IIST Thiruvananthapuram",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 20000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, see the event page",
+   "register": "https://www.dhanakiist.org/events/bgmi",
+   "page": "",
+   "about": "Played online, so you can join from anywhere. The date is not on the page yet.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-quad-27",
+   "name": "Quad Damage (Arenium 2027)",
+   "org": "bg-arenium",
+   "orgName": "Arenium, Presidency University Bengaluru",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 10000,
+    "c": "INR",
+    "k": "for BGMI and Valorant together"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 300,
+    "c": "INR"
+   },
+   "feeText": "per person",
+   "register": "https://www.arenium.me",
+   "page": "",
+   "about": "For college students, at the campus in Bengaluru. The page does not say how the prize is split between the two games.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-techelons-27",
+   "name": "Techelons BGMI LAN, Clutch and Conquer",
+   "org": "bg-techelons",
+   "orgName": "Techelons, PRPCEM Amravati",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 5000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 215,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://techelons.in",
+   "page": "",
+   "about": "32 teams. Online qualifier on 2 January and offline final on 3 January in Amravati.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-cgbugs-next",
+   "name": "CG Bugs BGMI tournament",
+   "org": "bg-cgbugs",
+   "orgName": "CG Bugs Esports (Sangamner)",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 44000,
+    "c": "INR",
+    "k": "in the last one"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "INR"
+   },
+   "feeText": "",
+   "register": "https://wa.me/918637707710",
+   "page": "https://cgbugsesports.com/register-bgmi/",
+   "about": "The last one is full, 204 of 204 teams. Ask when the next opens.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-esaka-w",
+   "name": "ESAKA Winter Mini Series",
+   "org": "bg-esaka",
+   "orgName": "Esport Association of Karbi Anglong",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-18",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 35000,
+    "c": "INR",
+    "k": "for three games together"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on WhatsApp",
+   "register": "https://wa.me/918761009040",
+   "page": "",
+   "about": "32 slots. Online qualifier on 16 January, LAN final on 18 January in Karbi Anglong, Assam.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-teamind-lan",
+   "name": "Team IND LAN Season 1 (Kolkata)",
+   "org": "bg-teamind",
+   "orgName": "Team IND (Kolkata)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 34500,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 2999,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://wa.me/917439146439",
+   "page": "",
+   "about": "20,000, 10,000 and 4,000 rupees for the top three and 500 for the MVP. 16 or 17 teams, 6 matches. The fee is high and I found no earlier event, so see the venue before you pay.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1800088200000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "bg-nextgen-ny",
+   "name": "NextGen New Year Clash",
+   "org": "bg-nextgen",
+   "orgName": "NextGen Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 1550,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 200,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://www.instagram.com/nextgen.esports_/",
+   "page": "",
+   "about": "Three matches at 2:20, 3:10 and 4:00 PM. Register before 31 December, 7 PM.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798879800000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "bg-nightduo-1",
+   "name": "The Night Duo tournament",
+   "org": "bg-nightduo",
+   "orgName": "The Night Duo",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": null,
+   "prizeText": "Prize is kept secret until the match",
+   "fee": {
+    "a": 0,
+    "c": "INR"
+   },
+   "feeText": "",
+   "register": "https://www.instagram.com/thenightduo_888/",
+   "page": "",
+   "about": "Only 8 squads. The form is in its Instagram bio.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798896600000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "bg-mmsa-ny",
+   "name": "MMSA New Year BGMI Battle",
+   "org": "bg-mmsa",
+   "orgName": "MMSA (Maharashtra medical students)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 6,
+   "prize": null,
+   "prizeText": "Prize not stated, ask before you pay",
+   "fee": {
+    "a": 250,
+    "c": "INR"
+   },
+   "feeText": "",
+   "register": "https://forms.gle/jXh5VNH9DKhhe6Cn9",
+   "page": "",
+   "about": "",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-rudraansh-27",
+   "name": "Rudraansh BGMI",
+   "org": "bg-rudraansh",
+   "orgName": "Rudraansh, DTSS College (Mumbai)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": null,
+   "prizeText": "Cash prizes, amount not stated",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.instagram.com/rudraansh_dtss/",
+   "page": "",
+   "about": "The registration link is in its Instagram bio.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-nnrg-27",
+   "name": "NNRG Tech Fest BGMI",
+   "org": "bg-nnrg",
+   "orgName": "NNRG Tech Fest (Hyderabad)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": null,
+   "prizeText": "Cash prizes for the top three, amount not stated",
+   "fee": {
+    "a": 400,
+    "c": "INR"
+   },
+   "feeText": "per squad",
+   "register": "https://nnrgtechfest.vercel.app",
+   "page": "",
+   "about": "One day, at the college.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-carnivalesque-27",
+   "name": "Carnivalesque 27 BGMI",
+   "org": "bg-carnivalesque",
+   "orgName": "Carnivalesque, St. Francis College (Bengaluru)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-02-25",
+   "end": "2027-02-26",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 5000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 500,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://www.stfranciscollege.edu.in",
+   "page": "",
+   "about": "At the campus in Koramangala, Bengaluru.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  }
+ ],
+ "orgs": [
+  {
+   "id": "bg-welingkar",
+   "name": "WeSchool Welingkar, Webiz club",
+   "regions": [
+    "India"
+   ],
+   "about": "Student club of a Mumbai business school. Runs a BGMI championship at its yearly fest.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Email: webiz@welingkar.org",
+     "url": "mailto:webiz@welingkar.org"
+    },
+    {
+     "label": "Registration page",
+     "url": "https://unstop.com/competitions/welingkar-institute-e-sports-championship-wiecbgmi-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-m-1849216"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a known college, on its Unstop page",
+    "Its own page was checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bg-ojass",
+   "name": "OJASS, NIT Jamshedpur",
+   "regions": [
+    "India"
+   ],
+   "about": "Yearly tech fest of NIT Jamshedpur.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Event page",
+     "url": "https://ojass27.org/events/bgmi"
+    },
+    {
+     "label": "Instagram: ojass.nitjsr",
+     "url": "https://www.instagram.com/ojass.nitjsr/"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a national college, on the fest's own website",
+    "Its own page was checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bg-alkemy",
+   "name": "ALKEMY, BVDU DET Navi Mumbai",
+   "regions": [
+    "India"
+   ],
+   "about": "Yearly college fest in Navi Mumbai.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 91374 59388",
+     "url": "https://wa.me/919137459388"
+    },
+    {
+     "label": "WhatsApp: 70584 58330",
+     "url": "https://wa.me/917058458330"
+    },
+    {
+     "label": "Event page",
+     "url": "https://alkemy.org.in/events/bgmi"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:alkemy.bvdudetnm@gmail.com"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a college, with four contact numbers on its page",
+    "Its own page was checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bg-scit",
+   "name": "SCIT Pune (Graffiti fest)",
+   "regions": [
+    "India"
+   ],
+   "about": "IT college of Symbiosis in Pune.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Email: Tirtharaj Mandal",
+     "url": "mailto:tirtharaj.mandal@associates.scit.edu"
+    },
+    {
+     "label": "Email: Garima Suneja",
+     "url": "mailto:garima.suneja@associates.scit.edu"
+    },
+    {
+     "label": "Registration page",
+     "url": "https://unstop.com/events/glitch-mob-bgmi-graffiti-27-symbiosis-center-for-information-technology-scit-pune-1846300"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a known college, on its Unstop page",
+    "Its own page was checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bg-shinrai",
+   "name": "ShinRai Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "New online organiser for BGMI and Mobile Legends.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/BXnjNkKV4"
+    },
+    {
+     "label": "Website: shinraiesports.in",
+     "url": "https://shinraiesports.in"
+    },
+    {
+     "label": "Instagram: shinraiesports",
+     "url": "https://www.instagram.com/shinraiesports/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Has its own website with a rule page",
+    "Its own page was checked on 28 Dec 2026",
+    "This is its first season, so it has no record yet",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bg-godsplan",
+   "name": "Gods Plan Esports (Delhi)",
+   "regions": [
+    "India"
+   ],
+   "about": "Paid scrims every day and small showdowns.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 77039 31141",
+     "url": "https://wa.me/917703931141"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/8GGUA645K"
+    },
+    {
+     "label": "Website",
+     "url": "https://godsplanesports.in"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its own page was checked on 28 Dec 2026",
+    "The countdown on its site did not look live",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bg-pras",
+   "name": "Pras Esports (Mumbai)",
+   "regions": [
+    "India"
+   ],
+   "about": "Tournaments listed on its own website.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 97660 11292",
+     "url": "https://wa.me/919766011292"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/ANWuPy9WvM"
+    },
+    {
+     "label": "Open tournaments",
+     "url": "https://prasesports.in/tournaments"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its own page was checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bg-rmc",
+   "name": "RMC Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "Large scrim and tournament site with online slot booking, points tables and a banned team list.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 86900 17722",
+     "url": "https://wa.me/918690017722"
+    },
+    {
+     "label": "Website: rmcesports.in",
+     "url": "https://rmcesports.in"
+    },
+    {
+     "label": "WhatsApp channel",
+     "url": "https://whatsapp.com/channel/0029VbAuyb0AO7RNxcGfUK1H"
+    },
+    {
+     "label": "Instagram: rmc_esports_in",
+     "url": "https://www.instagram.com/rmc_esports_in/"
+    },
+    {
+     "label": "YouTube: RMC.Esports",
+     "url": "https://www.youtube.com/@RMC.Esports"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Shows free slots, results and points for every match on its own site, checked on 28 Dec 2026",
+    "Runs a 1,00,000 rupee event with Chandigarh University",
+    "It says it has paid 6.8 lakh rupees so far. That is its own number, nobody else confirms it",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "RMC.Esports",
+   "added": ""
+  },
+  {
+   "id": "bg-shera",
+   "name": "Shera Esports x Trigger Point Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "Online organiser with its own tournament site.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp",
+     "url": "https://wa.me/message/YR5D4UTV7YG3I1"
+    },
+    {
+     "label": "Website: sheraesports.com",
+     "url": "https://sheraesports.com"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:sheraesportss@gmail.com"
+    },
+    {
+     "label": "Instagram: sheraesports",
+     "url": "https://www.instagram.com/sheraesports/"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Lists finished tournaments with the winning teams on its own site, for Valorant",
+    "Its own website was checked on 28 Dec 2026",
+    "This is its first big BGMI event",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-gaurang",
+   "name": "Gaurang Festival (Kokrajhar, Assam)",
+   "regions": [
+    "India"
+   ],
+   "about": "Eight-day festival near Kokrajhar with a mobile game contest.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 93872 65399",
+     "url": "https://wa.me/919387265399"
+    },
+    {
+     "label": "Website",
+     "url": "https://gaurangfestival.com"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:gaurangfestival@gmail.com"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Its own website was checked on 28 Dec 2026",
+    "The organiser is a registered company",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-convergence",
+   "name": "Convergence, Ganpat University (Gujarat)",
+   "regions": [
+    "India"
+   ],
+   "about": "Yearly national tech event of U.V. Patel College of Engineering, Mehsana.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Phone: 79849 61282",
+     "url": "https://wa.me/917984961282"
+    },
+    {
+     "label": "Phone: 96623 20451",
+     "url": "https://wa.me/919662320451"
+    },
+    {
+     "label": "Website",
+     "url": "https://convergence.uvpce.ac.in"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:convergence.uvpce@ganpatuniversity.ac.in"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a college. Its website did not open when I checked, so confirm the details first",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-iist",
+   "name": "Dhanak, IIST Thiruvananthapuram",
+   "regions": [
+    "India"
+   ],
+   "about": "Cultural fest of the national space institute.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Event page",
+     "url": "https://www.dhanakiist.org/events/bgmi"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:helpdesk.dhanak2027@gmail.com"
+    },
+    {
+     "label": "Instagram: dhanak.iist",
+     "url": "https://www.instagram.com/dhanak.iist/"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a government institute",
+    "Its own website was checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-arenium",
+   "name": "Arenium, Presidency University Bengaluru",
+   "regions": [
+    "India"
+   ],
+   "about": "Two-day tech fest for college students.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 87977 86686",
+     "url": "https://wa.me/918797786686"
+    },
+    {
+     "label": "WhatsApp: 96201 92249",
+     "url": "https://wa.me/919620192249"
+    },
+    {
+     "label": "Website: arenium.me",
+     "url": "https://www.arenium.me"
+    },
+    {
+     "label": "Instagram: arenium.official",
+     "url": "https://www.instagram.com/arenium.official/"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Its own website was checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-techelons",
+   "name": "Techelons, PRPCEM Amravati",
+   "regions": [
+    "India"
+   ],
+   "about": "Yearly tech fest of an engineering college.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Prof. Nichat: 82081 68187",
+     "url": "https://wa.me/918208168187"
+    },
+    {
+     "label": "Website",
+     "url": "https://techelons.in"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a college. Teachers are named as contacts",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-cgbugs",
+   "name": "CG Bugs Esports (Sangamner)",
+   "regions": [
+    "India"
+   ],
+   "about": "Free tournaments by a game and animation school.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 86377 07710",
+     "url": "https://wa.me/918637707710"
+    },
+    {
+     "label": "Website",
+     "url": "https://cgbugsesports.com"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Lists winners of its earlier tournaments on its own site",
+    "The last winner listed is from June 2025",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-esaka",
+   "name": "Esport Association of Karbi Anglong",
+   "regions": [
+    "India"
+   ],
+   "about": "Local esports association in Assam.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp, BGMI: 87610 09040",
+     "url": "https://wa.me/918761009040"
+    },
+    {
+     "label": "Instagram: esakaofficial",
+     "url": "https://www.instagram.com/esakaofficial/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Found only on Instagram. Many Instagram organisers are fake, so talk to them and ask for past winners before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-teamind",
+   "name": "Team IND (Kolkata)",
+   "regions": [
+    "India"
+   ],
+   "about": "LAN event in Dum Dum, Kolkata.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 74391 46439",
+     "url": "https://wa.me/917439146439"
+    },
+    {
+     "label": "Instagram: team.ind.bgmi",
+     "url": "https://www.instagram.com/team.ind.bgmi/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Found only on Instagram. Many Instagram organisers are fake, so talk to them and ask for past winners before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-nextgen",
+   "name": "NextGen Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "Small online organiser.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Instagram: nextgen.esports_",
+     "url": "https://www.instagram.com/nextgen.esports_/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Found only on Instagram. Many Instagram organisers are fake, so talk to them and ask for past winners before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-nightduo",
+   "name": "The Night Duo",
+   "regions": [
+    "India"
+   ],
+   "about": "Small community tournament.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Instagram: thenightduo_888",
+     "url": "https://www.instagram.com/thenightduo_888/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Found only on Instagram. Many Instagram organisers are fake, so talk to them and ask for past winners before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-mmsa",
+   "name": "MMSA (Maharashtra medical students)",
+   "regions": [
+    "India"
+   ],
+   "about": "Student association that runs a New Year tournament.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Registration form",
+     "url": "https://forms.gle/jXh5VNH9DKhhe6Cn9"
+    },
+    {
+     "label": "Instagram: maharashtra_msa",
+     "url": "https://www.instagram.com/maharashtra_msa/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Found only on Instagram. Many Instagram organisers are fake, so talk to them and ask for past winners before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-rudraansh",
+   "name": "Rudraansh, DTSS College (Mumbai)",
+   "regions": [
+    "India"
+   ],
+   "about": "College fest in Mumbai.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Instagram: rudraansh_dtss",
+     "url": "https://www.instagram.com/rudraansh_dtss/"
+    },
+    {
+     "label": "Instagram: dtss_college",
+     "url": "https://www.instagram.com/dtss_college/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Run by a college",
+    "Found only on Instagram, so ask the college before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-nnrg",
+   "name": "NNRG Tech Fest (Hyderabad)",
+   "regions": [
+    "India"
+   ],
+   "about": "College tech fest in Hyderabad.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Mr. G. Newton: 88015 68884",
+     "url": "https://wa.me/918801568884"
+    },
+    {
+     "label": "Website",
+     "url": "https://nnrgtechfest.vercel.app"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a college. Teachers are named as contacts",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-carnivalesque",
+   "name": "Carnivalesque, St. Francis College (Bengaluru)",
+   "regions": [
+    "India"
+   ],
+   "about": "College fest, sixth edition.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 94492 60409",
+     "url": "https://wa.me/919449260409"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:info@stfranciscollege.edu.in"
+    },
+    {
+     "label": "Website",
+     "url": "https://www.stfranciscollege.edu.in"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a college, with earlier editions reported in the news",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  }
+ ]
+}
