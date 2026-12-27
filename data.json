@@ -17493,6 +17493,454 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "vavk-ascension",
+   "name": "VAVK Rising Ascension",
+   "org": "vavk",
+   "orgName": "VAVK Esports / PMMCB",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 100000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not announced yet",
+   "register": "https://www.facebook.com/gaming/PMMCBorg",
+   "page": "https://www.youtube.com/watch?v=4NJnWsXg3Uo",
+   "about": "Coming soon. Dates and registration are not out yet, so message them now and ask for a slot. Ask if teams from India can join.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "cmf-starhunt",
+   "name": "CMF Star Hunt",
+   "org": "cmf",
+   "orgName": "CMF Esports (Bangladesh)",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 100000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.facebook.com/profile.php?id=100063652597814",
+   "page": "https://www.youtube.com/watch?v=eIGtdg67j9U",
+   "about": "Classic maps, TDM and WOW maps, open for all. Matches have already begun, so ask if a slot is left or when the next one opens.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "a1rg-next",
+   "name": "A1RG Community Stars, next season",
+   "org": "rgesports",
+   "orgName": "RG Esports (Bangladesh)",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 170000,
+    "c": "BDT",
+    "k": "in the last one, as reported"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/cX8gDrSGME",
+   "page": "https://www.youtube.com/@RGEsportsINC",
+   "about": "The last season finished around 19 Dec 2026. Join the Discord to hear when registration opens again.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "zclub-next",
+   "name": "Z Club Proving Grounds, next stage",
+   "org": "zclub",
+   "orgName": "Z Club Proving Grounds",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated, ask first",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.instagram.com/arifshikderyt/",
+   "page": "https://www.youtube.com/@ArifShikderYT",
+   "about": "Stage 3 is in its grand final now. A new stage came about a month after the last one, so ask when stage 4 opens.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "fsorg-next",
+   "name": "FS Esports tournaments",
+   "org": "fsorg",
+   "orgName": "FS Esports Org (Furious Strikers)",
+   "regions": [
+    "Bangladesh",
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prize not stated, ask on Discord",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.com/servers/fs-esports-org-787465490141282366",
+   "page": "",
+   "about": "Dates are posted inside the server. English and Bangla are both fine there.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "gbarena-weekly",
+   "name": "GBarena solo Erangel, every Saturday",
+   "org": "gbarena",
+   "orgName": "GBarena (Arab countries)",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prize not shown, ask on Discord",
+   "fee": null,
+   "feeText": "Not shown",
+   "register": "https://www.gbarena.com/tournaments/s5nVXbXfWiTP/summary",
+   "page": "https://www.gbarena.com/tournaments/s5nVXbXfWiTP/summary",
+   "about": "Solo, TPP, phone only, Europe server. Join on the site, then confirm in the last 60 minutes before the start or you lose the slot. Dated until 30 January 2027. The page names no blocked countries.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "18:00"
+    ],
+    "zone": "UTC",
+    "on": "sat"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "faryal-rooms",
+   "name": "SM Faryal UC and cash rooms",
+   "org": "sm-faryal",
+   "orgName": "SM Faryal",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "UC and cash, amount not stated",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://whatsapp.com/channel/0029Vb91NGrJkK70y9Xwpa2l",
+   "page": "https://www.youtube.com/@SM_FARYAL",
+   "about": "Rooms open during the live stream, with the room number and password on the screen.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "ar-scrims-wa-ev",
+   "name": "Arabic scrims and rooms on WhatsApp",
+   "org": "ar-scrims-wa",
+   "orgName": "Arabic WhatsApp groups for scrims and rooms",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated, ask in the group",
+   "fee": null,
+   "feeText": "Not stated, never pay first",
+   "register": "https://addwats.com/groups/games/%D8%B3%D9%83%D8%B1%D9%8A%D9%85%D8%A7%D8%AA-%D8%A8%D8%A8%D8%AC%D9%8A-pubgmobile-scrims--76665",
+   "page": "",
+   "about": "Open the page, press the green Join button, then ask in the group for paid scrims.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "mr-stars-next",
+   "name": "MR Community Stars, season 2",
+   "org": "mrorg",
+   "orgName": "MR Organization",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 100000,
+    "c": "BDT",
+    "k": "in season 1"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://facebook.com/profile.php?id=61576880284245",
+   "page": "https://www.youtube.com/@mrorganization-w6t",
+   "about": "Season 1 ended with streamed finals in November 2026. Season 2 has no date yet, so ask on Facebook.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -20273,12 +20721,16 @@
    "regions": [
     "Bangladesh"
    ],
-   "about": "",
+   "about": "Bangladeshi organiser of Community Stars and Survival Showdown.",
    "members": "",
    "contacts": [
     {
      "label": "Facebook page",
      "url": "https://facebook.com/profile.php?id=61576880284245"
+    },
+    {
+     "label": "YouTube: mrorganization-w6t",
+     "url": "https://www.youtube.com/@mrorganization-w6t"
     }
    ],
    "trust": "SOME",
@@ -20287,7 +20739,8 @@
     "I cannot see whether winners were actually paid, so ask past winners"
    ],
    "logo": "",
-   "lang": "bn"
+   "lang": "bn",
+   "youtube": "mrorganization-w6t"
   },
   {
    "id": "aobs",
@@ -22593,6 +23046,262 @@
    "logo": "",
    "lang": "ur",
    "youtube": "FsSkylaYT",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "vavk",
+   "name": "VAVK Esports / PMMCB",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Bangladeshi team with a 100,000 taka tournament, run together with PMMCB.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Announced the tournament on YouTube around 20 Dec 2026",
+    "This is a new event, so there are no past winners to ask yet",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Facebook: PMMCBorg",
+     "url": "https://www.facebook.com/gaming/PMMCBorg"
+    },
+    {
+     "label": "Instagram: pmmcborg",
+     "url": "https://www.instagram.com/pmmcborg/"
+    },
+    {
+     "label": "YouTube: pmmcb-org",
+     "url": "https://www.youtube.com/@pmmcb-org"
+    }
+   ],
+   "logo": "",
+   "lang": "bn",
+   "youtube": "pmmcb-org",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "cmf",
+   "name": "CMF Esports (Bangladesh)",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Known Bangladeshi team that also runs open tournaments for new players.",
+   "members": "",
+   "trust": "SOME",
+   "why": [
+    "Its NextWave Series paid pool was 50,000 taka in March 2026, with the grand final streamed",
+    "Star Hunt was announced in December 2026 and a player streamed matches from it on 26 Dec",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Facebook page",
+     "url": "https://www.facebook.com/profile.php?id=100063652597814"
+    },
+    {
+     "label": "YouTube: cmfofficialgaming",
+     "url": "https://www.youtube.com/@cmfofficialgaming"
+    }
+   ],
+   "logo": "",
+   "lang": "bn",
+   "youtube": "cmfofficialgaming",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "rgesports",
+   "name": "RG Esports (Bangladesh)",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Organiser and streamer of A1RG Community Stars, with 16 teams in the grand final.",
+   "members": "3,015 Discord members",
+   "trust": "SOME",
+   "why": [
+    "Streamed the whole grand final in December 2026",
+    "Its Discord invite worked on 28 Dec 2026",
+    "The 170,000 taka prize comes from another channel, not from RG itself",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/cX8gDrSGME"
+    },
+    {
+     "label": "Facebook: rgesportsbd",
+     "url": "https://www.facebook.com/rgesportsbd"
+    },
+    {
+     "label": "YouTube: RGEsportsINC",
+     "url": "https://www.youtube.com/@RGEsportsINC"
+    }
+   ],
+   "logo": "",
+   "lang": "bn",
+   "youtube": "RGEsportsINC",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "zclub",
+   "name": "Z Club Proving Grounds",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Bangladeshi series with several stages, shown by the caster Arif Shikder.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Stage 3 grand final was live on 27 Dec 2026, and another final about a month earlier",
+    "I found no direct contact for Z Club, so ask the caster",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Instagram: arifshikderyt",
+     "url": "https://www.instagram.com/arifshikderyt/"
+    },
+    {
+     "label": "Facebook: ArifShikdarYT",
+     "url": "https://www.facebook.com/ArifShikdarYT"
+    },
+    {
+     "label": "YouTube: ArifShikderYT",
+     "url": "https://www.youtube.com/@ArifShikderYT"
+    }
+   ],
+   "logo": "",
+   "lang": "bn",
+   "youtube": "ArifShikderYT",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "fsorg",
+   "name": "FS Esports Org (Furious Strikers)",
+   "regions": [
+    "Bangladesh",
+    "Asia"
+   ],
+   "about": "Bangladeshi community that hosts PUBG Mobile tournaments with prizes. Players from other countries are welcome.",
+   "members": "4,715 Discord members",
+   "trust": "UNPROVEN",
+   "why": [
+    "Running since December 2020",
+    "I could not see dates or prizes from outside the server",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord page, press Join",
+     "url": "https://discord.com/servers/fs-esports-org-787465490141282366"
+    }
+   ],
+   "logo": "",
+   "lang": "bn",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "gbarena",
+   "name": "GBarena (Arab countries)",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "about": "Arabic tournament site with a solo PUBG Mobile match every Saturday.",
+   "members": "9,328 Discord members",
+   "trust": "SOME",
+   "why": [
+    "Has listed more than 3,300 tournaments in many games",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Tournament site",
+     "url": "https://www.gbarena.com/en/tournaments"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/gbarena-291637954290384896"
+    }
+   ],
+   "logo": "",
+   "lang": "ar",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "sm-faryal",
+   "name": "SM Faryal",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Streamer with custom rooms that pay UC and cash.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Last streamed around 19 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "WhatsApp channel",
+     "url": "https://whatsapp.com/channel/0029Vb91NGrJkK70y9Xwpa2l"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/kZbmakv3Jk"
+    },
+    {
+     "label": "Instagram: smfaryal",
+     "url": "https://www.instagram.com/smfaryal/"
+    },
+    {
+     "label": "YouTube: SM_FARYAL",
+     "url": "https://www.youtube.com/@SM_FARYAL"
+    }
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "SM_FARYAL",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "ar-scrims-wa",
+   "name": "Arabic WhatsApp groups for scrims and rooms",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "about": "Three Arabic WhatsApp groups for PUBG Mobile scrims and custom rooms, from a public directory.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "The directory says the scrims and rooms links worked in December 2026, but I could not open the groups myself",
+    "I do not know who runs them or whether any match pays",
+    "Never pay for UC or accounts in these groups",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "WhatsApp group: PUBG Mobile scrims",
+     "url": "https://addwats.com/groups/games/%D8%B3%D9%83%D8%B1%D9%8A%D9%85%D8%A7%D8%AA-%D8%A8%D8%A8%D8%AC%D9%8A-pubgmobile-scrims--76665"
+    },
+    {
+     "label": "WhatsApp group: PUBG rooms",
+     "url": "https://addwats.com/groups/games/%D8%B1%D9%88%D9%85%D8%A7%D8%AA-%D8%A8%D8%A8%D8%AC%D9%8A--35929"
+    },
+    {
+     "label": "WhatsApp group: a room every day",
+     "url": "https://addwats.com/groups/games/%D9%83%D9%84-%D9%8A%D9%88%D9%85-%D8%B1%D9%88%D9%88%D9%85-%D8%A8%D8%A8%D8%AC%D9%8A--86504"
+    }
+   ],
+   "logo": "",
+   "lang": "ar",
+   "youtube": "",
    "added": "2026-12-28"
   }
  ],
