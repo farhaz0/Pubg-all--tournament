@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T19:23Z",
+ "checked": "2026-12-27T20:21Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -424,20 +424,7 @@
    "register": "https://discord.gg/BNBNtZHq5Q",
    "page": "https://pubgm.eu/tournaments/rks-x-bh-event-500~h02qgvnyps02ipc8s24o8wyb",
    "about": "RKS x BH Event 500$, a PUBG MOBILE community tournament by RKS Organisation together with Brotherhood Esports 3.0 (BH), with a $500 prize pool. December 14th to 20th, all times CET.\n\nEntry: €20 per team, paid in UC, via PayPal or Binance. Join the RKS Discord to take part.\n\nLive: Kick RKSFERI\n\nSemi Final Qualification Four groups, A to D. Every group plays two days with 3 matches each. The top 4 go straight to the Grand Final, the top 16 go to the Knockout.\n\nDecember 14th: Groups A + B at 20:00, Groups C + D at 22:00\nDecember 16th: Groups A + C at 20:00, Groups B + D at 22:00\n\nKnockout Final Qualification\n\nDecember 17th: 4 matches at 20:00. The top 6 go to the Grand Final.\n\nGrand Final Three days with 4 matches each, every day at 20:00.\n\nDay 1: December 18th\nDay 2: December 19th\nDay 3: December 20th\n\nScoring: 1 point per kill. Placement 10, 6, 5, 4, 3, 2, 1, 1 for places 1 to 8, nothing below. Ties go to chicken dinners, then placement points, then kill points, then the place in the last match.\n\nPrizes: 1st $300, 2nd $150, 3rd $50\n\nCommunity: Discord",
-   "results": [
-    {
-     "team": "BH Legends",
-     "prize": "300 USD"
-    },
-    {
-     "team": "Infinit Team",
-     "prize": "150 USD"
-    },
-    {
-     "team": "StarSoliders",
-     "prize": "50 USD"
-    }
-   ],
+   "results": [],
    "logo": "https://api.euroelite.online/uploads/large_628_A34_F6_4_F68_4076_9854_DFFE_5_D4_FC_042_1_964884d556.png",
    "stages": [
     {
@@ -457,10 +444,10 @@
     "Europe"
    ],
    "start": "2026-06-21",
-   "end": "2026-12-20",
+   "end": "2026-12-27",
    "regEnd": "",
    "ongoing": true,
-   "days": 183,
+   "days": 190,
    "prize": null,
    "fee": null,
    "register": "https://discord.gg/euroelite",
@@ -468,15 +455,15 @@
    "about": "🏆 EuroElite Sunday Scrims – Every Sunday @20:00 CET\n\nThe most active training scrims in WEU.\n\n✅ Streamed live on TikTok ✅ Lobbies stay full – we refill empty slots with TikTok players between matches ✅ Better practice, more realistic endgames ✅ Your best plays can end up as clips & highlights\n\nJoin on time with your full squad to secure your slot.\n\nPlay fair. Have fun. ❤️",
    "results": [
     {
-     "team": "HEAT E-SPORTS",
+     "team": "EVOLUTION ESPORT",
      "prize": ""
     },
     {
-     "team": "SL ESPORT",
+     "team": "AWA ESPORTS EU",
      "prize": ""
     },
     {
-     "team": "SHADOW FIGHT",
+     "team": "AIVA Blackout",
      "prize": ""
     }
    ],
@@ -591,6 +578,11 @@
      "d": "2026-12-20",
      "e": "2026-12-20",
      "n": "Sunday Scrims #22"
+    },
+    {
+     "d": "2026-12-27",
+     "e": "2026-12-27",
+     "n": "Sunday Scrims #23"
     }
    ],
    "sched": {
