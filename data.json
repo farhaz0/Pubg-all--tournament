@@ -17941,6 +17941,301 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "esporthub-next",
+   "name": "Esport Hub leagues, next season",
+   "org": "esporthub",
+   "orgName": "Esport Hub Official",
+   "regions": [
+    "Nepal",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 30000,
+    "c": "NPR",
+    "k": "in an earlier season"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/dWPSZcwvf6",
+   "page": "https://www.youtube.com/@esporthubofficial",
+   "about": "The Underdogs League had 30,000 rupees and the Westminster Showdown 100,000 rupees. No new date yet, so join the Discord and ask.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "stormedge-next",
+   "name": "Stormedge tournaments",
+   "org": "stormedge",
+   "orgName": "Stormedge",
+   "regions": [
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 125,
+    "c": "EUR",
+    "k": "at least"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/KDTPNdh2gn",
+   "page": "",
+   "about": "No date is public. Ask on Discord when the next one opens and if players from India can join on the Europe server.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "lastsurvivor-monthly",
+   "name": "The Last Survivor monthly event",
+   "org": "lastsurvivor",
+   "orgName": "The Last Survivor",
+   "regions": [
+    "Worldwide"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prize not stated, ask on Discord",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/meow-esports-1259810659277865071",
+   "page": "",
+   "about": "One event a month. The dates are inside the server.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "vyqirion-next",
+   "name": "Vyqirion Frostline Grand Arena",
+   "org": "vyqirion",
+   "orgName": "Vyqirion Esports",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 25000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.youtube.com/@VYQIRIONESPORTS",
+   "page": "https://www.youtube.com/watch?v=rLvV3FWomZg",
+   "about": "Season 1 is in its last rounds. Ask in the comments when season 2 opens.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "ptk-next",
+   "name": "PTK Africa tournaments",
+   "org": "ptk",
+   "orgName": "PTK Africa (Kenya)",
+   "regions": [
+    "Africa"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prize not stated, ask first",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.instagram.com/pubgtournaments_africa",
+   "page": "https://www.youtube.com/@ptk_africa",
+   "about": "Runs regular qualifiers and finals for Africa. Ask if players from India can join.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "dbpro-weekend",
+   "name": "DB Super Weekend, next season",
+   "org": "dbpro",
+   "orgName": "DB Pro Scrims (Dorbesh Bahini)",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated, normal scrims pay only $5",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/u8Y5f6cvzg",
+   "page": "https://www.youtube.com/@MegalithPlays",
+   "about": "The small scrims pay $5, which is below your limit. Super Weekend is the bigger one, so ask for its prize.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -23302,6 +23597,189 @@
    "logo": "",
    "lang": "ar",
    "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "esporthub",
+   "name": "Esport Hub Official",
+   "regions": [
+    "Nepal",
+    "Middle East"
+   ],
+   "about": "Nepali organiser of the Pro League, the 30K Underdogs League and the Westminster Showdown. It also works in the Middle East server now.",
+   "members": "1,167 Discord members",
+   "trust": "SOME",
+   "why": [
+    "Partner of the Westminster Showdown at a college in June 2026, 100,000 rupee pool, where the college named the winners",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/dWPSZcwvf6"
+    },
+    {
+     "label": "Instagram: esporthubofficial",
+     "url": "https://www.instagram.com/esporthubofficial"
+    },
+    {
+     "label": "Facebook: EsportHubOfficial",
+     "url": "https://www.facebook.com/EsportHubOfficial"
+    },
+    {
+     "label": "YouTube: esporthubofficial",
+     "url": "https://www.youtube.com/@esporthubofficial"
+    }
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "esporthubofficial",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "stormedge",
+   "name": "Stormedge",
+   "regions": [
+    "Europe"
+   ],
+   "about": "PUBG Mobile team that runs scrims and tournaments with at least 125 euros.",
+   "members": "423 Discord members",
+   "trust": "UNPROVEN",
+   "why": [
+    "Says its tournaments pay at least €125",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/KDTPNdh2gn"
+    },
+    {
+     "label": "Instagram: stormedgesports",
+     "url": "https://www.instagram.com/stormedgesports"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "lastsurvivor",
+   "name": "The Last Survivor",
+   "regions": [
+    "Worldwide"
+   ],
+   "about": "Discord server with PUBG Mobile events every month.",
+   "members": "6,886 Discord members",
+   "trust": "UNPROVEN",
+   "why": [
+    "Running since July 2024",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/meow-esports-1259810659277865071"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "vyqirion",
+   "name": "Vyqirion Esports",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Bangladeshi organiser of the Frostline Grand Arena.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Streamed the pre-finals with 25,000 taka on 20 Dec 2026",
+    "I found no contact except its YouTube channel",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "YouTube: VYQIRIONESPORTS",
+     "url": "https://www.youtube.com/@VYQIRIONESPORTS"
+    }
+   ],
+   "logo": "",
+   "lang": "bn",
+   "youtube": "VYQIRIONESPORTS",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "ptk",
+   "name": "PTK Africa (Kenya)",
+   "regions": [
+    "Africa"
+   ],
+   "about": "Kenyan community with tournaments like the African Clash of Champions.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Streamed the African Clash of Champions 2026 finals and its end of year qualifiers on 22 Dec 2026",
+    "Its Discord link has expired, so write on Instagram",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Instagram: pubgtournaments_africa",
+     "url": "https://www.instagram.com/pubgtournaments_africa"
+    },
+    {
+     "label": "Instagram: ptk_africa",
+     "url": "https://www.instagram.com/ptk_africa"
+    },
+    {
+     "label": "YouTube: ptk_africa",
+     "url": "https://www.youtube.com/@ptk_africa"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "ptk_africa",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "dbpro",
+   "name": "DB Pro Scrims (Dorbesh Bahini)",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Bangladeshi Discord with scrims for about 20 teams and the Super Weekend series.",
+   "members": "3,426 Discord members",
+   "trust": "UNPROVEN",
+   "why": [
+    "Streamed season 7 of Super Weekend",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/u8Y5f6cvzg"
+    },
+    {
+     "label": "Facebook: Dorbesh.Plays",
+     "url": "https://www.facebook.com/Dorbesh.Plays"
+    },
+    {
+     "label": "YouTube: MegalithPlays",
+     "url": "https://www.youtube.com/@MegalithPlays"
+    }
+   ],
+   "logo": "",
+   "lang": "bn",
+   "youtube": "MegalithPlays",
    "added": "2026-12-28"
   }
  ],
