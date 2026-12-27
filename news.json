@@ -1,5 +1,23 @@
 [
  {
+  "id": "cyberhero-fix",
+  "date": "2026-12-28",
+  "title": "Correction: CyberHero pays free players less",
+  "text": "I opened its cup pages. In squad and duo a free account wins half of the advertised prize, and in solo only a small part. The full prize needs a paid subscription. The list now shows what a free player can win.",
+  "event": "cyberhero-squad",
+  "org": "",
+  "link": ""
+ },
+ {
+  "id": "remt-new",
+  "date": "2026-12-28",
+  "title": "New: REMT Season 3 in Malaysia",
+  "text": "Online PUBG Mobile cup from 1 to 3 February, RM1,500 prize, RM25 a team, 40 teams. Women have their own cup on 22 and 23 January.",
+  "event": "remt-s3-mix",
+  "org": "",
+  "link": ""
+ },
+ {
   "id": "welcome-25",
   "date": "2026-12-28",
   "title": "Version 2.5: PUBG Mobile and BGMI are now apart",

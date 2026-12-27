@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T22:45Z",
+ "checked": "2026-12-27T22:56Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -18359,7 +18359,7 @@
    "ongoing": true,
    "days": 0,
    "prize": {
-    "a": 45000,
+    "a": 22500,
     "c": "RUB",
     "k": "total"
    },
@@ -18371,7 +18371,7 @@
    "feeText": "",
    "register": "https://cyberhero.t2.ru/cups",
    "page": "",
-   "about": "One day, every Sunday in December. The January dates are not posted yet, and the organiser is Russian. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "about": "One day, 200 teams. Open now for 3, 10, 17 and 24 January. A free account wins 12,500, 6,500 or 3,500 roubles for the top three, Premium wins double. Entry is free, but a free account wins only half of the advertised prize. The full prize needs their paid Premium, billed again and again, so I show the free prize here. The organiser is Russian. Ask first whether a player from your country can join and get paid.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -18407,20 +18407,20 @@
   },
   {
    "id": "cyberhero-duo",
-   "name": "CyberHero Weekend Cup, duo",
+   "name": "CyberHero Weekend Premium Cup, duo",
    "org": "cyberhero",
    "orgName": "CyberHero",
    "regions": [
     "Russia",
     "Central Asia"
    ],
-   "start": "",
-   "end": "",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
    "regEnd": "",
-   "ongoing": true,
-   "days": 0,
+   "ongoing": false,
+   "days": 1,
    "prize": {
-    "a": 22500,
+    "a": 11250,
     "c": "RUB",
     "k": "total"
    },
@@ -18432,17 +18432,12 @@
    "feeText": "",
    "register": "https://cyberhero.t2.ru/cups",
    "page": "",
-   "about": "One day, every Saturday in December. The January dates are not posted yet, and the organiser is Russian. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "about": "One day, 200 teams. A free account wins 5,500, 3,250 or 2,500 roubles for the top three. The next ones are on 16, 23 and 30 January. Entry is free, but a free account wins only half of the advertised prize. The full prize needs their paid Premium, billed again and again, so I show the free prize here. The organiser is Russian. Ask first whether a player from your country can join and get paid.",
    "results": [],
    "logo": "",
    "stages": [],
-   "sched": {
-    "times": [
-     "17:00"
-    ],
-    "zone": "Europe/Moscow",
-    "on": "sat"
-   },
+   "sched": null,
+   "at": 1799503200000,
    "keep": [
     "name",
     "org",
@@ -18463,25 +18458,26 @@
     "results",
     "logo",
     "stages",
-    "sched"
+    "sched",
+    "at"
    ]
   },
   {
    "id": "cyberhero-solo",
-   "name": "CyberHero Weekend Cup, solo",
+   "name": "CyberHero Weekend Premium Cup, solo",
    "org": "cyberhero",
    "orgName": "CyberHero",
    "regions": [
     "Russia",
     "Central Asia"
    ],
-   "start": "",
-   "end": "",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
    "regEnd": "",
-   "ongoing": true,
-   "days": 0,
+   "ongoing": false,
+   "days": 1,
    "prize": {
-    "a": 10000,
+    "a": 1100,
     "c": "RUB",
     "k": "total"
    },
@@ -18493,17 +18489,12 @@
    "feeText": "",
    "register": "https://cyberhero.t2.ru/cups",
    "page": "",
-   "about": "One day, every Saturday in December. The January dates are not posted yet, and the organiser is Russian. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "about": "One day, 400 players. A free account wins only 500, 300, 200 or 100 roubles for the top four. The advertised prize is much bigger, 8,000 for first, but only for paid Premium, billed again and again. The organiser is Russian. Ask first whether a player from your country can join and get paid.",
    "results": [],
    "logo": "",
    "stages": [],
-   "sched": {
-    "times": [
-     "20:00"
-    ],
-    "zone": "Europe/Moscow",
-    "on": "sat"
-   },
+   "sched": null,
+   "at": 1799514000000,
    "keep": [
     "name",
     "org",
@@ -18524,7 +18515,8 @@
     "results",
     "logo",
     "stages",
-    "sched"
+    "sched",
+    "at"
    ]
   },
   {
@@ -19366,6 +19358,114 @@
     "stages",
     "sched",
     "about"
+   ]
+  },
+  {
+   "id": "remt-s3-mix",
+   "name": "REMT Season 3, PUBG Mobile mix",
+   "org": "reaperz",
+   "orgName": "Reaperz Esports (Malaysia)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "2027-02-01",
+   "end": "2027-02-03",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 3,
+   "prize": {
+    "a": 1500,
+    "c": "MYR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 25,
+    "c": "MYR"
+   },
+   "feeText": "per team",
+   "register": "https://docs.google.com/forms/d/e/1FAIpQLSd_7CQ-g5qKjBMhPQVG_M5WcQWmMaZlueoy9kgPbgneHglEpA/viewform",
+   "page": "https://gankerguild.com/remt-s3-2027/",
+   "about": "Online, 40 teams. Registration closes when the slots are full. The page does not explain what a mix team is or say if other countries can join, so ask on WhatsApp first.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "remt-s3-ladies",
+   "name": "REMT Season 3, PUBG Mobile ladies",
+   "org": "reaperz",
+   "orgName": "Reaperz Esports (Malaysia)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 950,
+    "c": "MYR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 25,
+    "c": "MYR"
+   },
+   "feeText": "per team",
+   "register": "https://docs.google.com/forms/d/e/1FAIpQLSd_7CQ-g5qKjBMhPQVG_M5WcQWmMaZlueoy9kgPbgneHglEpA/viewform",
+   "page": "https://gankerguild.com/remt-s3-2027/",
+   "about": "Online, 18 women teams.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
    ]
   }
  ],
@@ -22451,6 +22551,7 @@
    "trust": "SOME",
    "why": [
     "Runs a finals nearly every week and streams them (Rumble Showdown, Battle of Warriors S4)",
+    "Its last Rumble Showdown, 18 to 21 December 2026, had a prize of 140,000 PKR: one night of pre-finals and three nights of finals",
     "Its Discord invite worked on 27 Dec 2026",
     "Its old WhatsApp group link has expired, so ask on Discord for the new one",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
@@ -25404,6 +25505,51 @@
    "lang": "ur",
    "youtube": "",
    "added": ""
+  },
+  {
+   "id": "reaperz",
+   "name": "Reaperz Esports (Malaysia)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Malaysian organiser with a WhatsApp channel and a PUBG Mobile group. Third season of its mini tournament.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp, Zai: +60 11 3386 1619",
+     "url": "https://wa.me/601133861619"
+    },
+    {
+     "label": "WhatsApp, Sya: +60 10 947 7804",
+     "url": "https://wa.me/60109477804"
+    },
+    {
+     "label": "PUBG Mobile group",
+     "url": "https://chat.whatsapp.com/IZUhjZL6kd4IMCD3uaOB3O"
+    },
+    {
+     "label": "PUBG news group, Malaysia",
+     "url": "https://chat.whatsapp.com/LWNuEnMea3fJuZBK2nMg4U"
+    },
+    {
+     "label": "WhatsApp channel",
+     "url": "https://whatsapp.com/channel/0029VaoJZfc5a23vqTQaKx3g"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/CBUrXR4"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Third season, posted on an esports news site with two named contacts",
+    "I found no list of paid winners, so ask for past winners first",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ms",
+   "youtube": "",
+   "added": "2026-12-28"
   }
  ],
  "safety": [
