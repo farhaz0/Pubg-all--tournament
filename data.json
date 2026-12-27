@@ -17000,6 +17000,499 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "region8-daily",
+   "name": "Region 8 daily scrims and events",
+   "org": "region8",
+   "orgName": "Region 8 Gaming (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash at some events, amount posted on Discord",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/region8gaming",
+   "page": "",
+   "about": "Daily scrims for North America, with cash events now and then. The evening there is early morning in India. Ask whether players from India can join and be paid.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "battlescrims-1",
+   "name": "BattleScrims season 1, match 1",
+   "org": "battlescrims",
+   "orgName": "BattleScrims (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": null,
+   "prizeText": "No prize mentioned",
+   "fee": {
+    "a": 0,
+    "c": "USD"
+   },
+   "feeText": "",
+   "register": "https://battlescrims.com/scrims/wmj5gpnfzu",
+   "page": "https://battlescrims.com/scrims/wmj5gpnfzu",
+   "about": "Free entry with your Discord login. The site shows 8:30 PM and also 9:30 PM Indian time, so check it there. Played on weekends after that.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "mg4yt-rooms",
+   "name": "Mad Gamer UC and cash rooms",
+   "org": "mg4yt",
+   "orgName": "Mad Gamer 4YT (Canada)",
+   "regions": [
+    "Americas",
+    "Worldwide"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "360 UC and cash in one stream, varies",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.instagram.com/mg4ytlive_offical",
+   "page": "https://www.youtube.com/@MADGAMER4YTLIVE",
+   "about": "Rooms open during the live stream. Watch the stream to get the room number.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "powerhouse-daily",
+   "name": "Powerhouse daily paid scrims",
+   "org": "powerhouse",
+   "orgName": "Powerhouse Official",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Paid, amount not stated",
+   "fee": null,
+   "feeText": "Paid, ask before you join",
+   "register": "https://www.youtube.com/@powerhouseespp",
+   "page": "https://www.youtube.com/@powerhouseespp",
+   "about": "Two paid lobbies a day. I read the times as Nepali time. Ask for a slot in the live chat.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "14:00",
+     "20:40"
+    ],
+    "zone": "Asia/Kathmandu",
+    "on": "daily"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "esquires-daily",
+   "name": "Esquires paid scrims",
+   "org": "esquires",
+   "orgName": "Esquires Esports",
+   "regions": [
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Paid, amount not stated",
+   "fee": null,
+   "feeText": "Paid, ask before you join",
+   "register": "https://www.youtube.com/@TE-e7q",
+   "page": "https://www.youtube.com/@TE-e7q",
+   "about": "Its page says 2:00 PM, 8:50 PM and 9:00 PM every day, without a time zone. Ask in the comments.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "zyvex-next",
+   "name": "ZYVEX Master League, next season",
+   "org": "zyvex",
+   "orgName": "ZYVEX Esports (Sri Lanka)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 30000,
+    "c": "LKR",
+    "k": "in the last one"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.youtube.com/@RathuOG_gaming",
+   "page": "",
+   "about": "The last league had groups, semi-finals and a grand final. The next one has no date yet.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "md-daily",
+   "name": "MD daily scrims",
+   "org": "md-esports",
+   "orgName": "MD E-Sports",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prize not stated, ask on Discord",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.com/servers/-or---742962175748079777",
+   "page": "",
+   "about": "The server says it has a PUBG scrim every day. Times are inside the server.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "pg-rooms",
+   "name": "PG Gamers UC and cash rooms",
+   "org": "pg-gamers",
+   "orgName": "PG Gamers",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "UC and cash, amount not stated",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/fs5YWFTKvb",
+   "page": "https://www.youtube.com/@pggamersyt",
+   "about": "Rooms open during the live stream, and it streams almost every day.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "skyla-rooms",
+   "name": "FS Skyla UC and cash rooms",
+   "org": "fs-skyla",
+   "orgName": "FS Skyla YT",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "120 UC and cash in one stream, varies",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/XUjr5xAuVm",
+   "page": "https://www.youtube.com/@FsSkylaYT",
+   "about": "Open to all players. Rooms open during the live stream.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "tuna-daily",
+   "name": "TUNA scrims",
+   "org": "s2f6p6eaa4dphj46jyv0zejz",
+   "orgName": "TUNA eSports",
+   "regions": [
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Practice, prizes only at events",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/Y8g8a44GfA",
+   "page": "",
+   "about": "Monday to Saturday, four matches each. Also at 23:00 in Germany on Friday and Saturday. Good practice against strong European teams.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "16:00",
+     "20:00"
+    ],
+    "zone": "Europe/Berlin",
+    "on": "montuewedthufrisat"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -17725,11 +18218,15 @@
     "Europe"
    ],
    "about": "🎖️ PMPL 2023 Fall #12th\n🏅 PMES 2024\n🏅 PMES 2025\n\nPUBG MOBILE ORGANIZATION.\nEvent and tournament organizer.\nCommunity Leader Of EU region.",
-   "members": "22,233 Discord members",
+   "members": "22,235 Discord members",
    "contacts": [
     {
      "label": "Discord: Y8g8a44GfA",
      "url": "https://discord.gg/Y8g8a44GfA"
+    },
+    {
+     "label": "Telegram",
+     "url": "https://t.me/tunaesports"
     },
     {
      "label": "Instagram: tuna.esports_",
@@ -21844,6 +22341,258 @@
    "logo": "",
    "lang": "en",
    "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "region8",
+   "name": "Region 8 Gaming (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "North American community with daily PUBG Mobile scrims, custom rooms and events by outside sponsors.",
+   "members": "8,249 Discord members",
+   "trust": "SOME",
+   "why": [
+    "Says it has awarded over $12,000 in prizes through outside scrims and events since March 2023",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/region8gaming"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "battlescrims",
+   "name": "BattleScrims (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "Site for free PUBG Mobile scrims in North America, starting again on New Year.",
+   "members": "294 Discord members",
+   "trust": "UNPROVEN",
+   "why": [
+    "Free to join, and the page never asks for money",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/sd3t2dbQpK"
+    },
+    {
+     "label": "Scrims and sign-up",
+     "url": "https://battlescrims.com/scrims"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "mg4yt",
+   "name": "Mad Gamer 4YT (Canada)",
+   "regions": [
+    "Americas",
+    "Worldwide"
+   ],
+   "about": "Streamer from Canada with custom rooms that pay UC and cash.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Streams almost every day, last on 27 Dec 2026",
+    "Its Discord link has expired, so write on Instagram",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Instagram: mg4ytlive_offical",
+     "url": "https://www.instagram.com/mg4ytlive_offical"
+    },
+    {
+     "label": "YouTube: MADGAMER4YTLIVE",
+     "url": "https://www.youtube.com/@MADGAMER4YTLIVE"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "MADGAMER4YTLIVE",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "powerhouse",
+   "name": "Powerhouse Official",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Daily paid scrims at 2 PM and 8:40 PM, and paid leagues.",
+   "members": "",
+   "trust": "SOME",
+   "why": [
+    "Has streamed paid scrims for more than a year, and still does almost every day",
+    "I found no direct contact except its YouTube channel",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "YouTube: powerhouseespp",
+     "url": "https://www.youtube.com/@powerhouseespp"
+    }
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "powerhouseespp",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "esquires",
+   "name": "Esquires Esports",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Daily paid scrims for teams.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Has streamed paid scrims for more than a year",
+    "Last streamed on 30 Nov 2026, so ask if it still runs",
+    "It does not say its country or time zone, and I found no contact except YouTube",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "YouTube: TE-e7q",
+     "url": "https://www.youtube.com/@TE-e7q"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "TE-e7q",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "zyvex",
+   "name": "ZYVEX Esports (Sri Lanka)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Sri Lankan organisation with a cash league.",
+   "members": "",
+   "trust": "SOME",
+   "why": [
+    "Finished its 30,000 rupee league in December 2026, streamed by several channels",
+    "I found no direct contact, so ask the channel that streams it",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "YouTube: RathuOG_gaming",
+     "url": "https://www.youtube.com/@RathuOG_gaming"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "md-esports",
+   "name": "MD E-Sports",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "about": "Arabic community that says it runs PUBG Mobile scrims every day, and tournaments.",
+   "members": "4,057 Discord members",
+   "trust": "UNPROVEN",
+   "why": [
+    "Running since August 2020",
+    "I could not see prizes from outside the server",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord page, press Join",
+     "url": "https://discord.com/servers/-or---742962175748079777"
+    }
+   ],
+   "logo": "",
+   "lang": "ar",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "pg-gamers",
+   "name": "PG Gamers",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Streamer with custom rooms that pay UC and cash.",
+   "members": "201 Discord members",
+   "trust": "UNPROVEN",
+   "why": [
+    "Streams almost every day, last on 27 Dec 2026",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/fs5YWFTKvb"
+    },
+    {
+     "label": "Instagram: pg_gamersyt",
+     "url": "https://www.instagram.com/pg_gamersyt/"
+    },
+    {
+     "label": "YouTube: pggamersyt",
+     "url": "https://www.youtube.com/@pggamersyt"
+    }
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "pggamersyt",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "fs-skyla",
+   "name": "FS Skyla YT",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Streamer with classic custom rooms that pay UC and cash.",
+   "members": "111 Discord members",
+   "trust": "UNPROVEN",
+   "why": [
+    "Last streamed around 22 Dec 2026",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/XUjr5xAuVm"
+    },
+    {
+     "label": "Instagram: fs.skylayt",
+     "url": "https://www.instagram.com/fs.skylayt"
+    },
+    {
+     "label": "YouTube: FsSkylaYT",
+     "url": "https://www.youtube.com/@FsSkylaYT"
+    }
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "FsSkylaYT",
    "added": "2026-12-28"
   }
  ],
