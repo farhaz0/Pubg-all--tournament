@@ -1,7 +1,7 @@
 {
- "code": 6,
- "name": "2.4",
- "apk": "PUBG-tournament-finder-2.4.apk",
- "sha256": "fe88c905a1cd2c2f20c8cf10b70aab494833034429e4ddb9131faa3535f3fe65",
- "notes": "New organisers first, each daily scrim once a day, hide an organiser, and an On WhatsApp list."
+ "code": 7,
+ "name": "2.5",
+ "apk": "PUBG-tournament-finder-2.5.apk",
+ "sha256": "357d2bab72226176a92746bb915a41a239e6d2d468cf25e4c428f42779905142",
+ "notes": "PUBG Mobile and BGMI are now two separate lists. Best tournaments are at the top, and organisers without a record are kept out of it unless entry is free."
 }
