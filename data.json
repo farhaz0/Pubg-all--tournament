@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T03:14Z",
+ "checked": "2026-12-28T09:58Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -132,7 +132,7 @@
    "fee": null,
    "register": "https://discord.gg/fixesports",
    "page": "https://pubgm.eu/tournaments/fix-esports-super-league~uv9tymm33lqm9vgiuaa8xgaa",
-   "about": "Play in our daily semi-finals at 16 / 20 / 23 CET\n\nTop 1 → Direct qualification to Saturday’s Small Final Top 2 → Second chance in the next semi-final\n\nSaturday Small Finals: Compete for weekly rewards and league points!\n\nGrand Finals at end of every month\n\nTop 32 - fights in survival stage to move onto next level Top 18 → Two-Day Grand Final & Cash Prizes! €200 to win",
+   "about": "Daily semi-finals at 8:30 in the evening, 12:30 at night and 3:30 in the morning, Indian time. The winner goes to the Saturday small final, which pays 50 euro. The best 32 teams of the month go on to the last stage, and the top 18 play a two-day final for 100 to 200 euro. New rule from 27 December: send your team logo in the team-logo channel, or you may not get a place.",
    "results": [],
    "logo": "https://api.euroelite.online/uploads/large_IMG_0914_cb86c65d59.jpg",
    "stages": [
@@ -174,7 +174,8 @@
    "keep": [
     "ongoing",
     "prize",
-    "sched"
+    "sched",
+    "about"
    ]
   },
   {
@@ -16939,7 +16940,7 @@
   },
   {
    "id": "xspace-series",
-   "name": "X Space Agency Series",
+   "name": "X Space Agency evening finals",
    "org": "hdys3y9oi13ptv9w5980lt08",
    "orgName": "X Space Agency",
    "regions": [
@@ -16950,17 +16951,28 @@
    "regEnd": "",
    "ongoing": true,
    "days": 0,
-   "prize": null,
-   "prizeText": "Prize not stated, ask on Discord",
+   "prize": {
+    "a": 100,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
    "fee": null,
-   "feeText": "Not stated",
-   "register": "https://discord.gg/krJ62qJjnM",
-   "page": "https://www.youtube.com/@XSPACEAGENCY",
-   "about": "Numbered finals about every second day. Final number 416 was on 27 December.",
+   "feeText": "Paid place, price not stated. Ask in a ticket",
+   "register": "https://discord.gg/Se8jXSyvPs",
+   "page": "https://discord.gg/Se8jXSyvPs",
+   "about": "Paid places are advertised for most evenings, at 12:30 at night and 3:30 in the morning Indian time. A usual semi-final pays 50, 30 and 20 dollars. A grand final on 27 December paid 100, 30 and 20 dollars. Barbie sells places in the same finals, so do not buy twice.",
    "results": [],
    "logo": "",
    "stages": [],
-   "sched": null,
+   "sched": {
+    "times": [
+     "20:00",
+     "23:00"
+    ],
+    "zone": "Europe/Berlin",
+    "on": ""
+   },
    "keep": [
     "name",
     "org",
@@ -19673,6 +19685,274 @@
    "register": "https://ready4.gg/tr/tournaments/pubg-mobile/monster-energy-pubg-mobile-acik-eleme-3-2",
    "page": "https://ready4.gg/tr/tournaments/pubg-mobile/monster-energy-pubg-mobile-acik-eleme-3-2",
    "about": "Online, two days, 128 team places. The top six teams go to the final on 8 January, where the prizes add up to 25,000 lira of in-game credit. The prize is credit inside the game, not cash. The page does not say if teams outside Turkey can join, so ask first.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "pmac-winter-cup",
+   "name": "PMAC Winter Cup",
+   "org": "pmac-winter",
+   "orgName": "PMAC Winter Cup Series",
+   "regions": [
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 300,
+    "c": "EUR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Free places, or 2 euro for a sure semi-final place and 4 euro for the final",
+   "register": "https://discord.gg/qnXHhDpT6",
+   "page": "",
+   "about": "The evening matches start at 12:30 at night Indian time. The top five of a semi-final go to a final, and that winner gets 20 euro and a place in the grand final. All stages together are said to pay 300 euro. The grand final date is not stated. Ask how many free places are left before you pay.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "20:00"
+    ],
+    "zone": "Europe/Berlin",
+    "on": ""
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "redzone-finals",
+   "name": "RedZone evening finals",
+   "org": "redzone-eu",
+   "orgName": "RedZone Esports",
+   "regions": [
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 250,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Paid place, price not stated. Ask in a ticket",
+   "register": "https://discord.gg/PshKg9tvwp",
+   "page": "",
+   "about": "Two paid finals were advertised for 27 December: 150 dollars at 12:30 at night and 250 dollars at 3:30 in the morning, Indian time. Similar finals were advertised on other days too. X Space sells places at the same hours, so it may be the same match. Ask before you pay both.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "20:00",
+     "23:00"
+    ],
+    "zone": "Europe/Berlin",
+    "on": ""
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "pmga-cup",
+   "name": "PMGA cup, next one",
+   "org": "pmga-georgia",
+   "orgName": "PMGA Tournaments (Georgia)",
+   "regions": [
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 35,
+    "c": "EUR",
+    "k": "first"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "The last cup sold places at 3 to 5 euro",
+   "register": "https://discord.gg/ygTbEyUQA",
+   "page": "",
+   "about": "The last cup finished on 27 December. First prize was 100 Georgian lari, about 35 euro. Matches were at 11:30 at night Indian time. The next date is not stated.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "rosies-monthly",
+   "name": "Rosies monthly tournament",
+   "org": "rosies-cup",
+   "orgName": "Rosies Winter Cup",
+   "regions": [
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 100,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "3 dollars for a quarter-final place",
+   "register": "https://discord.gg/xh4DkGjUy",
+   "page": "",
+   "about": "It was at the quarter-final stage from 25 to 27 December, and only paid places were left. Matches at 12:30 at night Indian time. Ask if the semi-finals still have room, or wait for the next month.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "alep-evening",
+   "name": "Alep evening final",
+   "org": "da4xesxb2qoa105g3nhjg6u1",
+   "orgName": "Alep Esports",
+   "regions": [
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 50,
+    "c": "EUR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "5 euro for the final, 2 euro for the semi-final",
+   "register": "https://www.instagram.com/alep.esports?cplk=ZHBwMzVocGYzMGc=",
+   "page": "",
+   "about": "The final on 27 December paid 30 euro for first and 20 for second, at 12:30 at night Indian time. The next date is not stated. The server is mainly Greek.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -25842,6 +26122,156 @@
    ],
    "logo": "",
    "lang": "tr",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "pmac-winter",
+   "name": "PMAC Winter Cup Series",
+   "regions": [
+    "Europe"
+   ],
+   "about": "Runs small PUBG Mobile cups most evenings.",
+   "members": "4,252 Discord members",
+   "contacts": [
+    {
+     "label": "Discord, link works until 20 January",
+     "url": "https://discord.gg/qnXHhDpT6"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I saw its advert on Discord on 28 December 2026",
+    "The Discord opened in June 2026, so there is little history",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "redzone-eu",
+   "name": "RedZone Esports",
+   "regions": [
+    "Europe"
+   ],
+   "about": "Daily scrims and paid finals on Discord.",
+   "members": "7,291 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/PshKg9tvwp"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I saw its advert on Discord on 28 December 2026",
+    "It says winners are paid in 2 to 5 days. That is its own claim",
+    "It also sells team packages from 70 to 415 euro a month. You do not need one to play, so do not buy it",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "pmga-georgia",
+   "name": "PMGA Tournaments (Georgia)",
+   "regions": [
+    "Europe"
+   ],
+   "about": "Small cups in three stages, run from Georgia.",
+   "members": "4,911 Discord members",
+   "contacts": [
+    {
+     "label": "Discord, link works until 19 January",
+     "url": "https://discord.gg/ygTbEyUQA"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I saw its advert on Discord on 28 December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "rosies-cup",
+   "name": "Rosies Winter Cup",
+   "regions": [
+    "Europe"
+   ],
+   "about": "Runs a monthly PUBG Mobile cup.",
+   "members": "2,013 Discord members",
+   "contacts": [
+    {
+     "label": "Discord, link works until 14 January",
+     "url": "https://discord.gg/xh4DkGjUy"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I saw its advert on Discord on 28 December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "barbie-pubgm",
+   "name": "Barbie",
+   "regions": [
+    "Europe"
+   ],
+   "about": "Discord server open since 2020. Runs cups of 70 to 100 dollars every few months and sells places in evening finals with X Space Agency.",
+   "members": "9,874 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/YYc4xEEq5q"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I saw its advert on Discord on 28 December 2026",
+    "Its Nexora International Cup, 70 dollars, had its final moved from 17 to 25 December",
+    "It says prizes are paid within 30 days, which is slow",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "lumiox",
+   "name": "LUMIOX Esports",
+   "regions": [
+    "Europe"
+   ],
+   "about": "Ran a 100 dollar PUBG Mobile cup from 26 to 29 September 2026 and says more are coming.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Discord, Lumiox server",
+     "url": "https://discord.com/channels/1343646094860750868"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I saw its advert on Discord on 28 December 2026",
+    "Its payment proof channel was empty when I looked",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
    "youtube": "",
    "added": "2026-12-28"
   }
