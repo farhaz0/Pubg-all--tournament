@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T10:34Z",
+ "checked": "2026-12-28T11:25Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -292,12 +292,29 @@
    "regEnd": "",
    "ongoing": false,
    "days": 1,
-   "prize": null,
+   "prize": {
+    "a": 60.0,
+    "c": "USD",
+    "k": "first"
+   },
    "fee": null,
    "register": "https://t.me/nixxanka",
    "page": "https://pubgm.eu/tournaments/christmas-female-event-by-zverivdele~vc108a78l5b4yof626rkd8uh",
    "about": "",
-   "results": [],
+   "results": [
+    {
+     "team": "Nervous Empire",
+     "prize": "60 USD"
+    },
+    {
+     "team": "YIKES AWE",
+     "prize": "35 USD"
+    },
+    {
+     "team": "FOXESVDELE",
+     "prize": "25 USD"
+    }
+   ],
    "logo": "https://api.euroelite.online/uploads/large_96405_152098a600.jpg",
    "stages": [
     {
@@ -20133,6 +20150,37 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "t5jhffkc8o2q9fdzsymmr9va",
+   "name": "MERRY CHRISTMAS & HAPPY NEW YEAR by Phoenixxx",
+   "org": "c8x5iu7t6h36ayl5berwgetd",
+   "orgName": "Flex Esports",
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Central Asia"
+   ],
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": null,
+   "fee": null,
+   "register": "https://t.me/dsds_sss",
+   "page": "https://pubgm.eu/tournaments/merry-christmas-happy-new-year-by-phoenixxx~t5jhffkc8o2q9fdzsymmr9va",
+   "about": "",
+   "results": [],
+   "logo": "https://api.euroelite.online/uploads/large_97162_4b93b552dd.jpg",
+   "stages": [
+    {
+     "d": "2026-12-28",
+     "e": "2026-12-28",
+     "n": "Finals"
+    }
+   ],
+   "sched": null
   }
  ],
  "orgs": [
