@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T16:40Z",
+ "checked": "2026-12-28T17:10Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -17280,7 +17280,7 @@
    "prizeText": "",
    "fee": null,
    "feeText": "Not stated",
-   "register": "https://www.youtube.com/@RathuOG_gaming",
+   "register": "https://wa.me/94754364703",
    "page": "",
    "about": "The last league had groups, semi-finals and a grand final. The next one has no date yet.",
    "results": [],
@@ -21303,6 +21303,148 @@
    "register": "https://register.siniya.lk/",
    "page": "https://siniya.lk/rules",
    "about": "Only for players from Sri Lanka, account level 70 or higher, and only on iPhone or iPad. You must record the whole match. The start date is not fixed yet, and the site asks players to register now.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "lcgp-cup",
+   "name": "LCGP Cup New Year Tournament",
+   "org": "lcgp-mm",
+   "orgName": "LCGP Scrim (Myanmar)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-09",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 9,
+   "prize": null,
+   "prizeText": "1,000,000 Myanmar kyat cash (about $475 at the official rate)",
+   "fee": null,
+   "feeText": "10,000 kyat per registration",
+   "register": "https://www.tiktok.com/@lycdailyscrim",
+   "page": "https://www.tiktok.com/@lycdailyscrim/video/7717288521999961352",
+   "about": "First place is 400,000 kyat. Qualifiers are on 1 January, survival stage on 3 January, semi-final on 4 January and the grand final on 9 January, in the evening. The team list was posted on 25 December, so it may be full. The posts are in Burmese. Message them on TikTok to ask for a slot or the next cup.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "nwa-league-next",
+   "name": "NA Esports 2 day league, next one",
+   "org": "nwa-np",
+   "orgName": "Noobs With Attitude (NA Esports)",
+   "regions": [
+    "Nepal",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "35,000 Nepali rupees cash in October, 30,000 in November 2026 (about ₹22,000 and ₹19,000)",
+   "fee": null,
+   "feeText": "2,600 Nepali rupees in October, 2,200 in November",
+   "register": "https://www.tiktok.com/@rolling7773",
+   "page": "https://www.tiktok.com/@rolling7773/video/7711595179144236309",
+   "about": "The last ones were played on two nights from 3:30 AM Indian time on Erangel, Miramar and Rondo, with 3x loot. The November one was run together with RAREx. The next date is not announced.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "papagyi-next",
+   "name": "Papagyi PUBG Tournament, next one",
+   "org": "papagyi",
+   "orgName": "Papagyi",
+   "regions": [
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "RM1,500 cash in December 2026 (about $360 or ₹33,500)",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.tiktok.com/@papagyi5",
+   "page": "https://www.tiktok.com/@papagyi5/video/7719322896841133326",
+   "about": "The Christmas one had 2 days of groups on 18 and 19 December and 2 days of finals on 26 and 27 December. It needed at least 30 teams. The next date is not announced.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -26341,10 +26483,13 @@
    "trust": "SOME",
    "why": [
     "Finished its 30,000 rupee league in December 2026, streamed by several channels",
-    "I found no direct contact, so ask the channel that streams it",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "contacts": [
+    {
+     "label": "WhatsApp for slots",
+     "url": "https://wa.me/94754364703"
+    },
     {
      "label": "YouTube: RathuOG_gaming",
      "url": "https://www.youtube.com/@RathuOG_gaming"
@@ -28477,6 +28622,112 @@
    ],
    "logo": "",
    "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "lcgp-mm",
+   "name": "LCGP Scrim (Myanmar)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Myanmar scrim organiser, called LYC Scrim until 20 December 2026.",
+   "members": "1,224 TikTok followers",
+   "contacts": [
+    {
+     "label": "TikTok: lycdailyscrim",
+     "url": "https://www.tiktok.com/@lycdailyscrim"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Prize list and match dates are on its posters",
+    "It posts almost every day",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "nwa-np",
+   "name": "Noobs With Attitude (NA Esports)",
+   "regions": [
+    "Nepal",
+    "Middle East"
+   ],
+   "about": "Nepali team that runs 2 day paid leagues at UAE night time.",
+   "members": "1,131 TikTok followers",
+   "contacts": [
+    {
+     "label": "TikTok: rolling7773",
+     "url": "https://www.tiktok.com/@rolling7773"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Two leagues with a clear fee and prize were posted in 2026",
+    "The Discord links in the league posts have expired, so use TikTok",
+    "We found no results or payment proof",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "papagyi",
+   "name": "Papagyi",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Community organiser with posts in Burmese and prizes in Malaysian ringgit.",
+   "members": "543 TikTok followers",
+   "contacts": [
+    {
+     "label": "TikTok: papagyi5",
+     "url": "https://www.tiktok.com/@papagyi5"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The dates and prize pool were public",
+    "This is the first tournament we found from this organiser",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "nexus-tr",
+   "name": "Nexus Organization",
+   "regions": [
+    "Türkiye"
+   ],
+   "about": "Turkish scrim and tournament organiser with WhatsApp news groups.",
+   "members": "1,337 TikTok followers",
+   "contacts": [
+    {
+     "label": "All WhatsApp groups",
+     "url": "https://nexuscrim.2sj7w46z4n.workers.dev/"
+    },
+    {
+     "label": "TikTok: nexuscrimorg",
+     "url": "https://www.tiktok.com/@nexuscrimorg"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its page has the links to all its WhatsApp groups",
+    "No prize is stated in its posts, so ask before you pay anything",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "tr",
    "youtube": "",
    "added": "2026-12-28"
   }
