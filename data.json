@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T11:40Z",
+ "checked": "2026-12-28T11:46Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -20283,6 +20283,57 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "navy-clash-1",
+   "name": "Navy Force Champions Clash Season 1",
+   "org": "navy-force",
+   "orgName": "Navy Force",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/AFnYyPZFhk",
+   "page": "https://discord.gg/AFnYyPZFhk",
+   "about": "Registration opened on 21 December and they posted a last call on 25 December, so it may be full already. Ask on Discord first. The match dates are not stated.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -26791,6 +26842,31 @@
    "logo": "",
    "lang": "en",
    "youtube": "TeamSilentVENGEANCE",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "navy-force",
+   "name": "Navy Force",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "A Bangladesh team starting its own tournament, Champions Clash. Elite Legion Org manages it, the same people as V4X Uprising League.",
+   "members": "364 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/AFnYyPZFhk"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The prize and the opening day are on their own poster, and they answered a player who asked for the link",
+    "This is their first season, so there are no past winners to ask",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
    "added": "2026-12-28"
   }
  ],
