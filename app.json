@@ -1,7 +1,7 @@
 {
- "code": 7,
- "name": "2.5",
- "apk": "PUBG-tournament-finder-2.5.apk",
- "sha256": "357d2bab72226176a92746bb915a41a239e6d2d468cf25e4c428f42779905142",
- "notes": "PUBG Mobile and BGMI are now two separate lists. Best tournaments are at the top, and organisers without a record are kept out of it unless entry is free."
+ "code": 8,
+ "name": "2.6",
+ "apk": "PUBG-tournament-finder-2.6.apk",
+ "sha256": "ffc439b16a2afbe6cdf8345e3ee309fe0f852cad309bba74a31753ac2862778f",
+ "notes": "A new look: the best tournament on a battle map, clear cards, dates in front. The new list shows in about 3 seconds."
 }
