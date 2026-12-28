@@ -1,5 +1,41 @@
 [
  {
+  "id": "morning-bgmi",
+  "date": "2026-12-28",
+  "title": "BGMI: free Rivora matches and three new events",
+  "text": "Rivora Gaming never charges and lists 49 finished matches with winners, but its prizes are small. Also new: a one-day event at Mumbai University on 16 January, CEL Campus Series with 30,000 rupees and a LAN in Bhagalpur. Read the note on each before you pay.",
+  "event": "bg-rivora-ww1",
+  "org": "bg-rivora",
+  "link": ""
+ },
+ {
+  "id": "lucknow-wait",
+  "date": "2026-12-28",
+  "title": "Lucknow LAN, 2,00,000 rupees: ask first, do not pay yet",
+  "text": "Paradise Esports shows a big prize and a 1,500 rupee fee, but no date. Parts of its site still show sample results. Ask for the date, the venue and past winners first.",
+  "event": "bg-paradise-lan",
+  "org": "bg-paradise",
+  "link": ""
+ },
+ {
+  "id": "bigdraft-222",
+  "date": "2026-12-28",
+  "title": "New: free BigDraft cup, 4 to 7 January",
+  "text": "Online PUBG Mobile cup for newer squads with a 100 dollar prize. Only 9 of 180 teams had applied, so there is plenty of room.",
+  "event": "bigplay-bigdraft-222-pubg-mobile",
+  "org": "",
+  "link": ""
+ },
+ {
+  "id": "monster-tr",
+  "date": "2026-12-28",
+  "title": "New in Turkey: Monster Energy open qualifiers",
+  "text": "Two days online, 29 and 30 December, and again 4 and 5 January. The prize is in-game credit, not cash. I could not open the page myself, so check the rules there first.",
+  "event": "monster-tr-q3",
+  "org": "",
+  "link": ""
+ },
+ {
   "id": "cyberhero-fix",
   "date": "2026-12-28",
   "title": "Correction: CyberHero pays free players less",

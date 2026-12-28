@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T22:43Z",
+ "checked": "2026-12-28T03:13Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -132,7 +132,7 @@
    "feeText": "per team",
    "register": "https://alkemy.org.in/events/bgmi",
    "page": "",
-   "about": "80 squads. Qualifiers start at 2:30 PM. Needs a college ID. Part of it is played at the college in Navi Mumbai. The closing date is not stated.",
+   "about": "80 squads, open to students of all colleges with a college ID. Qualifiers on 20 January from 2:30 PM, knockouts and final on 21 January. The first round can be played from home, the later rounds are at the college in Kharghar, Navi Mumbai. The closing date is not stated.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -278,13 +278,20 @@
    "regEnd": "",
    "ongoing": true,
    "days": 0,
-   "prize": null,
-   "prizeText": "Cash scrims, amounts on the website",
-   "fee": null,
-   "feeText": "Paid, see the website",
-   "register": "https://godsplanesports.in",
-   "page": "",
-   "about": "Scrims every day. It also ran a 10,000 rupee showdown in December with a 199 rupee entry.",
+   "prize": {
+    "a": 3200,
+    "c": "INR",
+    "k": "up to"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 60,
+    "c": "INR"
+   },
+   "feeText": "for the 1,000 room, 150 for the 2,200 room, 200 for the 3,200 room",
+   "register": "https://godsplanesports.in/daily-paid-bgmi-scrims/",
+   "page": "https://godsplanesports.in/daily-paid-bgmi-scrims/",
+   "about": "Five rooms a day between 1 PM and 1 AM, four matches each. The booking page still showed 9 December with 0 of 16 slots filled, so ask on WhatsApp if a room is really running before you pay.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -1305,6 +1312,327 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "bg-rivora-ww1",
+   "name": "Rivora Weekly War 1",
+   "org": "bg-rivora",
+   "orgName": "Rivora Gaming",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 2370,
+    "c": "INR",
+    "k": "up to"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "INR"
+   },
+   "feeText": "",
+   "register": "https://rivoragaming.com/tournaments/weekly-war-1",
+   "page": "https://rivoragaming.com/matches",
+   "about": "Free, two days, 3 matches each day. 68 of 200 players had joined on 28 December. 10 rupees for each kill plus prizes for the top 5 squads. The dates are not announced yet. Players must be 18 or more. It also runs free scrims on Saturday and Sunday afternoons with 350 rupees.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-paradise-lan",
+   "name": "Lucknow Paradise Esports Championship, Season 1",
+   "org": "bg-paradise",
+   "orgName": "Paradise Esports (Lucknow)",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 200000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 1500,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://wa.me/919196422021",
+   "page": "https://paradisesports.in/lan-events",
+   "about": "The date is not stated. 64 teams, five online rounds, then the top 7 teams play a LAN final in Lucknow. 70,000 for first, 35,000 for second and 25,000 for third. Ask for the date, the venue and past winners before you pay. The rules say a cancelled fee goes back to a wallet on the site, not to your bank.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-paradise-ww",
+   "name": "Hell Paradise Weekly War",
+   "org": "bg-paradise",
+   "orgName": "Paradise Esports (Lucknow)",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 3000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 300,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "https://wa.me/918434050941",
+   "page": "https://paradisesports.in/weekly-war",
+   "about": "4 matches a day for 5 days, up to 18 teams. 1,200 rupees for first. Online booking is not open yet, so ask on WhatsApp for the next date.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-cel-27",
+   "name": "CEL Campus Series 2027",
+   "org": "bg-warrior",
+   "orgName": "Warrior Game Play",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-16",
+   "end": "",
+   "regEnd": "2027-01-13",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 30000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 1000,
+    "c": "INR"
+   },
+   "feeText": "",
+   "register": "https://warriorgameplay.com/tournaments/cel-campus-series-2027",
+   "page": "https://warriorgameplay.com/tournaments/cel-campus-series-2027",
+   "about": "Starts on 16 January with online qualifiers, then a LAN final. Registration was not open yet on 28 December and closes on 13 January. The city of the final, the end date and who can join are not stated.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-enigma-27",
+   "name": "Battleground ENIGMA Series (Mumbai)",
+   "org": "bg-enigma",
+   "orgName": "ENIGMA, University of Mumbai",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 5000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 149,
+    "c": "INR"
+   },
+   "feeText": "for 1 to 4 players",
+   "register": "https://www.enigmaudcs.in/events/bges",
+   "page": "https://www.enigmaudcs.in/events/bges",
+   "about": "One day, three matches, played in person. Only for college students with an ID card. 2,500, 1,500 and 1,000 rupees for the top three. No iPads.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-hawks-2",
+   "name": "Bhagalpur BGMI LAN 2.0",
+   "org": "bg-hawks",
+   "orgName": "Hawks Youth Club (Bhagalpur)",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 36000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on WhatsApp",
+   "register": "https://wa.me/918292652332",
+   "page": "",
+   "about": "Played in person in Bhagalpur, Bihar. The date is not clear: the post says 2 January, but a later reply says 2 February from 10 AM. Ask for the date and the fee before you travel or pay.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -2024,6 +2352,201 @@
    "trust": "SOME",
    "why": [
     "Run by a college, with earlier editions reported in the news",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-rivora",
+   "name": "Rivora Gaming",
+   "regions": [
+    "India"
+   ],
+   "about": "Free scrims every weekend and free weekly matches, all with small cash prizes.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 97016 48118",
+     "url": "https://wa.me/919701648118"
+    },
+    {
+     "label": "Website: rivoragaming.com",
+     "url": "https://rivoragaming.com"
+    },
+    {
+     "label": "Telegram",
+     "url": "https://t.me/rivoragaming"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:support@rivoragaming.com"
+    },
+    {
+     "label": "Instagram: rivoragaming",
+     "url": "https://www.instagram.com/rivoragaming/"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Every match is free and the site says it never asks players to pay",
+    "Its site lists 49 finished matches with the winning squads, the newest from 27 December 2026",
+    "Prizes are small and are sent by hand by the organiser",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-paradise",
+   "name": "Paradise Esports (Lucknow)",
+   "regions": [
+    "India"
+   ],
+   "about": "Daily scrims, weekly wars and a LAN event planned in Lucknow.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp, LAN event: 91964 22021",
+     "url": "https://wa.me/919196422021"
+    },
+    {
+     "label": "WhatsApp, scrims: 84340 50941",
+     "url": "https://wa.me/918434050941"
+    },
+    {
+     "label": "Website: paradisesports.in",
+     "url": "https://paradisesports.in"
+    },
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/IaWSYLaodeFDki8QmLZ46a"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/AJYghzprRP"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:admin@paradisesports.in"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Names two hotels and a YouTube channel as partners on its site",
+    "Parts of the site still show sample results and booking is not open, so its record cannot be checked",
+    "No date is given for the big LAN event, so do not pay until you see one",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-warrior",
+   "name": "Warrior Game Play",
+   "regions": [
+    "India"
+   ],
+   "about": "Tournament site for college players and teams.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 81520 39129",
+     "url": "https://wa.me/918152039129"
+    },
+    {
+     "label": "Website",
+     "url": "https://warriorgameplay.com"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.com/invite/t22xTuj6Y2"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:support@warriorgameplay.com"
+    },
+    {
+     "label": "Instagram: warriorgameplay_wgp",
+     "url": "https://www.instagram.com/warriorgameplay_wgp/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its own website was checked on 28 Dec 2026",
+    "I found no finished tournament with named winners",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-enigma",
+   "name": "ENIGMA, University of Mumbai",
+   "regions": [
+    "India"
+   ],
+   "about": "Fest of the computer science department of Mumbai University.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Aditya Pawar: 93217 53152",
+     "url": "https://wa.me/919321753152"
+    },
+    {
+     "label": "Deeksha Singh: 92054 93710",
+     "url": "https://wa.me/919205493710"
+    },
+    {
+     "label": "Event page",
+     "url": "https://www.enigmaudcs.in/events/bges"
+    },
+    {
+     "label": "Instagram: udcs_mumbaiuniversity",
+     "url": "https://www.instagram.com/udcs_mumbaiuniversity/"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Run by a university department, second edition of the fest",
+    "Its own page was checked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-hawks",
+   "name": "Hawks Youth Club (Bhagalpur)",
+   "regions": [
+    "India"
+   ],
+   "about": "Youth club in Bihar that plans its second BGMI LAN event.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp: 82926 52332",
+     "url": "https://wa.me/918292652332"
+    },
+    {
+     "label": "Reddit post",
+     "url": "https://www.reddit.com/r/bhagalpur/comments/1yt98kd/massive_bgmi_lan_in_bhagalpurbihar/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Codex, one of my helpers, found it in a Reddit post. Reddit blocked me, so I could not read the post myself",
+    "The organiser gave two different dates",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",

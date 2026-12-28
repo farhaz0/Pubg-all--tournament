@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T01:43Z",
+ "checked": "2026-12-28T03:14Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -19042,9 +19042,9 @@
     "c": "PKR"
    },
    "feeText": "per team",
-   "register": "https://umttechverse.com/competitions/pubg",
-   "page": "",
-   "about": "Played in person in Lahore. One page says 6 places are left, another says registration ended on 27 December, so write first.",
+   "register": "https://www.umttechverse.com/register?module=pubg",
+   "page": "https://www.umttechverse.com/competitions/pubg",
+   "about": "Played in person in Lahore, 10 AM to 8:30 PM on both days. 25,000 for first and 10,000 for second. Anybody can join, not only students. Its page said 6 places were left on 28 December, but another page said registration ended on 27 December, so write first. iPads are allowed. Red Magic and ROG phones are not.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -19488,6 +19488,216 @@
     "stages",
     "sched",
     "about"
+   ]
+  },
+  {
+   "id": "bigplay-bigdraft-222-pubg-mobile",
+   "name": "BigDraft #222: PUBG Mobile",
+   "org": "bigplay",
+   "orgName": "BIGPLAY",
+   "regions": [
+    "Worldwide",
+    "Russia"
+   ],
+   "start": "2027-01-04",
+   "end": "2027-01-07",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 4,
+   "prize": {
+    "a": 100,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "USD"
+   },
+   "feeText": "",
+   "register": "https://bigplay.gg/en/esports-mobile-tournaments/bigdraft-222-pubg-mobile",
+   "page": "https://bigplay.gg/en/esports-mobile-tournaments/bigdraft-222-pubg-mobile",
+   "about": "Online. Free for tier 3 squads, which means newer teams. 9 of 180 teams had applied on 28 December. Qualifiers on 4 and 5 January, semi-final on 6 January and final on 7 January. The top three get 50, 30 and 20 dollars. The captain applies on the site and every player must fill in a gaming profile.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1799074800000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "maximum-carnage-2",
+   "name": "Maximum Carnage II, creator draft",
+   "org": "powerbang",
+   "orgName": "Powerbang (USA)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 2,
+   "prize": {
+    "a": 5000,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Closed to normal teams, only for chosen creators. Entry fee not stated",
+   "register": "https://powerbanggaming.com/maximum-carnage-ii/apply",
+   "page": "https://powerbanggaming.com/maximum-carnage-ii",
+   "about": "Only useful if you post gaming videos or stream. A channel of any size can apply, in about 5 minutes. 64 creators are chosen and put into 16 squads. Applying does not promise a place. Live at 5:30 AM Indian time on 23 and 24 January. The closing date is not stated.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "monster-tr-q2",
+   "name": "Monster Energy PUBG Mobile, open qualifier 2",
+   "org": "monster-tr",
+   "orgName": "Monster Energy cup (Turkey)",
+   "regions": [
+    "Türkiye"
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 2,
+   "prize": {
+    "a": 5000,
+    "c": "TRY",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, check the page",
+   "register": "https://ready4.gg/tr/tournaments/pubg-mobile/monster-energy-pubg-mobile-acik-eleme-2-2",
+   "page": "https://ready4.gg/tr/tournaments/pubg-mobile/monster-energy-pubg-mobile-acik-eleme-2-2",
+   "about": "Online, two days, 128 team places. The top six teams go to the final on 8 January, where the prizes add up to 25,000 lira of in-game credit. The prize is credit inside the game, not cash. The page does not say if teams outside Turkey can join, so ask first.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "monster-tr-q3",
+   "name": "Monster Energy PUBG Mobile, open qualifier 3",
+   "org": "monster-tr",
+   "orgName": "Monster Energy cup (Turkey)",
+   "regions": [
+    "Türkiye"
+   ],
+   "start": "2027-01-04",
+   "end": "2027-01-05",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 2,
+   "prize": {
+    "a": 5000,
+    "c": "TRY",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, check the page",
+   "register": "https://ready4.gg/tr/tournaments/pubg-mobile/monster-energy-pubg-mobile-acik-eleme-3-2",
+   "page": "https://ready4.gg/tr/tournaments/pubg-mobile/monster-energy-pubg-mobile-acik-eleme-3-2",
+   "about": "Online, two days, 128 team places. The top six teams go to the final on 8 January, where the prizes add up to 25,000 lira of in-game credit. The prize is credit inside the game, not cash. The page does not say if teams outside Turkey can join, so ask first.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
    ]
   }
  ],
@@ -25570,6 +25780,68 @@
    ],
    "logo": "",
    "lang": "ms",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "powerbang",
+   "name": "Powerbang (USA)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "Well-known PUBG Mobile creator who runs a draft tournament for other creators.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Apply here",
+     "url": "https://powerbanggaming.com/maximum-carnage-ii/apply"
+    },
+    {
+     "label": "Website",
+     "url": "https://powerbanggaming.com"
+    },
+    {
+     "label": "Instagram: powerbanggaming",
+     "url": "https://www.instagram.com/powerbanggaming/"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Known creator. The site lists 1.93 million followers",
+    "The first Maximum Carnage came before this one, but I did not find its paid winners",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "monster-tr",
+   "name": "Monster Energy cup (Turkey)",
+   "regions": [
+    "Türkiye"
+   ],
+   "about": "Online cup on the Turkish site Ready4, under the Monster Energy name.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Qualifier 2",
+     "url": "https://ready4.gg/tr/tournaments/pubg-mobile/monster-energy-pubg-mobile-acik-eleme-2-2"
+    },
+    {
+     "label": "Qualifier 3",
+     "url": "https://ready4.gg/tr/tournaments/pubg-mobile/monster-energy-pubg-mobile-acik-eleme-3-2"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Codex, one of my helpers, read the pages on 28 Dec 2026. The site asked me for a human check, so I could not open them myself",
+    "I found no second source, so check that Monster Energy is really behind it",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "tr",
    "youtube": "",
    "added": "2026-12-28"
   }
