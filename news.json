@@ -1,5 +1,14 @@
 [
  {
+  "id": "today-1",
+  "date": "2026-12-29",
+  "title": "Today now shows every match",
+  "text": "New: SSP Winter Splinter with 140,000 Pakistani rupees, and SSP Winter League with 100,000. Both have a WhatsApp number for slots. Trinity, Devils Showdown and IHS now show where to register. Install version 2.8 to see every paid match of the day under Today.",
+  "event": "ssp-winter-splinter",
+  "org": "ssp",
+  "link": ""
+ },
+ {
   "id": "tiktok-2",
   "date": "2026-12-28",
   "title": "LCGP Cup starts on 1 January",

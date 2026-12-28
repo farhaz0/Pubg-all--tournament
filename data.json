@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T17:10Z",
+ "checked": "2026-12-28T20:46Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -13645,8 +13645,36 @@
    "prizeText": "Cash, varies by match",
    "feeText": "PKR 20 to 650 per match",
    "logo": "",
-   "stages": [],
-   "sched": null
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Matches in the app every day"
+    }
+   ],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "fee",
+    "register",
+    "page",
+    "about",
+    "results",
+    "prize",
+    "prizeText",
+    "feeText",
+    "logo",
+    "stages",
+    "sched"
+   ]
   },
   {
    "id": "galaxy-monthly",
@@ -13807,7 +13835,7 @@
   },
   {
    "id": "ihs-scrims",
-   "name": "IHS daily scrims",
+   "name": "IHS daily scrims and 5K finals",
    "org": "ihs",
    "orgName": "IHS Scrims (IHS Gaming)",
    "regions": [
@@ -13819,15 +13847,21 @@
    "ongoing": true,
    "days": 0,
    "prize": null,
-   "prizeText": "Paid cups, amounts posted in the WhatsApp group",
+   "prizeText": "Cash. A 5K final was posted for 1:00 AM on 29 December",
    "fee": null,
    "feeText": "Posted in the WhatsApp group",
    "register": "https://chat.whatsapp.com/BuxD6ar2QoF6UY5k7urCae",
    "page": "https://www.youtube.com/@Ihs_gaming",
-   "about": "Daily scrims and cups. Slots, times and fees are posted in the WhatsApp groups.",
+   "about": "Scrims every day, and small cash finals at night. Slots, times and fees are posted in the WhatsApp groups. The group names 1:00 AM without a time zone, most likely Pakistan time.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Scrims every day, times in the group"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -13921,7 +13955,7 @@
    "prizeText": "Paid leagues, amounts posted on Discord",
    "fee": null,
    "feeText": "Posted on Discord",
-   "register": "https://discord.gg/DKfpxS4PCF",
+   "register": "https://wa.me/923213450072",
    "page": "https://www.youtube.com/@sspesports",
    "about": "New series start almost every week. Recent finals were played at 10:30 PM Pakistan time.",
    "results": [],
@@ -14142,7 +14176,13 @@
    "about": "KRJP and Elite lobbies from Monday to Thursday, and a Super Weekend tournament every Saturday and Sunday. It does not post the time.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Paid scrims Monday to Thursday, tournament on Saturday and Sunday"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -14186,10 +14226,16 @@
    "feeText": "Not stated, ask on WhatsApp",
    "register": "https://wa.me/923313155683",
    "page": "https://www.youtube.com/@tungsten.esports",
-   "about": "A new series starts every few days. Ask on WhatsApp for the next one.",
+   "about": "Destiny Clash Season 3 started on 28 December. In the last week it streamed on the nights of 23, 24, 25 and 28 December, at about 11 PM Indian time. Ask on WhatsApp for a slot in the next one.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Most nights, about 11 PM Indian time"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -14531,9 +14577,10 @@
     "results",
     "logo",
     "stages",
-    "sched"
+    "sched",
+    "at"
    ],
-   "at": 1798468200000
+   "at": 1798554600000
   },
   {
    "id": "forza-next",
@@ -15212,7 +15259,7 @@
    "logo": "",
    "stages": [],
    "sched": null,
-   "at": 1798473600000,
+   "at": 1798560000000,
    "keep": [
     "name",
     "org",
@@ -15463,11 +15510,11 @@
    "regions": [
     "Pakistan"
    ],
-   "start": "",
-   "end": "",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
    "regEnd": "",
    "ongoing": true,
-   "days": 0,
+   "days": 2,
    "prize": {
     "a": 50000,
     "c": "PKR",
@@ -15475,13 +15522,19 @@
    },
    "prizeText": "",
    "fee": null,
-   "feeText": "Not stated",
+   "feeText": "Slots full for season 5",
    "register": "https://www.youtube.com/@FYT_ESPORTS",
    "page": "https://www.youtube.com/@FYT_ESPORTS",
-   "about": "Clash of Elites had 50,000 rupees. Season 4 of the Ultimate Championship ended on 27 December. Sign-up runs through their Instagram, FYT ESPORTS.",
+   "about": "Ultimate Championship Season 5 started its final on 28 December. Season 4 was played on 26 and 27 December, so a new one comes every few days. Clash of Elites had 50,000 rupees. Sign-up runs through their Instagram, FYT ESPORTS.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2026-12-29",
+     "n": "Season 5 final, second night expected"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -15993,7 +16046,13 @@
    "about": "Free PUBG Mobile tournaments every day, solo and squad, for cash or in-game prizes. You sign up inside their app by watching a few short ads. Room number and password come in the app. The prize of each one is shown there before you join.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Free cups in the app every day"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -16713,7 +16772,13 @@
    "about": "Only the team that wins the match is paid. Ask in the group when the next room is.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Rooms during the live stream, most nights about 10:15 PM"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -16981,7 +17046,13 @@
    "about": "Paid places are advertised for most evenings, at 12:30 at night and 3:30 in the morning Indian time. A usual semi-final pays 50, 30 and 20 dollars. A grand final on 27 December paid 100, 30 and 20 dollars. Barbie sells places in the same finals, so do not buy twice.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Finals on most evenings, 12:30 AM and 3:30 AM Indian time"
+    }
+   ],
    "sched": {
     "times": [
      "20:00",
@@ -17380,7 +17451,13 @@
    "about": "Rooms open during the live stream, and it streams almost every day.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Rooms during the live stream, almost every day"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -17830,7 +17907,13 @@
    "about": "Rooms open during the live stream, with the room number and password on the screen.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2027-02-28",
+     "n": "Rooms during the live stream"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -20344,10 +20427,10 @@
     "Nepal"
    ],
    "start": "2026-12-28",
-   "end": "",
+   "end": "2026-12-30",
    "regEnd": "",
    "ongoing": true,
-   "days": 0,
+   "days": 3,
    "prize": {
     "a": 50000,
     "c": "NPR",
@@ -20358,13 +20441,24 @@
     "a": 0,
     "c": "NPR"
    },
-   "feeText": "Free",
+   "feeText": "Slots full",
    "register": "https://discord.gg/Y32fphHFJ5",
    "page": "https://www.youtube.com/watch?v=szE-024-94g",
-   "about": "The grand final is being played now, so this season is full. Day 1 was on 28 December. Registration opened on 6 December and was open to every team. Join the Discord now so you see season 2 in time.",
+   "about": "The grand final is on 28, 29 and 30 December, 4 matches a night from 4:45 PM Indian time (5:00 PM in Nepal). The team list is full. Registration was free and open to every team, so join the Discord now for season 2.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2026-12-29",
+     "n": "Grand final, day 2"
+    },
+    {
+     "d": "2026-12-30",
+     "e": "2026-12-30",
+     "n": "Grand final, day 3"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -20391,7 +20485,7 @@
   },
   {
    "id": "trinity-10k",
-   "name": "Trinity Battleground 10K League",
+   "name": "Trinity paid league, every night",
    "org": "trinity-hub",
    "orgName": "Trinity Esports Hub",
    "regions": [
@@ -20403,16 +20497,22 @@
    "ongoing": true,
    "days": 0,
    "prize": null,
-   "prizeText": "10,000 cash (currency not stated)",
+   "prizeText": "Cash. 10,000 Nepali rupees on 10K League nights, ask for the other nights",
    "fee": null,
    "feeText": "Paid, the amount is on Discord",
    "register": "https://discord.gg/46fXsZJ6pr",
    "page": "https://www.youtube.com/watch?v=FW4G8S7-6ig",
-   "about": "One night, squads. A new one runs every few days, and the matches start at 8:50 in the evening. The organiser does not write the currency or the time zone, so ask both on Discord. The teams are mostly from Nepal.",
+   "about": "One night, about 22 squads. Its caster writes that the paid league is live every day at 8:50 PM Nepal time. On some nights it is the Trinity Battleground 10K League. Ask for a slot, the fee and the prize on Discord.",
    "results": [],
    "logo": "",
    "stages": [],
-   "sched": null,
+   "sched": {
+    "times": [
+     "20:50"
+    ],
+    "zone": "Asia/Kathmandu",
+    "on": "daily"
+   },
    "keep": [
     "name",
     "org",
@@ -20490,7 +20590,7 @@
   },
   {
    "id": "devils-next",
-   "name": "Devils Showdown, next season",
+   "name": "Devils Showdown Battle 10K",
    "org": "devils-np",
    "orgName": "Devils Esports",
    "regions": [
@@ -20501,13 +20601,17 @@
    "regEnd": "",
    "ongoing": true,
    "days": 0,
-   "prize": null,
+   "prize": {
+    "a": 10000,
+    "c": "NPR",
+    "k": "total"
+   },
    "prizeText": "Not stated in public",
    "fee": null,
-   "feeText": "Not stated, ask on Discord",
+   "feeText": "700 a team in season 17, probably Nepali rupees",
    "register": "https://discord.gg/2tkYjvTMBw",
-   "page": "https://www.youtube.com/watch?v=zfo3FaPTaIg",
-   "about": "A short series, season 11 was played on two days with about 20 teams. New seasons come often. Ask on Discord for the next date, the prize and the fee.",
+   "page": "https://www.youtube.com/watch?v=2Jcc_FLwDCU",
+   "about": "One night, 4 matches, about 22 squads, from 8:40 PM Nepal time. Season 16 was on 27 December and season 17 on 28 December, so a new one comes often. NTD Management runs it and FBL Esports streams it. Ask on Discord for the next night.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -21445,6 +21549,446 @@
    "register": "https://www.tiktok.com/@papagyi5",
    "page": "https://www.tiktok.com/@papagyi5/video/7719322896841133326",
    "about": "The Christmas one had 2 days of groups on 18 and 19 December and 2 days of finals on 26 and 27 December. It needed at least 30 teams. The next date is not announced.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "ssp-winter-league",
+   "name": "SSP Winter League, grand final",
+   "org": "ssp",
+   "orgName": "SSP Esports",
+   "regions": [
+    "Pakistan",
+    "Nepal",
+    "Bangladesh",
+    "Middle East"
+   ],
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 100000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated. Ask if a slot is left or for the next league",
+   "register": "https://wa.me/923213450072",
+   "page": "https://www.youtube.com/@sspesports",
+   "about": "Two nights, 28 and 29 December at 10:30 PM Pakistan time, 18 teams. 10 slots were still open when SSP posted it. The post says 100,000 without a currency, and SSP pays in Pakistani rupees.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798565400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "ssp-winter-splinter",
+   "name": "SSP Winter Splinter Season 1",
+   "org": "ssp",
+   "orgName": "SSP Esports",
+   "regions": [
+    "Pakistan",
+    "Nepal",
+    "Bangladesh",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 140000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on WhatsApp",
+   "register": "https://wa.me/34630991500",
+   "page": "https://sspstatify.com/tournaments",
+   "about": "SSP writes 140,000 Pakistani rupees, about 500 dollars. The semi-final was on 28 December at 8 PM and sent 6 teams to the pre-final. The dates of the pre-final and the grand final are not stated. Ask now if a slot is left.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "fbl-next",
+   "name": "FBL 5K and 8K leagues, next one",
+   "org": "fbl-np",
+   "orgName": "FBL Esports (Thakuri Gaming)",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "5,000 or 8,000 cash (currency not written, a Nepali organiser)",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/jWCcJNA7A",
+   "page": "https://www.youtube.com/watch?v=QxX7EYmv_8M",
+   "about": "Small leagues in the evening. The 5K League Season 3 was streamed on 26 and 27 December. Ask on Discord for the next one.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "paradise-rooms",
+   "name": "Paradise paid T3 scrims",
+   "org": "paradise",
+   "orgName": "Paradise Paid Scrims",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Paid scrims, amount posted on WhatsApp",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://whatsapp.com/channel/0029Vb6P96x0G0XZdSYurq30",
+   "page": "https://www.youtube.com/watch?v=YQxzKGTV0mE",
+   "about": "Follow the WhatsApp channel for slots, times and the fee.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "hina-rooms",
+   "name": "Hina Plays UC and cash rooms",
+   "org": "hina",
+   "orgName": "Hina Plays",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "200 to 500 Pakistani rupees cash or 60 UC a room",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://chat.whatsapp.com/D72vU2BVepm0aZwP2iKK0A",
+   "page": "https://www.youtube.com/channel/UCPSReMX16orObX042dHb_eg",
+   "about": "The 200 rupee room needs 10 kills and the win. One prize per player per day.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "nimra-rooms",
+   "name": "Nimra Playz 360 UC rooms",
+   "org": "nimra",
+   "orgName": "Nimra Playz",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "360 UC or cash for the winner",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://chat.whatsapp.com/FJObu6vYFs5KgY0xr2i2bB",
+   "page": "https://www.youtube.com/channel/UCxczynYbzvtbIbUokL_YMiA",
+   "about": "Your game ID must be level 50. PC, iPad and RedMagic are not allowed. Send a picture of your button layout to the group admin first.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "raiden-rooms",
+   "name": "MsRaiden UC and cash rooms",
+   "org": "raiden",
+   "orgName": "MsRaiden",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "360 UC and cash, varies",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/9CFJH6tE5R",
+   "page": "https://www.youtube.com/channel/UCTpnruFlIynfdnlDVtW3yOg",
+   "about": "Livik or Erangel. Your game ID must be level 40 to 50 or higher, and emulators are not allowed.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "floweryt-rooms",
+   "name": "Flower YT cash and UC rooms",
+   "org": "floweryt",
+   "orgName": "Flower YT",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash and UC, amount not stated",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/nR83f7nGcf",
+   "page": "https://www.youtube.com/channel/UCePV1W9YXBUyQecctyaEJJQ",
+   "about": "Rooms open during the evening stream. Ask on Discord for the room number.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "dektrian-rooms",
+   "name": "Dektrian prize rooms and cups",
+   "org": "dektrian",
+   "orgName": "Dektrian TV",
+   "regions": [
+    "Russia",
+    "Central Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash cups, 17,500 roubles in the last one",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/dektrian_tv",
+   "page": "https://www.youtube.com/watch?v=O8Glh8dpmVI",
+   "about": "Caster for Russia and Central Asia. Ask on Telegram for the next cup and who runs it.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -24512,7 +25056,7 @@
     "Pakistan"
    ],
    "about": "Pakistani community with daily scrims and its own cups, run through several WhatsApp groups.",
-   "members": "",
+   "members": "2,867 Discord members",
    "trust": "SOME",
    "why": [
     "Runs numbered cups with grand finals (Ignition Series S2, Championship Stage 2) and streams them live",
@@ -24523,6 +25067,18 @@
     {
      "label": "WhatsApp group",
      "url": "https://chat.whatsapp.com/BuxD6ar2QoF6UY5k7urCae"
+    },
+    {
+     "label": "WhatsApp group 7",
+     "url": "https://chat.whatsapp.com/IQWpH4ClY35KRGofLurntF"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/f4QmPTn8rY"
+    },
+    {
+     "label": "WhatsApp: 0315 6086178",
+     "url": "https://wa.me/923156086178"
     },
     {
      "label": "WhatsApp: 0304 8892073",
@@ -24557,10 +25113,17 @@
     "Runs a finals nearly every week and streams them (Rumble Showdown, Battle of Warriors S4)",
     "Its last Rumble Showdown, 18 to 21 December 2026, had a prize of 140,000 PKR: one night of pre-finals and three nights of finals",
     "Its Discord invite worked on 27 Dec 2026",
-    "Its old WhatsApp group link has expired, so ask on Discord for the new one",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "contacts": [
+    {
+     "label": "WhatsApp for league slots",
+     "url": "https://wa.me/923213450072"
+    },
+    {
+     "label": "WhatsApp for Winter Splinter",
+     "url": "https://wa.me/34630991500"
+    },
     {
      "label": "Discord",
      "url": "https://discord.gg/DKfpxS4PCF"
@@ -24727,6 +25290,10 @@
     {
      "label": "WhatsApp: 0331 3155683",
      "url": "https://wa.me/923313155683"
+    },
+    {
+     "label": "WhatsApp to join the group",
+     "url": "https://wa.me/923032384037"
     },
     {
      "label": "YouTube: tungsten.esports",
@@ -28121,15 +28688,18 @@
      "url": "https://discord.gg/2tkYjvTMBw"
     },
     {
+     "label": "Discord of FBL Esports, which streams it",
+     "url": "https://discord.gg/jWCcJNA7A"
+    },
+    {
      "label": "YouTube stream of season 11",
      "url": "https://www.youtube.com/watch?v=zfo3FaPTaIg"
     }
    ],
    "trust": "UNPROVEN",
    "why": [
-    "Seasons 5 to 11 were streamed on YouTube, with the team lists",
     "Its Discord invite worked on 28 Dec 2026",
-    "It does not write its prizes in public",
+    "The entry fee and the full team list of season 17 are written under the stream",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
@@ -28730,6 +29300,227 @@
    "lang": "tr",
    "youtube": "",
    "added": "2026-12-28"
+  },
+  {
+   "id": "fbl-np",
+   "name": "FBL Esports (Thakuri Gaming)",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Nepali team and caster with its own small one night leagues.",
+   "members": "264 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/jWCcJNA7A"
+    },
+    {
+     "label": "YouTube: Thakuri Gaming 1",
+     "url": "https://www.youtube.com/channel/UCPoaOW8yNIvGQ7xioWrth8A"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "5K League Season 3 and 8K League Season 2 were streamed in December 2026",
+    "Its Discord invite worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "paradise",
+   "name": "Paradise Paid Scrims",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Paid T3 scrims for teams.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp channel",
+     "url": "https://whatsapp.com/channel/0029Vb6P96x0G0XZdSYurq30"
+    },
+    {
+     "label": "YouTube of a player",
+     "url": "https://www.youtube.com/watch?v=YQxzKGTV0mE"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its WhatsApp channel link worked on 29 Dec 2026",
+    "Teams stream its T3 scrims on YouTube",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "hina",
+   "name": "Hina Plays",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Streamer who opens custom rooms with prizes during the live stream.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/D72vU2BVepm0aZwP2iKK0A"
+    },
+    {
+     "label": "Instagram: hinaplays",
+     "url": "https://www.instagram.com/hinaplays"
+    },
+    {
+     "label": "YouTube: Hina Plays",
+     "url": "https://www.youtube.com/channel/UCPSReMX16orObX042dHb_eg"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its WhatsApp group link worked on 29 Dec 2026",
+    "The room rules and prizes are written under the stream",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "nimra",
+   "name": "Nimra Playz",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Streamer who opens custom rooms with prizes during the live stream.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/FJObu6vYFs5KgY0xr2i2bB"
+    },
+    {
+     "label": "Instagram: nimra_playz",
+     "url": "https://www.instagram.com/nimra_playz"
+    },
+    {
+     "label": "YouTube: Nimra Playz",
+     "url": "https://www.youtube.com/channel/UCxczynYbzvtbIbUokL_YMiA"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its WhatsApp group link worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "raiden",
+   "name": "MsRaiden",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Streamer who opens custom rooms with prizes during the live stream.",
+   "members": "1,201 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/9CFJH6tE5R"
+    },
+    {
+     "label": "Instagram: ms_raiden",
+     "url": "https://www.instagram.com/ms_raiden/"
+    },
+    {
+     "label": "YouTube: MsRaidenYT",
+     "url": "https://www.youtube.com/channel/UCTpnruFlIynfdnlDVtW3yOg"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its Discord invite worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "floweryt",
+   "name": "Flower YT",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Streamer who opens custom rooms with prizes during the live stream.",
+   "members": "344 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/nR83f7nGcf"
+    },
+    {
+     "label": "Instagram: flower__yt",
+     "url": "https://www.instagram.com/flower__yt"
+    },
+    {
+     "label": "YouTube: Flower YT",
+     "url": "https://www.youtube.com/channel/UCePV1W9YXBUyQecctyaEJJQ"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its Discord invite worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dektrian",
+   "name": "Dektrian TV",
+   "regions": [
+    "Russia",
+    "Central Asia"
+   ],
+   "about": "Streamer who opens custom rooms with prizes during the live stream.",
+   "members": "136 Discord members",
+   "contacts": [
+    {
+     "label": "Telegram",
+     "url": "https://t.me/dektrian_tv"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/Qjp9ewfTKR"
+    },
+    {
+     "label": "YouTube stream",
+     "url": "https://www.youtube.com/watch?v=O8Glh8dpmVI"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "It streams community cups, the last one was N1 Tajikistan Season 2 on 27 December with 17,500 roubles",
+    "Its Discord invite worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
   }
  ],
  "safety": [

@@ -276,7 +276,7 @@ def main(count, start=None):
     now = dt.datetime.now(dt.timezone.utc)
     today = str((now + dt.timedelta(hours=5.5)).date())
     queries = [q for q in QUERIES if q.strip()]
-    start = int(now.timestamp() // 3600) * PER_RUN if start is None else start
+    start = int(now.timestamp() // 1800) * PER_RUN if start is None else start
     seen, added, searched = set(), 0, 0
     turn, called = start // PER_RUN * NAMES_PER_RUN, names(data['orgs'])
     wanted_now = [queries[(start + i) % len(queries)] for i in range(min(count, len(queries)))] + [called[(turn + i) % len(called)] for i in range(min(NAMES_PER_RUN, len(called)))]
