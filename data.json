@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T12:09Z",
+ "checked": "2026-12-28T12:17Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -20487,6 +20487,154 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "devils-next",
+   "name": "Devils Showdown, next season",
+   "org": "devils-np",
+   "orgName": "Devils Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated in public",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/2tkYjvTMBw",
+   "page": "https://www.youtube.com/watch?v=zfo3FaPTaIg",
+   "about": "A short series, season 11 was played on two days with about 20 teams. New seasons come often. Ask on Discord for the next date, the prize and the fee.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "red-valley-next",
+   "name": "Esports Festival Nepal, next one",
+   "org": "red-valley",
+   "orgName": "Red Valley Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not announced",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.com/invite/4eAXDayhYv",
+   "page": "https://www.youtube.com/watch?v=neAwfnpBn5c",
+   "about": "A LAN in Kathmandu. The 2026 finals were in October. The next date is not announced, so join the Discord to see it in time. They also run Free Fire and Mobile Legends, so check that it is the PUBG Mobile one.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "cirkle-next",
+   "name": "Cirkle Gaming Arena, next one",
+   "org": "cirkle-bd",
+   "orgName": "Cirkle Gaming Arena",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 2000000,
+    "c": "BDT",
+    "k": "in the last one"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "BDT"
+   },
+   "feeText": "Free",
+   "register": "https://cirkle.tickify.live",
+   "page": "https://cirkle.tickify.live",
+   "about": "One of the biggest prizes in Bangladesh: 600,000 taka for the winner last time. Registration was only open from 18 to 24 November 2026. Every team needs a Cirkle number that starts with 016. The next one is not announced.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -27118,6 +27266,99 @@
    "logo": "",
    "lang": "ar",
    "youtube": "pridexesports",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "devils-np",
+   "name": "Devils Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Nepali organiser of the Devils Showdown series, also written DVL Showdown Battle. It was already at season 11 in July 2026.",
+   "members": "266 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/2tkYjvTMBw"
+    },
+    {
+     "label": "YouTube stream of season 11",
+     "url": "https://www.youtube.com/watch?v=zfo3FaPTaIg"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Seasons 5 to 11 were streamed on YouTube, with the team lists",
+    "Its Discord invite worked on 28 Dec 2026",
+    "It does not write its prizes in public",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "red-valley",
+   "name": "Red Valley Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Organiser of Esports Festival 2026 in Kathmandu, sponsored by Xtreme Energy Drink.",
+   "members": "3,401 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.com/invite/4eAXDayhYv"
+    },
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/RedValleyEsports"
+    },
+    {
+     "label": "Instagram: redvalleyesports",
+     "url": "https://www.instagram.com/redvalleyesports/"
+    },
+    {
+     "label": "YouTube: redvalleyesports",
+     "url": "https://www.youtube.com/@redvalleyesports"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "The PUBG Mobile finals were played at Baneshwor Hills and streamed on 3 Oct 2026",
+    "The Esports Association of Nepal is named as a supporter",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "redvalleyesports",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "cirkle-bd",
+   "name": "Cirkle Gaming Arena",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Gaming event of the mobile brand Cirkle in Bangladesh.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Registration page",
+     "url": "https://cirkle.tickify.live"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "The registration page lists every prize place by place",
+    "Run by a phone company brand",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "bn",
+   "youtube": "",
    "added": "2026-12-28"
   }
  ],
