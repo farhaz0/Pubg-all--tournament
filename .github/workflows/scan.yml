@@ -1,7 +1,8 @@
 name: Find new streams
 on:
   schedule:
-    - cron: '43 * * * *'
+    # GitHub skips many scheduled runs, so it is asked twice an hour.
+    - cron: '13,43 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
