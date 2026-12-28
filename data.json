@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T22:56Z",
+ "checked": "2026-12-28T01:04Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -291,29 +291,12 @@
    "regEnd": "",
    "ongoing": false,
    "days": 1,
-   "prize": {
-    "a": 60.0,
-    "c": "USD",
-    "k": "first"
-   },
+   "prize": null,
    "fee": null,
    "register": "https://t.me/nixxanka",
    "page": "https://pubgm.eu/tournaments/christmas-female-event-by-zverivdele~vc108a78l5b4yof626rkd8uh",
    "about": "",
-   "results": [
-    {
-     "team": "Nervous Empire",
-     "prize": "60 USD"
-    },
-    {
-     "team": "YIKES AWE",
-     "prize": "35 USD"
-    },
-    {
-     "team": "FOXESVDELE",
-     "prize": "25 USD"
-    }
-   ],
+   "results": [],
    "logo": "https://api.euroelite.online/uploads/large_96405_152098a600.jpg",
    "stages": [
     {
@@ -19467,6 +19450,45 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "qlc2e9zjz4nyi0ssm764q8vg",
+   "name": "MRX Winter Championship 2027",
+   "org": "qc3gka8u8kd7wmwzq3637k0l",
+   "orgName": "MRX Europe",
+   "regions": [
+    "Europe"
+   ],
+   "start": "2027-01-29",
+   "end": "2027-02-03",
+   "regEnd": "2027-01-28",
+   "ongoing": false,
+   "days": 6,
+   "prize": null,
+   "fee": null,
+   "register": "https://discord.gg/fZ3NZHqsG",
+   "page": "https://pubgm.eu/tournaments/mrx-winter-championship-2027~qlc2e9zjz4nyi0ssm764q8vg",
+   "about": "Organized by MRX Esports, the Winter Championship brings PUBG Mobile teams together for an exciting and competitive tournament. Throughout the tournament, teams will showcase their skills, teamwork, and determination as they compete for the championship title. Tournament Details Game: PUBG Mobile Format: Squad (4 Players) Scoring: Official Placement & Elimination Points Tournament: MRX Winter Championship Organizer: MRX Esports",
+   "results": [],
+   "logo": "https://api.euroelite.online/uploads/large_474617_887adb0abc.png",
+   "stages": [
+    {
+     "d": "2027-01-29",
+     "e": "2027-01-29",
+     "n": "MRX Winter Championship A Group"
+    },
+    {
+     "d": "2027-01-31",
+     "e": "2027-01-31",
+     "n": "MRX Winter Championship B Group"
+    },
+    {
+     "d": "2027-02-01",
+     "e": "2027-02-03",
+     "n": "MRX Winter Championship 2027"
+    }
+   ],
+   "sched": null
   }
  ],
  "orgs": [
@@ -25592,33 +25614,33 @@
  ],
  "rates": {
   "USD": 1,
-  "INR": 92.951312,
-  "EUR": 0.934427,
-  "GBP": 0.782015,
-  "RUB": 82.174129,
-  "TRY": 51.6486,
-  "PKR": 276.44303,
-  "NPR": 148.721866,
-  "BDT": 124.934647,
-  "UZS": 12061.923094,
-  "KZT": 459.514398,
-  "ETB": 161.159346,
-  "NGN": 1395.269188,
-  "ZAR": 17.737802,
-  "MNT": 3615.408859,
-  "IDR": 18431.033576,
-  "MYR": 4.158475,
-  "EGP": 53.878254,
+  "INR": 92.997585,
+  "EUR": 0.934731,
+  "GBP": 0.782006,
+  "RUB": 82.017339,
+  "TRY": 51.650732,
+  "PKR": 276.637937,
+  "NPR": 148.800377,
+  "BDT": 125.192794,
+  "UZS": 12303.855735,
+  "KZT": 456.20175,
+  "ETB": 161.347847,
+  "NGN": 1395.698493,
+  "ZAR": 17.74423,
+  "MNT": 3610.885386,
+  "IDR": 18438.856165,
+  "MYR": 4.159219,
+  "EGP": 53.881528,
   "SAR": 3.75,
   "AED": 3.6725,
-  "LKR": 333.240176,
-  "KGS": 87.453161,
-  "UAH": 44.892831,
+  "LKR": 333.355399,
+  "KGS": 87.466434,
+  "UAH": 44.89187,
   "QAR": 3.64,
-  "IQD": 1513.784267,
-  "PHP": 64.112743,
-  "BRL": 5.648306,
-  "KWD": 0.311721,
+  "IQD": 1512.890194,
+  "PHP": 64.118744,
+  "BRL": 5.648619,
+  "KWD": 0.311233,
   "BHD": 0.376,
   "OMR": 0.384497
  }
