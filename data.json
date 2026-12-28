@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T13:37Z",
+ "checked": "2026-12-28T13:43Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -20736,6 +20736,100 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "ren-48h",
+   "name": "48 Hours of Glory, next season",
+   "org": "ren-id",
+   "orgName": "REN Events",
+   "regions": [
+    "Indonesia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated in public",
+   "fee": null,
+   "feeText": "Not stated, ask on WhatsApp",
+   "register": "https://wa.me/6282246909221",
+   "page": "https://www.youtube.com/watch?v=LdHQ_3Rp9dU",
+   "about": "Two days, 5 matches a day, from about 5:30 PM Indian time. Season 3 was played in December 2026. The next date is not announced. They also run cups for sponsors and a community league, so ask what is open now and if teams from other countries can play.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "uca-cup-next",
+   "name": "Cabinet of Ministers Cup, next one",
+   "org": "uca-uz",
+   "orgName": "Uzbekistan Cybersport Association",
+   "regions": [
+    "Uzbekistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "60 million som cash in 2026 (about $4,900 or ₹4.5 lakh), shared by two games",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/ucauz",
+   "page": "https://t.me/s/ucauz",
+   "about": "Only for citizens of Uzbekistan, every player must show an Uzbek passport or ID. One day of online qualifiers, then a one day LAN final for 16 teams. In 2026 registration was open for only 3 days, from 18 to 21 December. The prize was for PUBG Mobile and Counter-Strike 2 together, and the split is not stated in the post.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -27528,6 +27622,82 @@
    "logo": "",
    "lang": "ne",
    "youtube": "DOTS.Esports",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "ren-id",
+   "name": "REN Events",
+   "regions": [
+    "Indonesia"
+   ],
+   "about": "Indonesian event company that runs and streams short PUBG Mobile tournaments, about one every week in December 2026.",
+   "members": "15,900 Instagram followers",
+   "contacts": [
+    {
+     "label": "WhatsApp",
+     "url": "https://wa.me/6282246909221"
+    },
+    {
+     "label": "Instagram: renevents.official",
+     "url": "https://www.instagram.com/renevents.official/"
+    },
+    {
+     "label": "All its links",
+     "url": "https://linktr.ee/renevents"
+    },
+    {
+     "label": "YouTube: renevents.official",
+     "url": "https://www.youtube.com/@renevents.official"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "It ran 48 Hours of Glory for three seasons",
+    "Verified Instagram account with 15,900 followers, and 18,700 on YouTube",
+    "The WhatsApp number is on its own link page",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
+   "youtube": "renevents.official",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "uca-uz",
+   "name": "Uzbekistan Cybersport Association",
+   "regions": [
+    "Uzbekistan"
+   ],
+   "about": "The national esports association of Uzbekistan. It runs the Cabinet of Ministers Cup every December.",
+   "members": "2,810 Telegram members",
+   "contacts": [
+    {
+     "label": "Telegram",
+     "url": "https://t.me/ucauz"
+    },
+    {
+     "label": "Website",
+     "url": "https://uca.uz"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/uca.uz/"
+    },
+    {
+     "label": "YouTube: uca_uz",
+     "url": "https://www.youtube.com/@uca_uz"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "The cup was played in 2025 and 2026, and the winners were posted",
+    "The digital and sport ministries are named as partners",
+    "The full rules are public",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uz",
+   "youtube": "uca_uz",
    "added": "2026-12-28"
   }
  ],
