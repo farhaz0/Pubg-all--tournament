@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T23:21Z",
+ "checked": "2026-12-28T23:33Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -16084,7 +16084,8 @@
    "orgName": "Murphy Brothers (Tajikistan)",
    "regions": [
     "Central Asia",
-    "Russia"
+    "Russia",
+    "Europe"
    ],
    "start": "",
    "end": "",
@@ -16092,16 +16093,16 @@
    "ongoing": true,
    "days": 0,
    "prize": {
-    "a": 10000,
+    "a": 5000,
     "c": "RUB",
-    "k": "in the last one"
+    "k": "total"
    },
-   "prizeText": "",
+   "prizeText": "Cash in season 13. First 2,500, second 1,500, third 1,000 roubles",
    "fee": null,
-   "feeText": "Not stated",
-   "register": "https://t.me/RoninPM_pubg",
-   "page": "",
-   "about": "Season 13 on 25 December had 10,000 roubles, the one on 20 December 5,000 roubles. Two places are kept for paid entry each time. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "feeText": "Free in season 13",
+   "register": "https://t.me/nvrmore777",
+   "page": "https://t.me/murphybrothers",
+   "about": "One final evening with 16 teams from CIS and EU. Season 13 was on 25 December at 9 PM Moscow time. The organiser wrote 5,000 roubles and the caster wrote 10,000, so ask which is right. The next one is not announced yet. The same organiser runs the N1 Tajikistan Tournament. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -22260,7 +22261,7 @@
    "feeText": "Free with sponsor links. VIP slots are sold",
    "register": "https://t.me/tourbyCalibrity",
    "page": "",
-   "about": "A season takes one week, with matches at 8 PM Kyiv time. Season 4 is not announced yet. The rules say players from Russia cannot take part. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "about": "A season takes one week, with matches at 8 PM Kyiv time. The same people ran a one-night VERSACE event on 28 December with 10,000 hryvnia and a 500 hryvnia slot. Season 4 is not announced yet. The rules say players from Russia cannot take part. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -22737,6 +22738,324 @@
    "register": "https://t.me/neMeow",
    "page": "https://t.me/Limitless_pubgm",
    "about": "Five of fifteen slots were booked by the night of 28 December. The last events started at 9:30 PM Moscow time, midnight in India. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "flyqe-kama",
+   "name": "FLYQE UC and KAMA RENT tournament",
+   "org": "flyqe",
+   "orgName": "FLYQE UC and KAMA RENT",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "2026-12-27",
+   "end": "2027-01-08",
+   "regEnd": "2026-12-30",
+   "ongoing": true,
+   "days": 13,
+   "prize": {
+    "a": 200,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash for the top three",
+   "fee": null,
+   "feeText": "Free with sponsor links. A VIP slot in the first stage was 100 roubles, about $1.30",
+   "register": "https://t.me/flyqekamacup",
+   "page": "https://t.me/flyqeuc",
+   "about": "The last first-stage groups play on 29 and 30 December at 6 PM and 9 PM Moscow time, which is 8:30 PM and 11:30 PM in India. Quarter-finals are on 2 to 4 January, the semi-final on 6 January and the final on 8 January. The region is CIS and EU. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798556400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "dreamarmy-rooms",
+   "name": "DREAM ARMY prize rooms",
+   "org": "dreamarmy",
+   "orgName": "DREAM ARMY",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "UC. On 25 December it was 1,440 UC, 2,640 UC and 1,440 UC for the three winners",
+   "fee": null,
+   "feeText": "Free, you follow the sponsor channels first",
+   "register": "https://t.me/mngDREAM",
+   "page": "https://t.me/dreamarmyclan",
+   "about": "Three rooms in one evening. The next date is posted on the channel. Your account must be level 60 or higher, and the winner must send a 10 minute recording. Emulators are not allowed.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "lukomorye-s6",
+   "name": "LUKOMORYE Tournament, season 6",
+   "org": "lukomorye",
+   "orgName": "LUKOMORYE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 15000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/pushkintournament",
+   "page": "",
+   "about": "The announcement is planned for 7 January 2027, with 180 teams. The match dates are not stated yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "afterly-next",
+   "name": "AFTERLY event, next one",
+   "org": "afterly",
+   "orgName": "AFTERLY Tournaments",
+   "regions": [
+    "Central Asia",
+    "Russia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 15000,
+    "c": "KGS",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last duo event. First 6,000, second 4,000, third 2,500 som",
+   "fee": {
+    "a": 550,
+    "c": "KGS"
+   },
+   "feeText": "per team in the last one",
+   "register": "https://t.me/albinaoceann",
+   "page": "https://t.me/AFTERLYEVENT",
+   "about": "Five matches in one evening from 7 PM Moscow time. The last event was on 3 December and the next one is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "prodigex-scrims",
+   "name": "PRODIGEX Practical Games",
+   "org": "prodigex",
+   "orgName": "PRODIGEX Practical Games",
+   "regions": [
+    "Ukraine",
+    "Europe"
+   ],
+   "start": "2027-01-04",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 1000,
+    "c": "UAH",
+    "k": "each session"
+   },
+   "prizeText": "Cash. First 500, second 300, third 200 hryvnia on 16 December",
+   "fee": null,
+   "feeText": "16 free slots and 5 VIP slots each evening",
+   "register": "https://t.me/PRODIGEX_PRACTICAL",
+   "page": "",
+   "about": "They are on holiday until 4 January. After that they play on Monday and Wednesday at 9 PM Kyiv time. The group is for Ukrainian teams, so ask before you register.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1799089200000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "bh-project",
+   "name": "BH PROJECT tournament",
+   "org": "csl",
+   "orgName": "CSL Project and SU-30SM",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Amount not stated in the slot posts",
+   "fee": {
+    "a": 100,
+    "c": "RUB"
+   },
+   "feeText": "for a first-stage VIP slot, 300 roubles for a quarter-final slot. Some slots were free",
+   "register": "https://t.me/HEADTRICK2",
+   "page": "",
+   "about": "The first stage ended on 24 December and the quarter-finals were on 26 December. Its later stage was streamed by KALAMBOOR. Ask the same people for the next season. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -27059,17 +27378,24 @@
    "name": "Murphy Brothers (Tajikistan)",
    "regions": [
     "Central Asia",
-    "Russia"
+    "Russia",
+    "Europe"
    ],
-   "about": "Tajik clan with a prize event about every week. Shown live by the casters Ronin and Maaloy.",
-   "members": "",
-   "trust": "UNPROVEN",
-   "why": [
-    "Reached season 13 on 25 Dec 2026, streamed",
-    "I found no direct contact, so ask the caster who sells the slots",
-    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
-   ],
+   "about": "Tajik clan with a prize event about every week, run with NVRMORE. Shown live by the casters Ronin and Maaloy.",
+   "members": "116 on the channel",
    "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/nvrmore777"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/murphybrothers"
+    },
+    {
+     "label": "Telegram group: NVRMORE",
+     "url": "https://t.me/nvrmoreprojects"
+    },
     {
      "label": "Caster Ronin on Telegram",
      "url": "https://t.me/RoninPM_pubg"
@@ -27079,9 +27405,16 @@
      "url": "https://t.me/hiddMaloy"
     }
    ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Results with prize money were posted on 21 and 25 December, and the last event was season 13",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
    "logo": "",
    "lang": "ru",
-   "youtube": ""
+   "youtube": "",
+   "added": "2026-12-29"
   },
   {
    "id": "niklos",
@@ -30623,6 +30956,171 @@
    ],
    "logo": "",
    "lang": "ar",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "flyqe",
+   "name": "FLYQE UC and KAMA RENT",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Two shops that run a four-stage squad tournament together.",
+   "members": "2,080 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: organiser",
+     "url": "https://t.me/amirkwd"
+    },
+    {
+     "label": "Telegram: staff and slots",
+     "url": "https://t.me/papillonochka"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/flyqekamacup"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/flyqeuc"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Teams were being accepted in the group on 28 and 29 December 2026",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dreamarmy",
+   "name": "DREAM ARMY",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Media clan that gives UC in open custom rooms with a streamer.",
+   "members": "28,400 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: manager",
+     "url": "https://t.me/mngDREAM"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/dreamarmyclan"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Rooms with prizes were posted for 11, 25 and 27 December 2026, streamed by MILKA and Dektrian TV",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "lukomorye",
+   "name": "LUKOMORYE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Runs its own squad tournament, now preparing season 6.",
+   "members": "1,190 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: organiser",
+     "url": "https://t.me/pycb14"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/pushkintournament"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "It also supported the A LOW BLOW and ZVERIvDELE tournaments in December",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "afterly",
+   "name": "AFTERLY Tournaments",
+   "regions": [
+    "Central Asia",
+    "Russia"
+   ],
+   "about": "Kyrgyz organiser of one-evening squad and duo events.",
+   "members": "207 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/albinaoceann"
+    },
+    {
+     "label": "Telegram: slots, second admin",
+     "url": "https://t.me/a1iyushaa"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/AFTERLYEVENT"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Winners of three events were posted in November and December 2026",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "prodigex",
+   "name": "PRODIGEX Practical Games",
+   "regions": [
+    "Ukraine",
+    "Europe"
+   ],
+   "about": "Ukrainian paid scrims with free and VIP slots, two evenings a week.",
+   "members": "692 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/PRODIGEX_PRACTICAL"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/ProdigexUA"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Results of 16 December were posted with the prizes",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uk",
    "youtube": "",
    "added": "2026-12-29"
   }
