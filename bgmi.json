@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T03:13Z",
+ "checked": "2026-12-28T10:17Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -1633,6 +1633,114 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "bg-perceptron-27",
+   "name": "Perceptron 27 BGMI",
+   "org": "bg-perceptron",
+   "orgName": "Perceptron, RKMVERI (Belur, Howrah)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 3000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 50,
+    "c": "INR"
+   },
+   "feeText": "per player",
+   "register": "https://cs.rkmvu.ac.in/perceptron-27-regn-form",
+   "page": "https://cs.rkmvu.ac.in/perceptron-27-regn-form",
+   "about": "Online, on 8 January. Every player registers alone and the organisers put the team together later. The form asks for your college or organisation and an ID proof. A student card is accepted, so you do not need to upload Aadhaar.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-corazon-27",
+   "name": "The Gameverse: Beyond the Zone",
+   "org": "bg-corazon",
+   "orgName": "Corazon, Jhargram Medical College",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 2,
+   "prize": {
+    "a": 5000,
+    "c": "INR",
+    "k": "up to"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 250,
+    "c": "INR"
+   },
+   "feeText": "per team",
+   "register": "tel:+919163719165",
+   "page": "",
+   "about": "Online, between college teams, on 8 and 9 January. Only the first 16 teams play. The poster says the prize can change with the number of teams. The last day to register is not stated. You must record your screen in every match.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -2547,6 +2655,75 @@
    "why": [
     "Codex, one of my helpers, found it in a Reddit post. Reddit blocked me, so I could not read the post myself",
     "The organiser gave two different dates",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-perceptron",
+   "name": "Perceptron, RKMVERI (Belur, Howrah)",
+   "regions": [
+    "India"
+   ],
+   "about": "Computer science fest of Ramakrishna Mission Vivekananda Educational and Research Institute.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Phone: 74398 71514",
+     "url": "tel:+917439871514"
+    },
+    {
+     "label": "Phone: 70440 56219",
+     "url": "tel:+917044056219"
+    },
+    {
+     "label": "Registration form",
+     "url": "https://cs.rkmvu.ac.in/perceptron-27-regn-form"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "The registration form is on the institute's own website and lists BGMI",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-corazon",
+   "name": "Corazon, Jhargram Medical College",
+   "regions": [
+    "India"
+   ],
+   "about": "College fest of Jhargram Government Medical College, West Bengal.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Snigdhajit Routh: 91637 19165",
+     "url": "tel:+919163719165"
+    },
+    {
+     "label": "Md Tanzim Ali Molla: 98360 80661",
+     "url": "tel:+919836080661"
+    },
+    {
+     "label": "Instagram: corazon_jgmch",
+     "url": "https://www.instagram.com/corazon_jgmch/"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:jgmch.corazon@gmail.com"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Advertised on the fest's own Facebook page",
+    "I found no past winners",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",

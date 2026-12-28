@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T09:58Z",
+ "checked": "2026-12-28T10:17Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -19473,12 +19473,12 @@
    },
    "feeText": "per team",
    "register": "https://sspstatify.com/tournaments",
-   "page": "https://sspstatify.com/tournaments",
+   "page": "https://chat.whatsapp.com/GcQSqTaklea1im4ABH2Z5O",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
-   "about": "Starts 15 January, 8:30 PM Indian time. Registration closes 13 January, 12:30 AM. 31 of 32 slots are free. Prizes: 1st - 3000 2nd - 1500 3rd - 1000 4th - free slot TOP KILLS - 500. The site does not name the currency, I took PKR. Ask if a team from your country can join before you pay.",
+   "about": "Two groups play on 15 and 16 January and the final is on 17 January, at 8:30 PM Indian time. The top 8 of each group reach the final. The two adverts do not agree: the website says 6,000 in prizes and 32 slots, the Facebook post says 10,000 PKR and 40 teams. Ask which one is right before you pay. Registration on the website closes on 13 January, 12:30 AM. The page link opens its WhatsApp community. Ask if a team from your country can join.",
    "keep": [
     "name",
     "org",
@@ -19953,6 +19953,109 @@
    "register": "https://www.instagram.com/alep.esports?cplk=ZHBwMzVocGYzMGc=",
    "page": "",
    "about": "The final on 27 December paid 30 euro for first and 20 for second, at 12:30 at night Indian time. The next date is not stated. The server is mainly Greek.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "st9-smash-27",
+   "name": "New Year Smash Cup 2027",
+   "org": "st9-esports",
+   "orgName": "ST9 Esports (Secret Team Nine)",
+   "regions": [
+    "Europe",
+    "Bangladesh"
+   ],
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 3,
+   "prize": {
+    "a": 30000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/st9esports",
+   "page": "https://discord.gg/st9esports",
+   "about": "Registration opens on 1 January. Only 16 teams, and matches are on 12, 13 and 14 January. The post says the region is Europe. The match time is not stated. Ask if a team from your country can join.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "delta-fest-27",
+   "name": "Delta Esports New Year Fest 2027",
+   "org": "delta-force-bd",
+   "orgName": "Delta Esports and Power Blood",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 15000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/aGKfWYvAa",
+   "page": "https://discord.gg/aGKfWYvAa",
+   "about": "Registration opened on 25 December. 180 slots. The match dates, the fee and who can join are not stated. Ask on Discord before you pay.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -26268,6 +26371,57 @@
    "why": [
     "I saw its advert on Discord on 28 December 2026",
     "Its payment proof channel was empty when I looked",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "st9-esports",
+   "name": "ST9 Esports (Secret Team Nine)",
+   "regions": [
+    "Europe",
+    "Bangladesh"
+   ],
+   "about": "Runs PUBG Mobile tournaments with Team Silent Vengeance (TSV). Prizes are in Bangladeshi taka.",
+   "members": "2,522 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/st9esports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I read its Facebook post on 28 December 2026",
+    "I found no list of past winners for this cup",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "delta-force-bd",
+   "name": "Delta Esports and Power Blood",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Bangladeshi teams running a New Year tournament together.",
+   "members": "580 Discord members",
+   "contacts": [
+    {
+     "label": "Discord, link works until 23 January",
+     "url": "https://discord.gg/aGKfWYvAa"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I read its Facebook post on 28 December 2026",
+    "The Discord is small and I found no past winners",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
