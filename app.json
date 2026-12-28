@@ -1,7 +1,7 @@
 {
- "code": 8,
- "name": "2.6",
- "apk": "PUBG-tournament-finder-2.6.apk",
- "sha256": "ffc439b16a2afbe6cdf8345e3ee309fe0f852cad309bba74a31753ac2862778f",
- "notes": "A new look: the best tournament on a battle map, clear cards, dates in front. The new list shows in about 3 seconds."
+ "code": 9,
+ "name": "2.7",
+ "apk": "PUBG-tournament-finder-2.7.apk",
+ "sha256": "3ba0436cad6cc86122e0487c939ec7e20ee12d55b6d9ee21f57b00c5ed993bb8",
+ "notes": "Simpler and calmer: less text on every card, long lists are folded, and filters are behind the search button."
 }
