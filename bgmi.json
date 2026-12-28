@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T12:09Z",
+ "checked": "2026-12-28T16:40Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -1943,6 +1943,56 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "bg-telugu-5",
+   "name": "Crash League season 5",
+   "org": "bg-telugu",
+   "orgName": "Telugu Esports Community",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-22",
+   "end": "2027-01-27",
+   "regEnd": "2027-01-10",
+   "ongoing": true,
+   "days": 6,
+   "prize": null,
+   "prizeText": "Not stated for this season. Season 4 was ₹25,000 cash",
+   "fee": {
+    "a": 0,
+    "c": "INR"
+   },
+   "feeText": "Free",
+   "register": "https://teluguesportscommunity.in/bgis-crash-league/register",
+   "page": "https://teluguesportscommunity.in/bgis-crash-league/",
+   "about": "Six days of practice league before BGIS 2027, for Telugu squads. The best 64 teams from the in-game qualifiers get in. The roadmap says registration is open until 10 January, but another part of the page says 22 January, so register before the 10th.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -3071,6 +3121,39 @@
    "logo": "",
    "lang": "hi",
    "youtube": "decoderislive",
+   "added": ""
+  },
+  {
+   "id": "bg-telugu",
+   "name": "Telugu Esports Community",
+   "regions": [
+    "India"
+   ],
+   "about": "Community for players from Andhra Pradesh and Telangana. It also runs a yearly LAN in Hyderabad.",
+   "members": "4,094 Discord members",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/GcLUabRQn9oGt0JlYjDlAX"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/WcYcrC7RaD"
+    },
+    {
+     "label": "Website",
+     "url": "https://teluguesportscommunity.in"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Four seasons were played before, and the winners are on the site",
+    "4,094 members on Discord",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
    "added": ""
   }
  ]

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T13:43Z",
+ "checked": "2026-12-28T16:40Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -20830,6 +20830,505 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "agc-online-next",
+   "name": "AGC Online, next PUBG Mobile cup",
+   "org": "agc-huawei",
+   "orgName": "AppGallery Gamers Cup (Huawei)",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "$3,100 cash in the last one (first place $1,600)",
+   "fee": null,
+   "feeText": "Not stated on the page",
+   "register": "https://discord.gg/3H44HuSAaw",
+   "page": "https://appgalleryfans.com/en/agc/agc-online-2-pubg-mobile",
+   "about": "The last one was played from 20 to 30 November 2026, on the Europe server in first person view (FPP). The page names the Middle East, the Gulf and Africa, so ask on Discord if a team from India can enter. The next date is not announced. Age 16 or older.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "s1-uk-3",
+   "name": "S1 The United Kingdom, 3rd edition",
+   "org": "s1-agency",
+   "orgName": "S1 Agency",
+   "regions": [
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 400,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/s1-agency",
+   "page": "https://www.tiktok.com/@mohebo/video/7721812245130497332",
+   "about": "Registration was opened on 21 December 2026. Phone, iPad and PC (emulator) players can all join. The match dates are not in the post, so ask on Discord if there is still a slot.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "s1-monthly",
+   "name": "S1 Monthly Cup",
+   "org": "s1-agency",
+   "orgName": "S1 Agency",
+   "regions": [
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "$200 cash in season 2",
+   "fee": {
+    "a": 0,
+    "c": "USD"
+   },
+   "feeText": "Free",
+   "register": "https://discord.gg/s1-agency",
+   "page": "https://www.tiktok.com/@mohebo/video/7718138775523642676",
+   "about": "Free for all teams, from any country. Season 2 opened on 11 December 2026. Ask on Discord for the date of the next one.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "sesa-sarex-next",
+   "name": "SAREX PUBG Mobile Open, next one",
+   "org": "sesa-my",
+   "orgName": "Sarawak Esports Association (SESA)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "RM25,000 cash in 2026 (about $6,000 or ₹5.6 lakh)",
+   "fee": null,
+   "feeText": "RM50 per team in 2026",
+   "register": "https://discord.gg/6txBa34DUJ",
+   "page": "https://luma.com/9lmjphkn",
+   "about": "Three days at Sarawak Sports Village in Kuching, 13 to 15 November 2026. First place was RM10,000. The form also had a place for teams from other countries. You must travel there. The next date is not announced.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "nextlevel-nubia",
+   "name": "nubia PUBG Mobile Community Tournament",
+   "org": "nextlevel-iq",
+   "orgName": "Next Level Esports (Iraq)",
+   "regions": [
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "10 million Iraqi dinar cash in 2026 (about $6,600 or ₹6.1 lakh)",
+   "fee": null,
+   "feeText": "Not stated, ask by email",
+   "register": "mailto:esports@nextlevel-iq.com",
+   "page": "https://iqesf.com/events/9dae379c-5656-4228-86a2-5ad778bee256",
+   "about": "TDM matches played in person in Iraq. It started on 3 October 2026 with six small weekly tournaments of 32 teams each, then a grand final. Ask by email about the next one.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "npesm-next",
+   "name": "NPESM season 6",
+   "org": "npesm",
+   "orgName": "NPESM",
+   "regions": [
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "€1,000 cash in season 4",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.tiktok.com/@hangkhim32",
+   "page": "https://www.youtube.com/watch?v=SKk9296TmeY",
+   "about": "Season 5 finished on 28 December 2026 with a 3 day final and 18 teams. It is for Nepali teams in Europe. The next season is not announced, so message them on TikTok.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "skd-duo",
+   "name": "SKD Duo Battles",
+   "org": "skd-pk",
+   "orgName": "SKD Esports",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 7330,
+    "c": "PKR",
+    "k": "in one October room"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 150,
+    "c": "PKR"
+   },
+   "feeText": "per player",
+   "register": "https://whatsapp.com/channel/0029Vb8nudzBqbr1MoXzCq0W",
+   "page": "https://www.youtube.com/watch?v=cpf6-mCIKf8",
+   "about": "One match on Erangel with 32 duos and no recall. The room paid by place for the top 8, plus 60 rupees for each kill. The prize changes from room to room. It is at night, so ask on WhatsApp for the time.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "boyliam-64k",
+   "name": "64,000 UC Duo Tournament",
+   "org": "boyliam",
+   "orgName": "BoyLiam",
+   "regions": [
+    "Americas",
+    "Worldwide"
+   ],
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 64000,
+    "c": "UC",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "No fee is mentioned",
+   "register": "https://www.tiktok.com/@realboyliam",
+   "page": "https://www.tiktok.com/@realboyliam/video/7724213836458249503",
+   "about": "Rooms start on Monday 4 January at 6:30 AM Indian time. Come with one partner. The post does not say how to get the room, so follow his TikTok before that day. The prize is UC, not cash.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1799024400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "gurkha-next",
+   "name": "Warrior Championship, next one",
+   "org": "gurkha-np",
+   "orgName": "Gurkha Warrior Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "30,000 Nepali rupees cash in 2026 (about ₹18,700)",
+   "fee": null,
+   "feeText": "500 Nepali rupees per team in 2026",
+   "register": "https://wa.me/9779768571596",
+   "page": "https://globalnagarik.com/2026/10/01/105713/warrior-championship-in-pubg-mobile-winner-to-get-rs-30000/",
+   "about": "Registration for the last one closed on 15 October 2026. The match dates were not in the news. Ask on the number when the next one is.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "siniya-1v1",
+   "name": "SINIYA 1v1 TDM Tournament",
+   "org": "siniya-lk",
+   "orgName": "SINIYA",
+   "regions": [
+    "Sri Lanka"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 75000,
+    "c": "LKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "LKR"
+   },
+   "feeText": "Free, 128 slots",
+   "register": "https://register.siniya.lk/",
+   "page": "https://siniya.lk/rules",
+   "about": "Only for players from Sri Lanka, account level 70 or higher, and only on iPhone or iPad. You must record the whole match. The start date is not fixed yet, and the site asks players to register now.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -27698,6 +28197,287 @@
    "logo": "",
    "lang": "uz",
    "youtube": "uca_uz",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "agc-huawei",
+   "name": "AppGallery Gamers Cup (Huawei)",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "about": "Online cups run by Huawei's app store for players in the Middle East and Africa.",
+   "members": "114,000 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/3H44HuSAaw"
+    },
+    {
+     "label": "All cups and results",
+     "url": "https://appgalleryfans.com/en/agc"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Two PUBG Mobile cups with $3,100 each were finished in 2026, with the results on the site",
+    "402 entries in the November 2026 cup",
+    "The company behind it is named, and so are the winners",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ar",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "s1-agency",
+   "name": "S1 Agency",
+   "regions": [
+    "Middle East"
+   ],
+   "about": "Lebanese PUBG Mobile clan that runs its own cash cups for teams from any country.",
+   "members": "1,622 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/s1-agency"
+    },
+    {
+     "label": "TikTok: abou.deeb.ad",
+     "url": "https://www.tiktok.com/@abou.deeb.ad"
+    },
+    {
+     "label": "TikTok: mohebo",
+     "url": "https://www.tiktok.com/@mohebo"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "A monthly cup is in its second season",
+    "The bigger cup, The United Kingdom, is in its third edition",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ar",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "sesa-my",
+   "name": "Sarawak Esports Association (SESA)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "State esports association in Kuching, Malaysia.",
+   "members": "4,521 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/6txBa34DUJ"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Its 3 day PUBG Mobile open was played in November 2026",
+    "The full prize list was public",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "nextlevel-iq",
+   "name": "Next Level Esports (Iraq)",
+   "regions": [
+    "Middle East"
+   ],
+   "about": "Iraqi company that runs phone brand tournaments in several cities.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Email: esports@nextlevel-iq.com",
+     "url": "mailto:esports@nextlevel-iq.com"
+    },
+    {
+     "label": "All its links",
+     "url": "https://linktr.ee/nextlevelesports.iq"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/channel/UCJ3HJNGPFhJD4PCgdkdkYaQ"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "The Iraqi Esports Federation lists its PUBG Mobile event on its own site",
+    "It streams its finals on YouTube",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ar",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "npesm",
+   "name": "NPESM",
+   "regions": [
+    "Europe"
+   ],
+   "about": "Community league for Nepali teams living in Europe.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "TikTok: hangkhim32",
+     "url": "https://www.tiktok.com/@hangkhim32"
+    },
+    {
+     "label": "YouTube: NPESMx4F",
+     "url": "https://www.youtube.com/@NPESMx4F"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Five seasons are on its YouTube channel",
+    "Season 4 was named a 1000 euro tournament in the stream titles",
+    "The Discord link in the TikTok bio did not work on 28 December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "NPESMx4F",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "skd-pk",
+   "name": "SKD Esports",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Runs small paid duo rooms almost every day.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp channel",
+     "url": "https://whatsapp.com/channel/0029Vb8nudzBqbr1MoXzCq0W"
+    },
+    {
+     "label": "WhatsApp for slots",
+     "url": "https://wa.me/923700403036"
+    },
+    {
+     "label": "TikTok: skdesports1",
+     "url": "https://www.tiktok.com/@skdesports1"
+    },
+    {
+     "label": "YouTube: skdesports",
+     "url": "https://www.youtube.com/@skdesports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Prize lists and matches are on its YouTube channel",
+    "A new and small channel, so start with one entry",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "skdesports",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "boyliam",
+   "name": "BoyLiam",
+   "regions": [
+    "Americas",
+    "Worldwide"
+   ],
+   "about": "PUBG Mobile creator who hosts open rooms with UC prizes.",
+   "members": "111,700 TikTok followers",
+   "contacts": [
+    {
+     "label": "TikTok: realboyliam",
+     "url": "https://www.tiktok.com/@realboyliam"
+    },
+    {
+     "label": "All his links",
+     "url": "https://linktr.ee/xBoyLiamx"
+    },
+    {
+     "label": "YouTube: BoyLiamYT",
+     "url": "https://www.youtube.com/@BoyLiamYT"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "He hosted 16,000, 24,000 and 32,000 UC rooms before, and the videos are on YouTube",
+    "The prize is UC, not money",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "BoyLiamYT",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "gurkha-np",
+   "name": "Gurkha Warrior Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Nepali organiser of the Warrior Championship.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp or call: +977 9768571596",
+     "url": "https://wa.me/9779768571596"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "A Nepali news site wrote about it and gave the phone number",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "siniya-lk",
+   "name": "SINIYA",
+   "regions": [
+    "Sri Lanka"
+   ],
+   "about": "Sri Lankan creator with a TDM tournament and its own website.",
+   "members": "37,000 TikTok followers",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/bEBRkY4MSf"
+    },
+    {
+     "label": "Website",
+     "url": "https://siniya.lk"
+    },
+    {
+     "label": "TikTok: __.siniya.__",
+     "url": "https://www.tiktok.com/@__.siniya.__"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The rules are public",
+    "This is the first tournament we found from this organiser",
+    "The prize was first 50,000 and is now 75,000 Sri Lankan rupees on the site",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
    "added": "2026-12-28"
   }
  ],
