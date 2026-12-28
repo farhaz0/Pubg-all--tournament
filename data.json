@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T23:46Z",
+ "checked": "2026-12-28T23:54Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -23033,7 +23033,7 @@
   },
   {
    "id": "bh-project",
-   "name": "BH PROJECT tournament",
+   "name": "BH PROJECT Tournament",
    "org": "csl",
    "orgName": "CSL Project and SU-30SM",
    "regions": [
@@ -23041,24 +23041,36 @@
     "Central Asia",
     "Europe"
    ],
-   "start": "",
-   "end": "",
+   "start": "2026-12-22",
+   "end": "2027-01-04",
    "regEnd": "",
    "ongoing": true,
-   "days": 0,
-   "prize": null,
-   "prizeText": "Amount not stated in the slot posts",
-   "fee": {
-    "a": 100,
-    "c": "RUB"
+   "days": 14,
+   "prize": {
+    "a": 120,
+    "c": "USD",
+    "k": "total"
    },
-   "feeText": "for a first-stage VIP slot, 300 roubles for a quarter-final slot. Some slots were free",
+   "prizeText": "Cash for the top three teams",
+   "fee": null,
+   "feeText": "The last series asked 500 roubles for a semi-final slot. The price for this one is not stated",
    "register": "https://t.me/HEADTRICK2",
-   "page": "",
-   "about": "The first stage ended on 24 December and the quarter-finals were on 26 December. Its later stage was streamed by KALAMBOOR. Ask the same people for the next season. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/HEADTR1CKTournament",
+   "about": "162 teams from all regions. The quarter-finals ended on 28 December. Semi-final registration for teams that qualified closes on 2 January. Ask the admins if VIP slots are left. An earlier BH PROJECT event gave $60, $35 and $25 on 22 December, by their own post. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2027-01-02",
+     "e": "2027-01-03",
+     "n": "Semi-finals, 8:30 PM and 11:30 PM Indian time"
+    },
+    {
+     "d": "2027-01-04",
+     "e": "2027-01-04",
+     "n": "Final, 11:30 PM Indian time"
+    }
+   ],
    "sched": null,
    "keep": [
     "name",
@@ -23377,6 +23389,493 @@
    "register": "https://t.me/DinisiusT",
    "page": "https://t.me/CICOpubgm_tgk",
    "about": "32 players. They were still posting it on 29 December. The start is not stated, so ask. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "nixxanka-jan",
+   "name": "NIXXANKA Tournament",
+   "org": "nixxanka",
+   "orgName": "NIXXANKA Tournament",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "2026-12-28",
+   "end": "2027-01-09",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 13,
+   "prize": {
+    "a": 120,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash",
+   "fee": {
+    "a": 100,
+    "c": "RUB"
+   },
+   "feeText": "for a VIP slot in the first round. Free slots need only your roster and the sponsor links",
+   "register": "https://t.me/nixxankatournament",
+   "page": "https://t.me/bynixxanka",
+   "about": "140 teams, for the CIS and Europe. The top 9 of each first-round group go on. On 26 December groups on the 29th still had free slots. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2026-12-30",
+     "n": "First round, 8:30 PM and 11:30 PM Indian time"
+    },
+    {
+     "d": "2027-01-02",
+     "e": "2027-01-02",
+     "n": "Last first-round group"
+    },
+    {
+     "d": "2027-01-03",
+     "e": "2027-01-05",
+     "n": "Quarter-finals"
+    },
+    {
+     "d": "2027-01-06",
+     "e": "2027-01-08",
+     "n": "Semi-finals"
+    },
+    {
+     "d": "2027-01-09",
+     "e": "2027-01-09",
+     "n": "Final, 7:30 PM Indian time"
+    }
+   ],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "icecold-nixxanka",
+   "name": "ICECOLD CREW Tournament, final",
+   "org": "nixxanka",
+   "orgName": "NIXXANKA Tournament",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 10000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash",
+   "fee": {
+    "a": 1200,
+    "c": "RUB"
+   },
+   "feeText": "for a slot in the final",
+   "register": "https://t.me/nixxanka",
+   "page": "https://t.me/bynixxanka",
+   "about": "The final is at 9 PM Moscow time, 11:30 PM in India, streamed by KALAMBOOR. Final slots were on sale on the evening of 28 December. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798567200000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "daysgone-s1",
+   "name": "DAYS GONE Tournament",
+   "org": "daysgone",
+   "orgName": "DAYS GONE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe",
+    "Worldwide"
+   ],
+   "start": "2026-12-23",
+   "end": "2027-01-10",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 19,
+   "prize": {
+    "a": 15000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash for the top three teams",
+   "fee": {
+    "a": 300,
+    "c": "RUB"
+   },
+   "feeText": "for a quarter-final VIP slot",
+   "register": "https://t.me/rielsia",
+   "page": "https://t.me/ytkatournament",
+   "about": "The free first round is over. VIP slots for the last quarter-final on 29 December were still on sale on 28 December. The top 3 go to the semi-final. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2026-12-29",
+     "n": "Last quarter-final, 11:30 PM Indian time"
+    },
+    {
+     "d": "2027-01-07",
+     "e": "2027-01-07",
+     "n": "Semi-finals, 8:30 PM and 11:30 PM Indian time"
+    },
+    {
+     "d": "2027-01-10",
+     "e": "2027-01-10",
+     "n": "Final, 11:30 PM Indian time"
+    }
+   ],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "diamonds-next",
+   "name": "DIAMONDS Event, season 22",
+   "org": "diamonds",
+   "orgName": "DIAMONDS and WINX",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 120,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash in season 21. First $60, second $36, third $24",
+   "fee": {
+    "a": 1000,
+    "c": "RUB"
+   },
+   "feeText": "for a final slot in season 21. A semi-final slot was 500 roubles",
+   "register": "https://t.me/vveenneerraa0720",
+   "page": "https://t.me/diamonds_project",
+   "about": "Season 21 ended on 25 December. The next one is not announced yet. Finals start at 5:30 PM Moscow time, 8 PM in India. The same admins sell slots for the LIMITLESS events. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "ayduza-s10",
+   "name": "AYDUZA Scrims, season 10",
+   "org": "ayduza",
+   "orgName": "AYDUZA Tournament (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "start": "2026-12-29",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 500000,
+    "c": "UZS",
+    "k": "total"
+   },
+   "prizeText": "Cash",
+   "fee": {
+    "a": 8000,
+    "c": "UZS"
+   },
+   "feeText": "for a semi-final slot. A final slot was 35,000 som before",
+   "register": "https://t.me/ayduza_staf",
+   "page": "https://t.me/ayduza_tournament",
+   "about": "Semi-finals at 8 PM and 11 PM Uzbek time, 8:30 PM and 11:30 PM in India. The top 3 go to the final. The day of the final is not stated. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798556400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "qazaq-next",
+   "name": "QAZAQ REPUBLIC and UNIGHT, next event",
+   "org": "qazaq",
+   "orgName": "QAZAQ REPUBLIC and UNIGHT (Kazakhstan)",
+   "regions": [
+    "Central Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 50000,
+    "c": "KZT",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last one. First 25,000, second 15,000, third 10,000 tenge",
+   "fee": {
+    "a": 2500,
+    "c": "KZT"
+   },
+   "feeText": "per team in the last one",
+   "register": "https://t.me/FARIdmnd",
+   "page": "https://t.me/qrgogoo",
+   "about": "Winter Event was played on 27 December with 17 teams. UNIGHT had a cup with 100,000 tenge on 17 December. The next one is not announced yet. The free weekly rooms are only for Kazakhstan. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "ave-next",
+   "name": "AVE Gaming Community Event, next one",
+   "org": "gsug88qeo4z1rposwnfp7vyu",
+   "orgName": "AVE GAMING",
+   "regions": [
+    "Central Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 20000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last one. First 7,000, second 5,000, third 3,000, and 1,000 roubles for each match won",
+   "fee": {
+    "a": 1000,
+    "c": "RUB"
+   },
+   "feeText": "per team in the last one",
+   "register": "https://t.me/kar1shaaa1",
+   "page": "https://t.me/avegaming",
+   "about": "Five matches from 9 PM. The last ones were on 17 November and 17 December, so watch the channel in the middle of January. The date is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "luminescence-s7",
+   "name": "LUMINESCENCE, season 7",
+   "org": "luminescence",
+   "orgName": "LUMINESCENCE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 15000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash is not confirmed. The sponsor post says a prize fund of 15,000 roubles",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/elslass",
+   "page": "",
+   "about": "The dates are not stated in public. Ask the admin whether it has started and if slots are left. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -24443,6 +24942,14 @@
    "about": "We organize tournaments, create high-quality competitive projects, and support teams at every stage.",
    "members": "1,341 Discord members",
    "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/kar1shaaa1"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/avegaming"
+    },
     {
      "label": "Discord: VcfZQzhxVS",
      "url": "https://discord.gg/VcfZQzhxVS"
@@ -31108,6 +31615,14 @@
      "url": "https://t.me/NSProject_ESPORTS"
     },
     {
+     "label": "Telegram group: BH PROJECT",
+     "url": "https://t.me/HEADTR1CKTournament"
+    },
+    {
+     "label": "Telegram group: BH PROJECT",
+     "url": "https://t.me/HEADTR1CKTournament"
+    },
+    {
      "label": "Telegram channel",
      "url": "https://t.me/CSL_PROJECT"
     }
@@ -31650,6 +32165,216 @@
    ],
    "logo": "",
    "lang": "uk",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "nixxanka",
+   "name": "NIXXANKA Tournament",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Squad cups for teams from the CIS and Europe, streamed by KALAMBOOR.",
+   "members": "788 on the channel",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/nixxanka"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/nixxankatournament"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/bynixxanka"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The full schedule is posted, from the first round to the final",
+    "Its earlier cup with ICECOLD CREW has its final on 29 December",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "daysgone",
+   "name": "DAYS GONE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe",
+    "Worldwide"
+   ],
+   "about": "Squad cup for 176 teams from all regions.",
+   "members": "615 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/rielsia"
+    },
+    {
+     "label": "Telegram: slots, second admin",
+     "url": "https://t.me/AnnaZay0"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/ytkatournament"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/thelastsurvivorr"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The full schedule is posted, from the first round to the final",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "diamonds",
+   "name": "DIAMONDS and WINX",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Clans that run one-night prize finals almost every week. They share an admin.",
+   "members": "2,190 on the WINX channel",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/vveenneerraa0720"
+    },
+    {
+     "label": "Telegram: slots, second admin",
+     "url": "https://t.me/inosya"
+    },
+    {
+     "label": "Telegram: DIAMONDS",
+     "url": "https://t.me/diamonds_project"
+    },
+    {
+     "label": "Telegram: WINX",
+     "url": "https://t.me/winx_org"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Results of seasons 20 and 21 and of Tournament 4 were posted with prizes, on 12, 21 and 25 December",
+    "The finals were streamed by KALAMBOOR and RONIN",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ayduza",
+   "name": "AYDUZA Tournament (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "about": "Scrim tournaments with cash prizes, one season after another.",
+   "members": "1,500 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/ayduza_staf"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/ayduza_tournament"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Winners with 250,000, 150,000 and 100,000 som were posted on 26 December",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uz",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "qazaq",
+   "name": "QAZAQ REPUBLIC and UNIGHT (Kazakhstan)",
+   "regions": [
+    "Central Asia"
+   ],
+   "about": "Two Kazakh clans that run squad events with cash prizes, streamed by RAIN on TikTok.",
+   "members": "428 on the UNIGHT channel",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/FARIdmnd"
+    },
+    {
+     "label": "Telegram: QAZAQ REPUBLIC",
+     "url": "https://t.me/qrgogoo"
+    },
+    {
+     "label": "Telegram: UNIGHT",
+     "url": "https://t.me/un1ght"
+    },
+    {
+     "label": "TikTok: RAIN",
+     "url": "https://www.tiktok.com/@rainkzz"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Winners were posted on 17 and 27 December 2026",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "kk",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "luminescence",
+   "name": "LUMINESCENCE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Seasonal squad cup. Season 7 was being prepared in December.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Telegram: admin",
+     "url": "https://t.me/elslass"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Season 7 was advertised with 15,000 roubles, and the announcement was planned for 19 December",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
    "youtube": "",
    "added": "2026-12-29"
   }
