@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T23:33Z",
+ "checked": "2026-12-28T23:38Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -23082,6 +23082,309 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "7s-mini-s2",
+   "name": "7S Esports Mini Tournament, season 2",
+   "org": "ir-hesam",
+   "orgName": "7S, EXIT, WORSE, CSC and SPECIAL ONE (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "start": "2026-12-29",
+   "end": "2027-01-02",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 5,
+   "prize": null,
+   "prizeText": "Cash, 10,000,000 Iranian toman in total",
+   "fee": null,
+   "feeText": "Free. You send the IDs of four players who follow the channel",
+   "register": "https://t.me/WrHesam",
+   "page": "https://t.me/Esport_7s",
+   "about": "Groups on 29, 30 and 31 December, final on 1 and 2 January. Matches start at 10:30 PM in Iran, which is 12:30 AM in India. It was still open for registration on 28 December. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798570800000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "ir-weekly",
+   "name": "Weekly events of EXIT, WORSE, CSC and SPECIAL ONE",
+   "org": "ir-hesam",
+   "orgName": "7S, EXIT, WORSE, CSC and SPECIAL ONE (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash. The December events had 1,000,000 to 5,000,000 toman each",
+   "fee": null,
+   "feeText": "Free. You send the IDs of three or four players who follow the channel",
+   "register": "https://t.me/WrHesam",
+   "page": "https://t.me/CSCesport",
+   "about": "One evening, usually at 10:30 PM in Iran. Each team posts its next event on its own channel. SPECIAL ONE also had a female lobby on 24 December. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "evoking-31dec",
+   "name": "EVOKING birthday event, 31 December",
+   "org": "evoking",
+   "orgName": "EVOKING Esports (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": null,
+   "prizeText": "Cash, 2,000,000 Iranian toman",
+   "fee": null,
+   "feeText": "Free. You send the IDs of three players who follow the channel, and your team name",
+   "register": "https://t.me/evoking_public",
+   "page": "https://t.me/FREEZLIVE",
+   "about": "Phones only. It starts at 10:30 PM in Iran, which is 12:30 AM on 1 January in India. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798743600000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "uniqx-next",
+   "name": "UNIQX and IR Event, next one",
+   "org": "uniqx",
+   "orgName": "UNIQX and PUBG Mobile IR Event (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash. The December events had 700,000 to 1,000,000 toman each",
+   "fee": null,
+   "feeText": "Free. You send the IDs of three players who follow the channel",
+   "register": "https://t.me/MusicDowns",
+   "page": "https://t.me/PubgMobileIrEvent",
+   "about": "One lobby, usually at 1:30 AM in Iran, which is 3:30 AM in India. The next date is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "uz-squad-1jan",
+   "name": "First big squad tournament of PUBG TURNIRLAR",
+   "org": "uz-turnirlar",
+   "orgName": "PUBG TURNIRLAR (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "start": "2027-01-01",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 500000,
+    "c": "UZS",
+    "k": "total"
+   },
+   "prizeText": "Cash. First 250,000, second 150,000, third 100,000 som",
+   "fee": {
+    "a": 40000,
+    "c": "UZS"
+   },
+   "feeText": "per team, 16 slots",
+   "register": "https://t.me/pubgturniradmin",
+   "page": "https://t.me/pubgturnirlarkanali/208",
+   "about": "Maps are Erangel, Rondo, Miramar and Sanhok. The start time is not stated. They write that prizes are sent to the bank card within 30 minutes after the match. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "eshonbobo-next",
+   "name": "ESHON Scrims Tournament, next one",
+   "org": "eshonbobo",
+   "orgName": "ESHONBOBO Scrims (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 300000,
+    "c": "UZS",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last one",
+   "fee": null,
+   "feeText": "10,000 popularity points in the last one, not money",
+   "register": "https://t.me/eshon_1297",
+   "page": "https://t.me/ESHONBOBO_PUBG",
+   "about": "The last one had a semi-final on 19 December and a final the next day, at 8 PM Uzbek time. The next date is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -31121,6 +31424,181 @@
    ],
    "logo": "",
    "lang": "uk",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ir-hesam",
+   "name": "7S, EXIT, WORSE, CSC and SPECIAL ONE (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "about": "Five Iranian teams that run leagues and weekly events. One person takes the registrations for all of them.",
+   "members": "1,070 on the EXIT channel",
+   "contacts": [
+    {
+     "label": "Telegram: registration",
+     "url": "https://t.me/WrHesam"
+    },
+    {
+     "label": "Telegram: 7S Esports",
+     "url": "https://t.me/Esport_7s"
+    },
+    {
+     "label": "Telegram: EXIT Esports",
+     "url": "https://t.me/PUBG_EXIT"
+    },
+    {
+     "label": "Telegram: WORSE Esports",
+     "url": "https://t.me/worseteam"
+    },
+    {
+     "label": "Telegram: CSC Esports",
+     "url": "https://t.me/CSCesport"
+    },
+    {
+     "label": "Telegram: SPECIAL ONE",
+     "url": "https://t.me/MARIO_SPECIAL_ONE"
+    },
+    {
+     "label": "Telegram: Freez, streamer",
+     "url": "https://t.me/FREEZLIVE"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The first 7S league with 10,000,000 toman was played from 15 to 19 December and streamed by Freez",
+    "Results of CSC and SPECIAL ONE events were posted on 23 and 26 December",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "fa",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "evoking",
+   "name": "EVOKING Esports (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "about": "Iranian team with an event on 31 December.",
+   "members": "229 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/evoking_public"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/EvoKing_eSport"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The event was announced on the Freez channel, which will stream it",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "fa",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "uniqx",
+   "name": "UNIQX and PUBG Mobile IR Event (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "about": "Late night cash events for mobile and mixed lobbies.",
+   "members": "227 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: registration",
+     "url": "https://t.me/MusicDowns"
+    },
+    {
+     "label": "Telegram: UNIQX",
+     "url": "https://t.me/UniqxEsports"
+    },
+    {
+     "label": "Telegram: PUBG Mobile IR Event",
+     "url": "https://t.me/PubgMobileIrEvent"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Winners were posted on 18 and 23 December 2026",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "fa",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "uz-turnirlar",
+   "name": "PUBG TURNIRLAR (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "about": "Free prize rooms every evening, and now its first paid squad tournament.",
+   "members": "714 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: admin",
+     "url": "https://t.me/pubgturniradmin"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/pubgturnirlarkanali"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Prize rooms with 120 UC were posted on 28 December, and winners were named the same evening",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uz",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "eshonbobo",
+   "name": "ESHONBOBO Scrims (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "about": "Small cash tournaments with 18 teams.",
+   "members": "3,030 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: admin",
+     "url": "https://t.me/eshon_1297"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/ESHONBOBO_PUBG"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Two tournaments were announced in December 2026",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uz",
    "youtube": "",
    "added": "2026-12-29"
   }
