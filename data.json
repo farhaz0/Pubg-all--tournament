@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T20:46Z",
+ "checked": "2026-12-28T20:56Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -22015,6 +22015,53 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "aqua-next",
+   "name": "AQUA next two-day league",
+   "org": "aqua",
+   "orgName": "AQUA ESPORTS",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash, 100K for the December final. The currency was not stated",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.youtube.com/@AquaEsportsPK",
+   "page": "https://www.youtube.com/@AquaEsportsPK",
+   "about": "Slots are given in the AQUA ESPORTS community on WhatsApp. No public number or invite link was found, so comment on its YouTube stream to ask. Two nights, five matches a night, and room details come at about 10:35 PM Pakistan time.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -29519,6 +29566,31 @@
    ],
    "logo": "",
    "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aqua",
+   "name": "AQUA ESPORTS",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Two-day leagues for Pakistani teams, about one new season every one or two weeks.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "YouTube: AQUA ESPORTS",
+     "url": "https://www.youtube.com/@AquaEsportsPK"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Five cups in three months can be watched on YouTube: Aqua Showdown on 14 October, 18 November and 29 November, Aqua Elite Showdown Season 2 in December, and Aqua Elite War Season 2 on 22 and 23 December",
+    "SSP Esports showed the October final on its own channel",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
    "youtube": "",
    "added": "2026-12-29"
   }
