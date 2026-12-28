@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T10:17Z",
+ "checked": "2026-12-28T10:37Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -1645,7 +1645,7 @@
    "start": "2027-01-08",
    "end": "2027-01-08",
    "regEnd": "",
-   "ongoing": false,
+   "ongoing": true,
    "days": 1,
    "prize": {
     "a": 3000,
@@ -1699,7 +1699,7 @@
    "start": "2027-01-08",
    "end": "2027-01-09",
    "regEnd": "",
-   "ongoing": false,
+   "ongoing": true,
    "days": 2,
    "prize": {
     "a": 5000,
@@ -1715,6 +1715,107 @@
    "register": "tel:+919163719165",
    "page": "",
    "about": "Online, between college teams, on 8 and 9 January. Only the first 16 teams play. The poster says the prize can change with the number of teams. The last day to register is not stated. You must record your screen in every match.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-technika-27",
+   "name": "Technika '27 BGMI Blitz (Patna)",
+   "org": "bg-technika",
+   "orgName": "Technika, BIT Mesra Patna campus",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 3,
+   "prize": null,
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask by email",
+   "register": "https://technika.bitmesra.ac.in/registrations",
+   "page": "https://technika.bitmesra.ac.in/events",
+   "about": "Squad matches on the campus in Patna, room SH-1, about 100 players. The fest is on 15 to 17 January. The BGMI prize is not stated on the site, only the prize of the whole fest. Ask if players from outside the college can join.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-pune-ny-27",
+   "name": "New Year 2027 BGMI LAN (Pune)",
+   "org": "bg-pune-ny",
+   "orgName": "New Year LAN, Pune",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": {
+    "a": 100000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 500,
+    "c": "INR"
+   },
+   "feeText": "per entry, ask if that is per team",
+   "register": "https://www.instagram.com/p/DgXrlmFOlpV/",
+   "page": "https://www.instagram.com/p/DgXrlmFOlpV/",
+   "about": "Online qualifiers first, then a LAN final in Pune on 16 and 17 January. The venue is not stated. This is only an Instagram advert, so ask for the venue and past winners before you pay anything.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -2724,6 +2825,59 @@
    "why": [
     "Advertised on the fest's own Facebook page",
     "I found no past winners",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-technika",
+   "name": "Technika, BIT Mesra Patna campus",
+   "regions": [
+    "India"
+   ],
+   "about": "Yearly tech fest of a well known engineering college. It has its own e-gaming team.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Email: technika@bitmesra.ac.in",
+     "url": "mailto:technika@bitmesra.ac.in"
+    },
+    {
+     "label": "Fest website",
+     "url": "https://technika.bitmesra.ac.in"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Its own website was read on 28 December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-pune-ny",
+   "name": "New Year LAN, Pune",
+   "regions": [
+    "India"
+   ],
+   "about": "Advertised on Instagram by prnys_evlogs and goldenpythonn.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Instagram post",
+     "url": "https://www.instagram.com/p/DgXrlmFOlpV/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Found only on Instagram, where many adverts are fake",
+    "No company, venue address or past event is named, so do not pay before you see the venue",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",

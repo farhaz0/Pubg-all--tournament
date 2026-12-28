@@ -1,6 +1,6 @@
 """Looks for PUBG Mobile scrims and tournaments streamed on YouTube this week that name a money prize, and adds
-them to data.json. GitHub runs it every hour, with a few searches each time. Stops at once when YouTube says no."""
-import datetime as dt, json, re, sys, time, urllib.parse, urllib.request
+them to data.json, and BGMI events that colleges post on Unstop to bgmi.json. GitHub runs it every hour, with a few searches each time. Stops at once when YouTube says no."""
+import datetime as dt, html, json, re, sys, time, urllib.parse, urllib.request
 
 PER_RUN = 14
 KEEP_EVENT, KEEP_ORG = 5, 14  # Days since the channel was last seen.
@@ -218,6 +218,51 @@ def ssp(data, listed):
         data['events'].append(event)
 
 
+UNSTOP = 'https://unstop.com/api/public/opportunity/search-result?opportunity=all&per_page=30&oppstatus=open&searchTerm='
+
+
+def unstop(data, listed, today):
+    """Colleges post their BGMI events on Unstop, with prizes, fees and the last day to register."""
+    data['events'] = [e for e in data['events'] if not e['id'].startswith('un-')]
+    written = ' '.join(f"{e['register']} {e['page']}" for e in data['events'])
+    for o in listed:
+        number, about = str(o['id']), html.unescape(re.sub(r'<[^>]+>', ' ', o.get('details') or ''))
+        if not re.search(r'bgmi|battlegrounds mobile india', f"{o['title']} {about}", re.I) or number in written: continue
+        closes = ((o.get('regnRequirements') or {}).get('end_regn_dt') or '')[:10]
+        if closes < today: continue
+        written += ' ' + number
+        college = ((o.get('organisation') or {}).get('name') or 'Unstop')[:80]
+        cash = [p['cash'] for p in o.get('prizes') or [] if p.get('cash') and p.get('currencyCode') == 'INR']
+        pays = [p['amount'] for p in o.get('payment_services') or [] if p.get('required')]
+        if not any(x['id'] == 'bg-unstop' for x in data['orgs']):
+            data['orgs'].append({'id': 'bg-unstop', 'name': 'College events on Unstop', 'regions': ['India'], 'members': '',
+                'about': 'Unstop is the site where Indian colleges open registration for their events. Each event is run by its own college, Unstop only hosts the page.',
+                'contacts': [{'label': 'BGMI events on Unstop', 'url': 'https://unstop.com/all-opportunities?searchTerm=bgmi'}],
+                'trust': 'SOME', 'why': ['The college is named on each page', 'The college pays the prize, not Unstop, so ask the college before you travel'],
+                'logo': '', 'lang': 'en', 'youtube': '', 'added': ''})
+        data['events'].append({'id': 'un-' + number, 'name': re.sub(r'\s+', ' ', o['title']).strip()[:110], 'org': 'bg-unstop', 'orgName': college, 'regions': ['India'],
+            'start': '', 'end': '', 'regEnd': closes, 'ongoing': True, 'days': 0, 'prize': {'a': sum(cash), 'c': 'INR', 'k': 'total'} if cash else None, 'prizeText': '',
+            'fee': {'a': min(pays), 'c': 'INR'} if pays else None if o.get('isPaid') else {'a': 0, 'c': 'INR'},
+            'feeText': 'or more, check if it is per team' if pays else 'Not stated' if o.get('isPaid') else '',
+            'register': o['seo_url'], 'page': o['seo_url'], 'results': [], 'logo': '', 'stages': [], 'sched': None,
+            'about': ('Played ' + ('online. ' if o.get('region') == 'online' else 'in person at the college, so check the travel cost. ') if o.get('region') else '')
+                     + 'Many college events are only for students, so read who can join.\n\n' + re.sub(r'\s+', ' ', about).strip()[:700]})
+
+
+def bgmi(today, now):
+    data = json.load(open('bgmi.json', encoding='utf-8'))
+    before = json.dumps(data, ensure_ascii=False)
+    listed = []
+    for q in ('bgmi', 'bgmi tournament', 'battlegrounds mobile india', 'esports'):
+        listed += json.loads(get(UNSTOP + urllib.parse.quote(q), 'unstop.com'))['data']['data']
+        time.sleep(2)
+    unstop(data, listed, today)
+    if json.dumps(data, ensure_ascii=False) == before: return
+    data['checked'] = now.strftime('%Y-%m-%dT%H:%MZ')
+    with open('bgmi.json', 'w', encoding='utf-8') as f: json.dump(data, f, ensure_ascii=False, indent=1)
+    print(sum(e['id'].startswith('un-') for e in data['events']), 'more BGMI events on Unstop')
+
+
 def main(count, start=None):
     data = json.load(open('data.json', encoding='utf-8'))
     now = dt.datetime.now(dt.timezone.utc)
@@ -245,6 +290,8 @@ def main(count, start=None):
     except OSError as error: print('stopping:', error)
     try: ssp(data, json.loads(get('https://sspstatify.com/api/public/reg-tournaments-all', 'sspstatify.com')))
     except (Refused, OSError, ValueError, KeyError, TypeError) as error: print('SSP could not be read:', error)
+    try: bgmi(today, now)
+    except (Refused, OSError, ValueError, KeyError, TypeError) as error: print('Unstop could not be read:', error)
     prune(data, today)
     if searched: data['checked'] = now.strftime('%Y-%m-%dT%H:%MZ')
     with open('data.json', 'w', encoding='utf-8') as f: json.dump(data, f, ensure_ascii=False, indent=1)

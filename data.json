@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T10:23Z",
+ "checked": "2026-12-28T10:34Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -17054,7 +17054,7 @@
    "start": "2027-01-01",
    "end": "2027-01-01",
    "regEnd": "",
-   "ongoing": false,
+   "ongoing": true,
    "days": 1,
    "prize": null,
    "prizeText": "No prize mentioned",
@@ -19509,7 +19509,7 @@
    "start": "2026-12-29",
    "end": "2026-12-30",
    "regEnd": "",
-   "ongoing": false,
+   "ongoing": true,
    "days": 2,
    "prize": {
     "a": 5000,
@@ -19560,7 +19560,7 @@
    "start": "2027-01-04",
    "end": "2027-01-05",
    "regEnd": "",
-   "ongoing": false,
+   "ongoing": true,
    "days": 2,
    "prize": {
     "a": 5000,
@@ -19880,7 +19880,7 @@
    "start": "2027-01-12",
    "end": "2027-01-14",
    "regEnd": "",
-   "ongoing": false,
+   "ongoing": true,
    "days": 3,
    "prize": {
     "a": 30000,
@@ -20081,6 +20081,57 @@
     "stages",
     "sched",
     "about"
+   ]
+  },
+  {
+   "id": "as-winter-27",
+   "name": "AS Winter Fest 2026-27",
+   "org": "as-esports-bd",
+   "orgName": "AS Esports",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 35000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/Y9MSMsScy",
+   "page": "https://discord.gg/Y9MSMsScy",
+   "about": "Registration opened on 20 December. The advert says there are no invited slots, so every team has to register. The match dates, the fee and who can join are not stated. The Discord link stops working on 1 January, so join before that.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
    ]
   }
  ],
@@ -26422,6 +26473,31 @@
    "why": [
     "I read its Facebook post on 28 December 2026",
     "The Discord is small and I found no past winners",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "as-esports-bd",
+   "name": "AS Esports",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Runs AS Winter Fest, with AHM ES as sponsor and BSS as partner. Prizes are in Bangladeshi taka.",
+   "members": "2,018 Discord members",
+   "contacts": [
+    {
+     "label": "Discord, link works until 1 January",
+     "url": "https://discord.gg/Y9MSMsScy"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "I read its Facebook post on 28 December 2026",
+    "I found no list of past winners",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
