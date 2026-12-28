@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T22:25Z",
+ "checked": "2026-12-28T23:21Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -22079,6 +22079,690 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "ibiza-next",
+   "name": "IBIZA EMPIRE next season",
+   "org": "ibiza",
+   "orgName": "IBIZA EMPIRE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 15000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last season. First 6,000, second 4,000, third 2,000 roubles",
+   "fee": null,
+   "feeText": "Free with sponsor links. Slots are also sold",
+   "register": "https://t.me/ibizaestournament",
+   "page": "https://t.me/ibizaes",
+   "about": "A season lasts about ten days with matches at 6 PM and 9 PM Moscow time. Winter season 2 ended on 20 December and the next date is not announced. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "pmmse-s4",
+   "name": "PMMSE season 4, grand final (slots full)",
+   "org": "pmmse",
+   "orgName": "PMMSE, Myanmar Star Esport",
+   "regions": [
+    "Myanmar",
+    "Southeast Asia"
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 2,
+   "prize": null,
+   "prizeText": "Cash, 800,000 Myanmar kyat. First 400,000, second 200,000, third 120,000, fourth 80,000",
+   "fee": null,
+   "feeText": "Free, slots full",
+   "register": "https://t.me/PMMSETour",
+   "page": "https://t.me/MyanmarStarEsport",
+   "about": "The final is played on 29 and 30 December at 9:30 PM Myanmar time. Teams from other countries played, so ask the founder for a place in season 5.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798556400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "alb-next",
+   "name": "A LOW BLOW, next season",
+   "org": "alb",
+   "orgName": "A LOW BLOW",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 30000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last season",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/alb_tournament",
+   "page": "https://t.me/ALBpubgm",
+   "about": "The last season was announced on 13 December and finished on 23 December. The next one is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "calibrity-next",
+   "name": "VERSACE Tournament, next season",
+   "org": "calibrity",
+   "orgName": "VERSACE Tournament by Calibrity",
+   "regions": [
+    "Ukraine",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 120,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash in season 3. First $60, second $40, third $20",
+   "fee": null,
+   "feeText": "Free with sponsor links. VIP slots are sold",
+   "register": "https://t.me/tourbyCalibrity",
+   "page": "",
+   "about": "A season takes one week, with matches at 8 PM Kyiv time. Season 4 is not announced yet. The rules say players from Russia cannot take part. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "csl-event",
+   "name": "CSL Project and SU-30SM cash event",
+   "org": "csl",
+   "orgName": "CSL Project and SU-30SM",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last one. First 5,000, second 3,000, third 2,000 roubles",
+   "fee": {
+    "a": 650,
+    "c": "RUB"
+   },
+   "feeText": "per team in the last one",
+   "register": "https://t.me/VLNT013",
+   "page": "https://t.me/CSL_PROJECT",
+   "about": "One evening, five matches. The last results were on 7 December. The same people sold slots for the Pirates Winter Event of 30,000 roubles on 28 December. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "csl-s4",
+   "name": "CSL Project and SU-30SM, season 4",
+   "org": "csl",
+   "orgName": "CSL Project and SU-30SM",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 380,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash in season 3",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/NSProject_ESPORTS",
+   "page": "",
+   "about": "Season 3 was played from 16 to 25 November for all regions. Season 4 is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "zveri-next",
+   "name": "ZVERIvDELE tournament, next season",
+   "org": "zveri",
+   "orgName": "ZVERIvDELE and MAYBE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash for the top three. Amount not stated in the group",
+   "fee": null,
+   "feeText": "Free with sponsor links",
+   "register": "https://t.me/SPACE_ONE_ORG",
+   "page": "",
+   "about": "A season takes about ten days, with groups at 6 PM and 9 PM Moscow time. The next season is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "enzo-next",
+   "name": "ENZO GAMING next cup or event",
+   "org": "enzo",
+   "orgName": "ENZO GAMING",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 120,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash in the December event",
+   "fee": {
+    "a": 7,
+    "c": "USD"
+   },
+   "feeText": "for a semi-final slot in the last one",
+   "register": "https://t.me/yto4kar",
+   "page": "https://t.me/enzogamingteam",
+   "about": "The last final was on 16 December. The channel posts each new one. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "tickzero-s1",
+   "name": "TICKZERO Rating League, season 1",
+   "org": "tickzero",
+   "orgName": "TICKZERO",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "2027-01-04",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "60 UC for the best player of each session. The top five teams get a place in the Grand Event",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/tickzerobot",
+   "page": "https://t.me/tickzero_official",
+   "about": "The league starts on 4 January. Teams sign up through the Telegram bot. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "mveemve-next",
+   "name": "MVEEMVE Tournament, season 18",
+   "org": "mveemve",
+   "orgName": "MVEEMVE Tournament",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 120,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash in season 17. First $60, second $40, third $20",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/mveemve",
+   "page": "",
+   "about": "Season 18 is not announced yet. No public group was found, so write to the Telegram account with the same name. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "scorpion-daily",
+   "name": "Scorpion daily scrims, Arabic lobby",
+   "org": "scorpion",
+   "orgName": "Scorpion Gaming scrims",
+   "regions": [
+    "Middle East",
+    "Europe",
+    "North Africa"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "No prize stated, practice scrims",
+   "fee": null,
+   "feeText": "Free. They ask you to follow the live stream",
+   "register": "https://t.me/SCscorpion",
+   "page": "",
+   "about": "Three matches: Erangel, Miramar, Erangel. Two players must be in the voice room and at least three names must carry the same team tag. The owner posts the exact times each day.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "03:00",
+     "21:15"
+    ],
+    "zone": "Asia/Riyadh",
+    "on": "daily"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "apml-express-77",
+   "name": "APML Squads Express #77",
+   "org": "uzz1pya575jeh4crlw5zitdk",
+   "orgName": "APML",
+   "regions": [
+    "Europe",
+    "Central Asia"
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 3000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash",
+   "fee": null,
+   "feeText": "Free",
+   "register": "https://app.apml.top",
+   "page": "https://t.me/apmlpubg",
+   "about": "First test tournament on the new APML website. Make an account, make your team and connect Telegram there. The start time is shown on the site. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "limitless-29dec",
+   "name": "LIMITLESS PLAY event, 29 December",
+   "org": "limitless",
+   "orgName": "LIMITLESS",
+   "regions": [
+    "Russia",
+    "Europe",
+    "Central Asia"
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": null,
+   "prizeText": "Cash. The event on 28 December had $120, this one is not stated yet",
+   "fee": {
+    "a": 8,
+    "c": "USD"
+   },
+   "feeText": "per team in the last one",
+   "register": "https://t.me/neMeow",
+   "page": "https://t.me/Limitless_pubgm",
+   "about": "Five of fifteen slots were booked by the night of 28 December. The last events started at 9:30 PM Moscow time, midnight in India. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -29608,6 +30292,337 @@
    ],
    "logo": "",
    "lang": "ur",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ibiza",
+   "name": "IBIZA EMPIRE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Runs a seasonal series of squad cups and one-night events.",
+   "members": "1,877 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/mngIBIZA"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/ibizaestournament"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/ibizaes"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Two winter seasons with 15,000 roubles each were finished on 8 and 20 December, streamed by Dektrian TV",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "pmmse",
+   "name": "PMMSE, Myanmar Star Esport",
+   "regions": [
+    "Myanmar",
+    "Southeast Asia"
+   ],
+   "about": "Free squad tournaments with cash prizes, a new season every few weeks.",
+   "members": "2,240 on the Telegram channel",
+   "contacts": [
+    {
+     "label": "Telegram: founder",
+     "url": "https://t.me/mayyoonmimiaung"
+    },
+    {
+     "label": "Telegram group: tournament",
+     "url": "https://t.me/PMMSETour"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/MyanmarStarEsport"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Season 4 can be followed match by match in its group, with teams from Myanmar, Cambodia and Sri Lanka",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "my",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "alb",
+   "name": "A LOW BLOW",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Big squad tournament with a normal group and a PRO group.",
+   "members": "1,546 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: organiser",
+     "url": "https://t.me/rs_busya"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/alb_tournament"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/ALBpubgm"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The last season ended on 23 December and was streamed by KALAMBOOR and Dektrian TV",
+    "Several seasons in 2026 can be watched on YouTube",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "calibrity",
+   "name": "VERSACE Tournament by Calibrity",
+   "regions": [
+    "Ukraine",
+    "Europe"
+   ],
+   "about": "Ukrainian squad tournament, a new season about every two weeks.",
+   "members": "462 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram: admin",
+     "url": "https://t.me/calibrity_admin"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/tourbyCalibrity"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Season 3 ended on 23 December and was streamed by KALAMBOOR",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uk",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "csl",
+   "name": "CSL Project and SU-30SM",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Runs squad cups and one-night cash events, and sells slots for other events.",
+   "members": "2,712 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/VLNT013"
+    },
+    {
+     "label": "Telegram: slots, second admin",
+     "url": "https://t.me/HEADTRICK2"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/NSProject_ESPORTS"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/CSL_PROJECT"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Results with prize money were posted on 10 November and 7 December",
+    "Season 3 was open to all regions with no sponsor links",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "zveri",
+   "name": "ZVERIvDELE and MAYBE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Four-stage squad tournament with free registration through sponsor links.",
+   "members": "1,336 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/SPACE_ONE_ORG"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "A season with groups, quarter-finals and semi-finals was played from 9 to 19 December, with results posted in the group",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "enzo",
+   "name": "ENZO GAMING",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Team that also runs its own cups and events with Last Day.",
+   "members": "726 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/yto4kar"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/enzogamingteam"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "A final with 15,000 roubles was streamed on 19 November",
+    "The third Last Day and Enzo event was played in December with KALAMBOOR casting",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "tickzero",
+   "name": "TICKZERO",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "New organisation that is opening a rating league for teams and players.",
+   "members": "221 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram bot: sign up",
+     "url": "https://t.me/tickzerobot"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/tickzero_official"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "It ran a 10,000 rouble tournament together with PRIME X in December",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "mveemve",
+   "name": "MVEEMVE Tournament",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Squad tournament that has reached season 17.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Telegram: mveemve",
+     "url": "https://t.me/mveemve"
+    },
+    {
+     "label": "Season 17 final on YouTube",
+     "url": "https://www.youtube.com/watch?v=VIu8UbgR6Ng"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The season 17 final was streamed by KALAMBOOR on 27 December",
+    "Older finals can be watched on the Dektrian TV channel",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "scorpion",
+   "name": "Scorpion Gaming scrims",
+   "regions": [
+    "Middle East",
+    "Europe",
+    "North Africa"
+   ],
+   "about": "Arabic scrims every evening and every night, shown live on TikTok, Kick and Facebook.",
+   "members": "9,759 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram group",
+     "url": "https://t.me/SCscorpion"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/ZysyBjy4H"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@abod3d3"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The group had scrims with full slot lists on 28 and 29 December 2026",
+    "Its Telegram and Discord links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ar",
    "youtube": "",
    "added": "2026-12-29"
   }
