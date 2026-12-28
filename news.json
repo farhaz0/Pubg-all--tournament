@@ -1,9 +1,18 @@
 [
  {
+  "id": "new-look",
+  "date": "2026-12-28",
+  "title": "Version 2.6: a new look",
+  "text": "The best tournament is now on a battle map with its prize, and the white circle closes as the start gets nearer. Every match has its own card with the date in front. The list also opens faster, in about 3 seconds.",
+  "event": "",
+  "org": "",
+  "link": ""
+ },
+ {
   "id": "wide-search-28",
   "date": "2026-12-28",
   "title": "The search is wider now",
-  "text": "I searched the web and Facebook again, in Arabic, Turkish, Russian, Spanish and English. The app now also reads Unstop every hour, where Indian colleges post their BGMI events, so new ones come in by themselves.",
+  "text": "I searched the web and Facebook again, in Arabic, Turkish, Russian, Spanish and English. The app now also reads Unstop every hour, where Indian colleges post their BGMI events, so new ones come in by themselves. It also searches YouTube by the exact name of each organiser, because general words find mostly noise.",
   "event": "",
   "org": "",
   "link": ""

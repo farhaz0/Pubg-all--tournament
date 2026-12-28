@@ -2,7 +2,8 @@
 them to data.json, and BGMI events that colleges post on Unstop to bgmi.json. GitHub runs it every hour, with a few searches each time. Stops at once when YouTube says no."""
 import datetime as dt, html, json, re, sys, time, urllib.parse, urllib.request
 
-PER_RUN = 14
+PER_RUN = 10
+NAMES_PER_RUN = 6  # General words mostly find noise. The exact name of an organiser finds its next season.
 KEEP_EVENT, KEEP_ORG = 5, 14  # Days since the channel was last seen.
 SMALLEST = 10  # US dollars.
 AUTO = 'auto-'
@@ -144,6 +145,7 @@ def read(video, about, links, rates, today):
     text = video['title'] + '\n' + plain
     if not GAME.search(video['title'] + '\n' + about) or OFFICIAL.search(video['title']) or INDIA.search(text): return None
     if re.search(r'bgm[il1]\b|free ?fire', plain, re.I): return None
+    if re.search(r'pubg ?:? ?pc\b|battlegrounds plus|(only|sirf) pc\b', text, re.I): return None  # The computer game.
     where = place(text)
     money = prize(video['title'], where and where[1]) or prize(plain, where and where[1])
     if not money or money['c'] not in rates: return None
@@ -263,6 +265,12 @@ def bgmi(today, now):
     print(sum(e['id'].startswith('un-') for e in data['events']), 'more BGMI events on Unstop')
 
 
+def names(orgs):
+    """One search for each organiser added by hand, by its own name."""
+    plain = (re.sub(r'\(.*?\)|,.*', '', o['name']).strip() for o in orgs if not o['id'].startswith(AUTO))
+    return [f'"{n}" pubg mobile' for n in dict.fromkeys(plain) if len(n) > 4]
+
+
 def main(count, start=None):
     data = json.load(open('data.json', encoding='utf-8'))
     now = dt.datetime.now(dt.timezone.utc)
@@ -270,8 +278,10 @@ def main(count, start=None):
     queries = [q for q in QUERIES if q.strip()]
     start = int(now.timestamp() // 3600) * PER_RUN if start is None else start
     seen, added, searched = set(), 0, 0
+    turn, called = start // PER_RUN * NAMES_PER_RUN, names(data['orgs'])
+    wanted_now = [queries[(start + i) % len(queries)] for i in range(min(count, len(queries)))] + [called[(turn + i) % len(called)] for i in range(min(NAMES_PER_RUN, len(called)))]
     try:
-        for q in [queries[(start + i) % len(queries)] for i in range(min(count, len(queries)))]:
+        for q in wanted_now:
             # The last part asks for videos of this week, newest first.
             page = get(f'https://www.youtube.com/results?hl=en&search_query={urllib.parse.quote(q)}&sp=CAISBAgDEAE%253D')
             searched += 1
