@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T11:46Z",
+ "checked": "2026-12-28T12:09Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -1842,6 +1842,107 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "bg-ftt-10k",
+   "name": "FTT tournaments, 10,000 and 33K",
+   "org": "bg-ftt",
+   "orgName": "FTT Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/FTTesports",
+   "page": "https://www.youtube.com/watch?v=96VzP_-1wA4",
+   "about": "On 26 December the 10,000 rupees tournament had just started round 1 and a 33K one was in round 3. Ask on Discord when the next one opens.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-decoder-weekly",
+   "name": "All India weekly tournament (free)",
+   "org": "bg-decoder",
+   "orgName": "Decoder Is Live",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "INR"
+   },
+   "feeText": "Free",
+   "register": "https://chat.whatsapp.com/GJkrnUn2KkF1yoAz745Gmg",
+   "page": "https://www.youtube.com/watch?v=Rx7JQOfwx58",
+   "about": "Qualifiers and a final every week, free entry. The prize is not stated, so play it for practice and ask in the group.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -2883,6 +2984,93 @@
    "logo": "",
    "lang": "en",
    "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-ftt",
+   "name": "FTT Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "Daily scrims and small cash tournaments for underdog teams.",
+   "members": "8,710 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/FTTesports"
+    },
+    {
+     "label": "Instagram: ftt.esports.in",
+     "url": "https://www.instagram.com/ftt.esports.in/"
+    },
+    {
+     "label": "YouTube: FTTesp",
+     "url": "https://www.youtube.com/@FTTesp"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its Discord invite worked on 28 Dec 2026",
+    "Streams on YouTube, last one seen on 26 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "hi",
+   "youtube": "FTTesp",
+   "added": ""
+  },
+  {
+   "id": "bg-max",
+   "name": "MAX ESPORTS",
+   "regions": [
+    "India"
+   ],
+   "about": "One of the bigger Indian scrim servers, with T2 and T3 scrims.",
+   "members": "91,719 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/maxonfire"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its Discord invite worked on 28 Dec 2026",
+    "I found no prize written in public, so treat it as practice first",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "hi",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-decoder",
+   "name": "Decoder Is Live",
+   "regions": [
+    "India"
+   ],
+   "about": "A streamer with a free tournament for underdog teams every week.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/GJkrnUn2KkF1yoAz745Gmg"
+    },
+    {
+     "label": "YouTube: decoderislive",
+     "url": "https://www.youtube.com/@decoderislive"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Week 16 was streamed on 25 Dec 2026",
+    "The prize is not stated",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "hi",
+   "youtube": "decoderislive",
    "added": ""
   }
  ]

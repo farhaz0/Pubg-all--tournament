@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T11:46Z",
+ "checked": "2026-12-28T12:09Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -20334,6 +20334,159 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "age-showdown-1",
+   "name": "AGE Showdown Season 1 (Aayo Gorkhali 50K)",
+   "org": "aayo-gorkhali",
+   "orgName": "Aayo Gorkhali Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "2026-12-28",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 50000,
+    "c": "NPR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 0,
+    "c": "NPR"
+   },
+   "feeText": "Free",
+   "register": "https://discord.gg/Y32fphHFJ5",
+   "page": "https://www.youtube.com/watch?v=szE-024-94g",
+   "about": "The grand final is being played now, so this season is full. Day 1 was on 28 December. Registration opened on 6 December and was open to every team. Join the Discord now so you see season 2 in time.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "trinity-10k",
+   "name": "Trinity Battleground 10K League",
+   "org": "trinity-hub",
+   "orgName": "Trinity Esports Hub",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "10,000 cash (currency not stated)",
+   "fee": null,
+   "feeText": "Paid, the amount is on Discord",
+   "register": "https://discord.gg/46fXsZJ6pr",
+   "page": "https://www.youtube.com/watch?v=FW4G8S7-6ig",
+   "about": "One night, squads. A new one runs every few days, and the matches start at 8:50 in the evening. The organiser does not write the currency or the time zone, so ask both on Discord. The teams are mostly from Nepal.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "pride-next",
+   "name": "Pride Championship, next one",
+   "org": "pride-eg",
+   "orgName": "Pride E-Sports",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 200,
+    "c": "USD",
+    "k": "in the last one"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.youtube.com/@pridexesports",
+   "page": "https://www.youtube.com/watch?v=eTFcD_xf0Tc",
+   "about": "The last one, Empohy Championship, had three semi finals and then a final on 24 December. The next date is not announced. Watch the channel and ask there how a new team gets in.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -26867,6 +27020,104 @@
    "logo": "",
    "lang": "en",
    "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "aayo-gorkhali",
+   "name": "Aayo Gorkhali Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "A Nepali team that started its own tournament, AGE Showdown. FTW Esports manages it.",
+   "members": "334 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/Y32fphHFJ5"
+    },
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/profile.php?id=61596748786081"
+    },
+    {
+     "label": "Instagram: aayo_gorkhali",
+     "url": "https://www.instagram.com/aayo_gorkhali/"
+    },
+    {
+     "label": "YouTube: aayo_gorkhali",
+     "url": "https://www.youtube.com/@aayo_gorkhali"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Prize, free entry and join link are written in its own Facebook post",
+    "The final is streamed on its YouTube channel, day 1 on 28 Dec 2026",
+    "This is the first season, so there are no past winners to ask yet",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "aayo_gorkhali",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "trinity-hub",
+   "name": "Trinity Esports Hub",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Runs small paid leagues that finish in one night, about 20 teams each.",
+   "members": "2,423 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/46fXsZJ6pr"
+    },
+    {
+     "label": "YouTube: Trinity Esports",
+     "url": "https://www.youtube.com/channel/UCH6NdChpP6dno0G4djzLORw"
+    },
+    {
+     "label": "YouTube: NIRDOXYT",
+     "url": "https://www.youtube.com/@NIRDOXYT"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The 10K League was streamed on 25 and 26 Dec 2026, with the team list shown",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "NIRDOXYT",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "pride-eg",
+   "name": "Pride E-Sports",
+   "regions": [
+    "Middle East",
+    "Africa"
+   ],
+   "about": "Egyptian organisation. Teams from Egypt, Iraq, Saudi Arabia, Libya, Syria and Palestine play in its cups.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "YouTube: pridexesports",
+     "url": "https://www.youtube.com/@pridexesports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Two finals of 200 dollars were streamed, in November and on 24 December 2026",
+    "Known teams played the November final",
+    "It gives no Discord or WhatsApp on its channel, so the only way I found is a comment on YouTube",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ar",
+   "youtube": "pridexesports",
    "added": "2026-12-28"
   }
  ],
