@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T12:17Z",
+ "checked": "2026-12-28T13:37Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -20635,6 +20635,107 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "foh-next",
+   "name": "FOH league, next one",
+   "org": "foh-np",
+   "orgName": "Full of Hits Esports (FOH)",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 20000,
+    "c": "NPR",
+    "k": "in the June 2025 league"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 1500,
+    "c": "NPR"
+   },
+   "feeText": "1,500 rupees a team in June 2025, ask for the fee now",
+   "register": "https://discord.gg/AbMbQjWccv",
+   "page": "https://www.youtube.com/watch?v=FtKtmlDCG3k",
+   "about": "Short leagues. The 20K one was played on two days, and a 10K one on one evening for 700 rupees. FOH Pro Series 1 had its finals in the last days of December 2026, and its prize is not stated in public. Ask on Discord for the next date.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "dots-next",
+   "name": "DOTS Showdown, next season",
+   "org": "dots-np",
+   "orgName": "DOTS Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not announced",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/Ws3UjVgwxQ",
+   "page": "https://www.instagram.com/dots.esports/",
+   "about": "Season 2 is not announced yet. DOTS also streamed the finals of No Mercy Clash Season 1 on three days before 26 December 2026. Who ran that one, and its prize, are not stated on the stream. Ask on the DOTS Discord.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -27359,6 +27460,74 @@
    "logo": "",
    "lang": "bn",
    "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "foh-np",
+   "name": "Full of Hits Esports (FOH)",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Nepali organiser that runs paid leagues and the FOH Pro Series, and has been streaming tournaments since at least 2023.",
+   "members": "4,281 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/AbMbQjWccv"
+    },
+    {
+     "label": "Instagram: full_of_hits_esports",
+     "url": "https://www.instagram.com/full_of_hits_esports/"
+    },
+    {
+     "label": "YouTube: PAPIGAMINGNEPAL",
+     "url": "https://www.youtube.com/@PAPIGAMINGNEPAL"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Its older 10K and 20K leagues are still on YouTube, with the team lists",
+    "It posted results of its finals in December 2026",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "PAPIGAMINGNEPAL",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "dots-np",
+   "name": "DOTS Esports",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Nepali team that also runs its own DOTS Showdown and streams tournaments of other organisers.",
+   "members": "410 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/Ws3UjVgwxQ"
+    },
+    {
+     "label": "Instagram: dots.esports",
+     "url": "https://www.instagram.com/dots.esports/"
+    },
+    {
+     "label": "YouTube: DOTS.Esports",
+     "url": "https://www.youtube.com/@DOTS.Esports"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "The team won the official national championship, PMNC Nepal Fall 2026",
+    "DOTS Showdown Season 1 was finished and the winners were posted",
+    "Its Discord invite worked on 28 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "DOTS.Esports",
    "added": "2026-12-28"
   }
  ],
