@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T11:25Z",
+ "checked": "2026-12-28T11:40Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -20181,6 +20181,108 @@
     }
    ],
    "sched": null
+  },
+  {
+   "id": "psf-night-7jan",
+   "name": "PSF Night Tournament",
+   "org": "psf-official-bd",
+   "orgName": "PSF Official",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 1580,
+    "c": "UC",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://forms.gle/3scG52MkayykTL3m8",
+   "page": "https://forms.gle/3scG52MkayykTL3m8",
+   "about": "Duo. The MVP of the winning team gets 720 UC, the teammate 360 UC and the player with the most kills 500 UC. The form says the match is at 12:00 AM, but the poster says 9:00 PM India time, so ask them which one is right. The name in the game must include PSF, and the form also asks if you want to join their clan for good. No emulator.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "v4x-uprising-2",
+   "name": "V4X Uprising League Season 2",
+   "org": "v4x-esports",
+   "orgName": "V4X Esports (Vision For Xtreme)",
+   "regions": [
+    "Bangladesh"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/dRt29UfXru",
+   "page": "https://discord.gg/dRt29UfXru",
+   "about": "Registration opened on 26 December at 7:30 PM India time. Slots are limited. The match dates are not stated, so ask on Discord.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -26551,6 +26653,144 @@
    "logo": "",
    "lang": "en",
    "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "psf-official-bd",
+   "name": "PSF Official",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "A small group that posts in the PUBG Mobile Competitive Bangladesh group on Facebook. They use Discord for the room ID.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Registration form",
+     "url": "https://forms.gle/3scG52MkayykTL3m8"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The date, the prizes and the form are in their own post",
+    "I found no results from an earlier tournament",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "v4x-esports",
+   "name": "V4X Esports (Vision For Xtreme)",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Runs the V4X Uprising League. Elite Legion Org manages it.",
+   "members": "126 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/dRt29UfXru"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The prize, the opening day and the Discord are in their own post",
+    "This is their second season, but I did not find results of the first",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "bot-official",
+   "name": "BOT Official Esport",
+   "regions": [
+    "Bangladesh"
+   ],
+   "about": "Ran registration for the BOTXLC Collaboration Cup in December: 256 teams and 30,000 taka. That one had only a few slots left on 4 December, so treat it as full and ask about the next one.",
+   "members": "316 Discord members",
+   "contacts": [
+    {
+     "label": "Discord, link works until 29 December",
+     "url": "https://discord.gg/C8xqVM5cB"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The prize and the number of teams are in their own post",
+    "I did not find the results",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "tom-esports",
+   "name": "TOM Esports",
+   "regions": [
+    "Bangladesh",
+    "Middle East"
+   ],
+   "about": "Runs Trigger on Mission. Season 5 was in January 2026 and season 6 in May 2026, 10,000 taka each, on the Middle East server only. No next season is posted yet.",
+   "members": "1,800 Facebook followers",
+   "contacts": [
+    {
+     "label": "Facebook page",
+     "url": "https://www.facebook.com/profile.php?id=100063471791878"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "Two seasons this year, with results posted on their page",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "tsv-org",
+   "name": "Team Silent Vengeance (TSV)",
+   "regions": [
+    "Europe",
+    "Bangladesh"
+   ],
+   "about": "A team in Turin, Italy, that also writes in Bangla and Italian. They run Rise of Winter, Battle to Begin and Friday Special, and they manage the New Year Smash Cup 2027. Rise of Winter season 1 is already being played.",
+   "members": "4,800 Facebook followers",
+   "contacts": [
+    {
+     "label": "Facebook page",
+     "url": "https://www.facebook.com/TeamSilentVengeance"
+    },
+    {
+     "label": "Website",
+     "url": "https://silentvengeance.com"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:admin@silentvengeance.com"
+    },
+    {
+     "label": "YouTube: TeamSilentVENGEANCE",
+     "url": "https://www.youtube.com/@TeamSilentVENGEANCE"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "They have a website, an email and a YouTube channel",
+    "They manage tournaments for other organisers too",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "TeamSilentVENGEANCE",
    "added": "2026-12-28"
   }
  ],
