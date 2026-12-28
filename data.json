@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T23:38Z",
+ "checked": "2026-12-28T23:46Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -23087,7 +23087,7 @@
    "id": "7s-mini-s2",
    "name": "7S Esports Mini Tournament, season 2",
    "org": "ir-hesam",
-   "orgName": "7S, EXIT, WORSE, CSC and SPECIAL ONE (Iran)",
+   "orgName": "7S Esports (Iran)",
    "regions": [
     "Iran",
     "Middle East"
@@ -23097,8 +23097,12 @@
    "regEnd": "",
    "ongoing": true,
    "days": 5,
-   "prize": null,
-   "prizeText": "Cash, 10,000,000 Iranian toman in total",
+   "prize": {
+    "a": 34,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash, 10,000,000 Iranian toman in total. That is only about $34",
    "fee": null,
    "feeText": "Free. You send the IDs of four players who follow the channel",
    "register": "https://t.me/WrHesam",
@@ -23131,152 +23135,6 @@
     "stages",
     "sched",
     "at"
-   ]
-  },
-  {
-   "id": "ir-weekly",
-   "name": "Weekly events of EXIT, WORSE, CSC and SPECIAL ONE",
-   "org": "ir-hesam",
-   "orgName": "7S, EXIT, WORSE, CSC and SPECIAL ONE (Iran)",
-   "regions": [
-    "Iran",
-    "Middle East"
-   ],
-   "start": "",
-   "end": "",
-   "regEnd": "",
-   "ongoing": true,
-   "days": 0,
-   "prize": null,
-   "prizeText": "Cash. The December events had 1,000,000 to 5,000,000 toman each",
-   "fee": null,
-   "feeText": "Free. You send the IDs of three or four players who follow the channel",
-   "register": "https://t.me/WrHesam",
-   "page": "https://t.me/CSCesport",
-   "about": "One evening, usually at 10:30 PM in Iran. Each team posts its next event on its own channel. SPECIAL ONE also had a female lobby on 24 December. Ask first whether a team from your country can join, and pay only after they say yes.",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
-    "days",
-    "prize",
-    "prizeText",
-    "fee",
-    "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
-    "logo",
-    "stages",
-    "sched"
-   ]
-  },
-  {
-   "id": "evoking-31dec",
-   "name": "EVOKING birthday event, 31 December",
-   "org": "evoking",
-   "orgName": "EVOKING Esports (Iran)",
-   "regions": [
-    "Iran",
-    "Middle East"
-   ],
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "regEnd": "",
-   "ongoing": true,
-   "days": 1,
-   "prize": null,
-   "prizeText": "Cash, 2,000,000 Iranian toman",
-   "fee": null,
-   "feeText": "Free. You send the IDs of three players who follow the channel, and your team name",
-   "register": "https://t.me/evoking_public",
-   "page": "https://t.me/FREEZLIVE",
-   "about": "Phones only. It starts at 10:30 PM in Iran, which is 12:30 AM on 1 January in India. Ask first whether a team from your country can join, and pay only after they say yes.",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "at": 1798743600000,
-   "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
-    "days",
-    "prize",
-    "prizeText",
-    "fee",
-    "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
-    "logo",
-    "stages",
-    "sched",
-    "at"
-   ]
-  },
-  {
-   "id": "uniqx-next",
-   "name": "UNIQX and IR Event, next one",
-   "org": "uniqx",
-   "orgName": "UNIQX and PUBG Mobile IR Event (Iran)",
-   "regions": [
-    "Iran",
-    "Middle East"
-   ],
-   "start": "",
-   "end": "",
-   "regEnd": "",
-   "ongoing": true,
-   "days": 0,
-   "prize": null,
-   "prizeText": "Cash. The December events had 700,000 to 1,000,000 toman each",
-   "fee": null,
-   "feeText": "Free. You send the IDs of three players who follow the channel",
-   "register": "https://t.me/MusicDowns",
-   "page": "https://t.me/PubgMobileIrEvent",
-   "about": "One lobby, usually at 1:30 AM in Iran, which is 3:30 AM in India. The next date is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
-    "days",
-    "prize",
-    "prizeText",
-    "fee",
-    "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
-    "logo",
-    "stages",
-    "sched"
    ]
   },
   {
@@ -23359,6 +23217,166 @@
    "register": "https://t.me/eshon_1297",
    "page": "https://t.me/ESHONBOBO_PUBG",
    "about": "The last one had a semi-final on 19 December and a final the next day, at 8 PM Uzbek time. The next date is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "highquality-500",
+   "name": "HIGH QUALITY $500 tournament",
+   "org": "highquality",
+   "orgName": "HIGH QUALITY Team (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 500,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash is not confirmed. The post only says total prizes of $500",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/3fZWkrE",
+   "page": "https://t.me/HighQualityTeam",
+   "about": "Announced on 21 December with the words \"more information coming soon\". The date, the format and the entry are not stated yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "igm-rush-next",
+   "name": "IGM.GG Rush, next season",
+   "org": "igm",
+   "orgName": "IGM.GG Rush",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 32000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash. Seasons 2, 3 and 4 had the same prize",
+   "fee": null,
+   "feeText": "The posts name no fee",
+   "register": "https://t.me/IGMPUBGM",
+   "page": "https://t.me/IGMPUBGM",
+   "about": "The last season ended on 28 December. They say it was the last one of 2026. Each season has two open qualifiers of five matches, then a final on two evenings at 9 PM Moscow, which is 11:30 PM in India. The Google form for the qualifiers is posted on Telegram a few days before. Players need level 30. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "cico-tdm",
+   "name": "CICO 1v1 tournament",
+   "org": "cico",
+   "orgName": "CICO Organization (Ukraine)",
+   "regions": [
+    "Ukraine",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 500,
+    "c": "UAH",
+    "k": "total"
+   },
+   "prizeText": "Cash",
+   "fee": {
+    "a": 50,
+    "c": "UAH"
+   },
+   "feeText": "VIP slot 50, normal slot 20",
+   "register": "https://t.me/DinisiusT",
+   "page": "https://t.me/CICOpubgm_tgk",
+   "about": "32 players. They were still posting it on 29 December. The start is not stated, so ask. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -31429,13 +31447,13 @@
   },
   {
    "id": "ir-hesam",
-   "name": "7S, EXIT, WORSE, CSC and SPECIAL ONE (Iran)",
+   "name": "7S Esports (Iran)",
    "regions": [
     "Iran",
     "Middle East"
    ],
-   "about": "Five Iranian teams that run leagues and weekly events. One person takes the registrations for all of them.",
-   "members": "1,070 on the EXIT channel",
+   "about": "Iranian team that runs a small league. The person who takes its registrations also does it for the teams EXIT, WORSE, CSC and SPECIAL ONE.",
+   "members": "172 on Telegram",
    "contacts": [
     {
      "label": "Telegram: registration",
@@ -31446,20 +31464,12 @@
      "url": "https://t.me/Esport_7s"
     },
     {
-     "label": "Telegram: EXIT Esports",
-     "url": "https://t.me/PUBG_EXIT"
-    },
-    {
-     "label": "Telegram: WORSE Esports",
-     "url": "https://t.me/worseteam"
-    },
-    {
-     "label": "Telegram: CSC Esports",
-     "url": "https://t.me/CSCesport"
-    },
-    {
      "label": "Telegram: SPECIAL ONE",
      "url": "https://t.me/MARIO_SPECIAL_ONE"
+    },
+    {
+     "label": "Telegram: EXIT Esports",
+     "url": "https://t.me/PUBG_EXIT"
     },
     {
      "label": "Telegram: Freez, streamer",
@@ -31469,71 +31479,7 @@
    "trust": "UNPROVEN",
    "why": [
     "The first 7S league with 10,000,000 toman was played from 15 to 19 December and streamed by Freez",
-    "Results of CSC and SPECIAL ONE events were posted on 23 and 26 December",
-    "The Telegram links worked on 29 Dec 2026",
-    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
-   ],
-   "logo": "",
-   "lang": "fa",
-   "youtube": "",
-   "added": "2026-12-29"
-  },
-  {
-   "id": "evoking",
-   "name": "EVOKING Esports (Iran)",
-   "regions": [
-    "Iran",
-    "Middle East"
-   ],
-   "about": "Iranian team with an event on 31 December.",
-   "members": "229 in the Telegram group",
-   "contacts": [
-    {
-     "label": "Telegram group: registration",
-     "url": "https://t.me/evoking_public"
-    },
-    {
-     "label": "Telegram channel",
-     "url": "https://t.me/EvoKing_eSport"
-    }
-   ],
-   "trust": "UNPROVEN",
-   "why": [
-    "The event was announced on the Freez channel, which will stream it",
-    "The Telegram links worked on 29 Dec 2026",
-    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
-   ],
-   "logo": "",
-   "lang": "fa",
-   "youtube": "",
-   "added": "2026-12-29"
-  },
-  {
-   "id": "uniqx",
-   "name": "UNIQX and PUBG Mobile IR Event (Iran)",
-   "regions": [
-    "Iran",
-    "Middle East"
-   ],
-   "about": "Late night cash events for mobile and mixed lobbies.",
-   "members": "227 on Telegram",
-   "contacts": [
-    {
-     "label": "Telegram: registration",
-     "url": "https://t.me/MusicDowns"
-    },
-    {
-     "label": "Telegram: UNIQX",
-     "url": "https://t.me/UniqxEsports"
-    },
-    {
-     "label": "Telegram: PUBG Mobile IR Event",
-     "url": "https://t.me/PubgMobileIrEvent"
-    }
-   ],
-   "trust": "UNPROVEN",
-   "why": [
-    "Winners were posted on 18 and 23 December 2026",
+    "Weekly events of the other teams are usually under $10, so they are not listed here",
     "The Telegram links worked on 29 Dec 2026",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
@@ -31599,6 +31545,111 @@
    ],
    "logo": "",
    "lang": "uz",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "highquality",
+   "name": "HIGH QUALITY Team (Iran)",
+   "regions": [
+    "Iran",
+    "Middle East"
+   ],
+   "about": "Iranian team that has announced a $500 tournament.",
+   "members": "603 on Discord",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/3fZWkrE"
+    },
+    {
+     "label": "Telegram",
+     "url": "https://t.me/HighQualityTeam"
+    },
+    {
+     "label": "Telegram: LowDusky, streamer",
+     "url": "https://t.me/LOWDUSKYTV"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The $500 announcement of 21 December was also posted by the streamers LowDusky and Nakhoda",
+    "No date is stated yet",
+    "The Telegram and Discord links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "fa",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "igm",
+   "name": "IGM.GG Rush",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Tournament series of a game shop. A new season comes about every two weeks. Eight teams are invited and eight more come from open qualifiers.",
+   "members": "515 in the support group",
+   "contacts": [
+    {
+     "label": "Telegram: tournaments and sign-up",
+     "url": "https://t.me/IGMPUBGM"
+    },
+    {
+     "label": "Telegram group: support",
+     "url": "https://t.me/IGMtourSup"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@IGMGG"
+    },
+    {
+     "label": "Twitch",
+     "url": "https://www.twitch.tv/igmesports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The finals of 28 December and 30 November were streamed on its YouTube channel",
+    "For season 3 it posted the prizes: 16,000, 10,000 and 6,000 roubles",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "cico",
+   "name": "CICO Organization (Ukraine)",
+   "regions": [
+    "Ukraine",
+    "Europe"
+   ],
+   "about": "Small one against one tournaments in Team Deathmatch.",
+   "members": "264 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: admin",
+     "url": "https://t.me/DinisiusT"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/CICOpubgm_tgk"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "A player wrote on 20 December that the prize was sent. That is only one message on their own channel",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uk",
    "youtube": "",
    "added": "2026-12-29"
   }
