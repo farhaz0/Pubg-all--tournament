@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T20:56Z",
+ "checked": "2026-12-28T22:25Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -20249,12 +20249,29 @@
    "regEnd": "",
    "ongoing": true,
    "days": 1,
-   "prize": null,
+   "prize": {
+    "a": 60.0,
+    "c": "USD",
+    "k": "first"
+   },
    "fee": null,
    "register": "https://t.me/dsds_sss",
    "page": "https://pubgm.eu/tournaments/merry-christmas-happy-new-year-by-phoenixxx~t5jhffkc8o2q9fdzsymmr9va",
    "about": "",
-   "results": [],
+   "results": [
+    {
+     "team": "Vincere Mortem Oxxident",
+     "prize": "60 USD"
+    },
+    {
+     "team": "BONFIRE ESPORTS",
+     "prize": "36 USD"
+    },
+    {
+     "team": "S2G ESPORTS",
+     "prize": "24 USD"
+    }
+   ],
    "logo": "https://api.euroelite.online/uploads/large_97162_4b93b552dd.jpg",
    "stages": [
     {
