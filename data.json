@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T01:57Z",
+ "checked": "2026-12-29T02:00Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -15873,7 +15873,8 @@
    "org": "boss-lk",
    "orgName": "BOSS Productions House",
    "regions": [
-    "Sri Lanka"
+    "Sri Lanka",
+    "Asia"
    ],
    "start": "2026-12-27",
    "end": "",
@@ -18783,7 +18784,8 @@
    "org": "nxl",
    "orgName": "NXL Entertainment (Sri Lanka)",
    "regions": [
-    "Sri Lanka"
+    "Sri Lanka",
+    "Asia"
    ],
    "start": "",
    "end": "",
@@ -20865,7 +20867,8 @@
    "org": "ren-id",
    "orgName": "REN Events",
    "regions": [
-    "Indonesia"
+    "Indonesia",
+    "Asia"
    ],
    "start": "",
    "end": "",
@@ -20912,7 +20915,8 @@
    "org": "uca-uz",
    "orgName": "Uzbekistan Cybersport Association",
    "regions": [
-    "Uzbekistan"
+    "Uzbekistan",
+    "Central Asia"
    ],
    "start": "",
    "end": "",
@@ -21404,7 +21408,8 @@
    "org": "siniya-lk",
    "orgName": "SINIYA",
    "regions": [
-    "Sri Lanka"
+    "Sri Lanka",
+    "Asia"
    ],
    "start": "",
    "end": "",
@@ -22141,7 +22146,8 @@
    "orgName": "PMMSE, Myanmar Star Esport",
    "regions": [
     "Myanmar",
-    "Southeast Asia"
+    "Southeast Asia",
+    "Asia"
    ],
    "start": "2026-12-29",
    "end": "2026-12-30",
@@ -22613,7 +22619,8 @@
    "regions": [
     "Middle East",
     "Europe",
-    "North Africa"
+    "North Africa",
+    "Africa"
    ],
    "start": "",
    "end": "",
@@ -24366,7 +24373,8 @@
    "org": "mup-th",
    "orgName": "MUP Esports (Thailand)",
    "regions": [
-    "Thailand"
+    "Thailand",
+    "Asia"
    ],
    "start": "2027-01-07",
    "end": "2027-01-09",
@@ -24438,7 +24446,8 @@
    "org": "mup-th",
    "orgName": "MUP Esports (Thailand)",
    "regions": [
-    "Thailand"
+    "Thailand",
+    "Asia"
    ],
    "start": "2027-01-18",
    "end": "2027-01-18",
@@ -24494,7 +24503,8 @@
    "org": "mup-th",
    "orgName": "MUP Esports (Thailand)",
    "regions": [
-    "Thailand"
+    "Thailand",
+    "Asia"
    ],
    "start": "2027-01-25",
    "end": "2027-01-25",
@@ -24550,7 +24560,8 @@
    "org": "5f2-mm",
    "orgName": "5F2 Esports (Myanmar)",
    "regions": [
-    "Myanmar"
+    "Myanmar",
+    "Asia"
    ],
    "start": "2027-01-10",
    "end": "2027-01-10",
@@ -28768,7 +28779,8 @@
    "id": "boss-lk",
    "name": "BOSS Productions House",
    "regions": [
-    "Sri Lanka"
+    "Sri Lanka",
+    "Asia"
    ],
    "about": "Sri Lankan community with a prize tournament running now.",
    "members": "",
@@ -30336,7 +30348,8 @@
    "id": "nxl",
    "name": "NXL Entertainment (Sri Lanka)",
    "regions": [
-    "Sri Lanka"
+    "Sri Lanka",
+    "Asia"
    ],
    "about": "Esports company from Sri Lanka that runs open tournaments.",
    "members": "",
@@ -31439,7 +31452,8 @@
    "id": "ren-id",
    "name": "REN Events",
    "regions": [
-    "Indonesia"
+    "Indonesia",
+    "Asia"
    ],
    "about": "Indonesian event company that runs and streams short PUBG Mobile tournaments, about one every week in December 2026.",
    "members": "15,900 Instagram followers",
@@ -31477,7 +31491,8 @@
    "id": "uca-uz",
    "name": "Uzbekistan Cybersport Association",
    "regions": [
-    "Uzbekistan"
+    "Uzbekistan",
+    "Central Asia"
    ],
    "about": "The national esports association of Uzbekistan. It runs the Cabinet of Ministers Cup every December.",
    "members": "2,810 Telegram members",
@@ -31762,7 +31777,8 @@
    "id": "siniya-lk",
    "name": "SINIYA",
    "regions": [
-    "Sri Lanka"
+    "Sri Lanka",
+    "Asia"
    ],
    "about": "Sri Lankan creator with a TDM tournament and its own website.",
    "members": "37,000 TikTok followers",
@@ -32184,7 +32200,8 @@
    "name": "PMMSE, Myanmar Star Esport",
    "regions": [
     "Myanmar",
-    "Southeast Asia"
+    "Southeast Asia",
+    "Asia"
    ],
    "about": "Free squad tournaments with cash prizes, a new season every few weeks.",
    "members": "2,240 on the Telegram channel",
@@ -32458,7 +32475,8 @@
    "regions": [
     "Middle East",
     "Europe",
-    "North Africa"
+    "North Africa",
+    "Africa"
    ],
    "about": "Arabic scrims every evening and every night, shown live on TikTok, Kick and Facebook.",
    "members": "9,759 in the Telegram group",
@@ -33307,7 +33325,8 @@
    "id": "mup-th",
    "name": "MUP Esports (Thailand)",
    "regions": [
-    "Thailand"
+    "Thailand",
+    "Asia"
    ],
    "about": "Runs short paid cups in Thailand with a live stream and live scores.",
    "members": "",
@@ -33340,7 +33359,8 @@
    "id": "5f2-mm",
    "name": "5F2 Esports (Myanmar)",
    "regions": [
-    "Myanmar"
+    "Myanmar",
+    "Asia"
    ],
    "about": "Runs two-day cups and bigger free cups for teams in Myanmar.",
    "members": "203 Telegram members",
