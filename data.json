@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T02:00Z",
+ "checked": "2026-12-29T02:55Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -24601,6 +24601,165 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "xqf-udl",
+   "name": "XQF Underdog League",
+   "org": "xqf-pk",
+   "orgName": "XQF Esport (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 20000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "In rupees, probably paid in cash. The amount is from the posters for seasons 30 and 31, so ask if it is still the same",
+   "fee": null,
+   "feeText": "Not stated, ask on WhatsApp",
+   "register": "https://wa.me/923249267573",
+   "page": "https://www.tiktok.com/@xqfesports/photo/7705918239607508245",
+   "about": "Season 43 was in its semi final on 27 December, so ask for a slot in season 44. One season takes about four days. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "xqf-bnl",
+   "name": "XQF Beginners League",
+   "org": "xqf-pk",
+   "orgName": "XQF Esport (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "In rupees, probably paid in cash. The amount is from the season 24 poster, so ask if it is still the same",
+   "fee": null,
+   "feeText": "Not stated, ask on WhatsApp",
+   "register": "https://wa.me/923249267573",
+   "page": "https://www.tiktok.com/@xqfesports/photo/7705918179087748372",
+   "about": "For newer teams. The season 36 final was on 28 December, so season 37 is next. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "01-shutdown",
+   "name": "01 Esports Shutdown",
+   "org": "01-pk",
+   "orgName": "01 Esports (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "In rupees, probably paid in cash. The amount is from the 77th cup poster",
+   "fee": null,
+   "feeText": "Not stated, ask on WhatsApp",
+   "register": "https://chat.whatsapp.com/LsjRvVYMBx9EMdDwYcww3d",
+   "page": "https://www.youtube.com/@01ESPORTsPK",
+   "about": "The 79th cup is on now: groups A and B are done, and group C plays tonight, 29 December, at about 10:30 PM Indian time. Four groups, then a final. Ask for a group D slot or for the 80th cup. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "",
+     "n": "79th cup, group C"
+    }
+   ],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -33383,6 +33542,88 @@
    "logo": "",
    "lang": "my",
    "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "xqf-pk",
+   "name": "XQF Esport (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Runs two leagues side by side, a new season every few days, plus daily scrims.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp",
+     "url": "https://wa.me/923249267573"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@xqfesports"
+    },
+    {
+     "label": "Instagram: xqfesport",
+     "url": "https://www.instagram.com/xqfesport/"
+    },
+    {
+     "label": "YouTube: XQFESPORTOFFICIAL",
+     "url": "https://www.youtube.com/@XQFESPORTOFFICIAL"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Underdog League season 43 and Beginners League season 36 were streamed on 26 to 28 December 2026",
+    "Past seasons have public standings and slot lists on TikTok",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "XQFESPORTOFFICIAL",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "01-pk",
+   "name": "01 Esports (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Runs the Shutdown cup, one after another, and TDM tournaments.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group, classic",
+     "url": "https://chat.whatsapp.com/LsjRvVYMBx9EMdDwYcww3d"
+    },
+    {
+     "label": "WhatsApp group, TDM",
+     "url": "https://chat.whatsapp.com/DLfkEfGBORLEQVfPTd54M4"
+    },
+    {
+     "label": "WhatsApp, classic sign-up",
+     "url": "https://wa.me/923151984700"
+    },
+    {
+     "label": "WhatsApp, TDM sign-up",
+     "url": "https://wa.me/923086929193"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@01esports_"
+    },
+    {
+     "label": "YouTube: 01ESPORTsPK",
+     "url": "https://www.youtube.com/@01ESPORTsPK"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The 77th and 78th Shutdown both finished in December 2026, with the winners posted",
+    "Both WhatsApp groups opened on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "01ESPORTsPK",
    "added": "2026-12-29"
   }
  ],
