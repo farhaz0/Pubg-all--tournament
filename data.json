@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T00:15Z",
+ "checked": "2026-12-29T00:53Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -24256,6 +24256,109 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "fusion-beats-16",
+   "name": "20K Showdown of Beats, season 16",
+   "org": "fusion-np",
+   "orgName": "Fusion Esports (Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 20000,
+    "c": "NPR",
+    "k": "total"
+   },
+   "prizeText": "The stream title says 20K. Cash is likely but not stated, and the split is not shown",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/5GweCyzRYD",
+   "page": "https://www.youtube.com/@Fusion01966",
+   "about": "Season 15 ended in the last week of December. Season 16 is not announced yet, so join the Discord now. Streamed in Nepali. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "whoscoming-2",
+   "name": "Who's Coming Showdown, second one",
+   "org": "whoscoming",
+   "orgName": "Who's Coming Showdown (UK and Nepal)",
+   "regions": [
+    "Nepal",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 150,
+    "c": "GBP",
+    "k": "total"
+   },
+   "prizeText": "Cash in the first one. £100 for first, £50 for second, and a Royal Pass for the MVP",
+   "fee": null,
+   "feeText": "Free",
+   "register": "https://whoscoming-showdown.netlify.app/",
+   "page": "https://www.tiktok.com/@mecheunfiltered",
+   "about": "The first one was only for Nepali players in the UK and Nepal, played in one evening. You could also sign up alone. The next date is not announced yet.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -32902,6 +33005,70 @@
    ],
    "logo": "",
    "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "fusion-np",
+   "name": "Fusion Esports (Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Runs short leagues and cups for Nepal and streams the finals.",
+   "members": "1,029 Discord members",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/5GweCyzRYD"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@Fusion01966"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/fusion_esports0/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Showdown of Beats season 15 had its grand finals live on 24 and 27 December 2026",
+    "It also streamed a 50K Champion League with four days of finals in November",
+    "The Discord invite worked on 29 Dec 2026 with 1,029 members",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "whoscoming",
+   "name": "Who's Coming Showdown (UK and Nepal)",
+   "regions": [
+    "Nepal",
+    "Europe"
+   ],
+   "about": "Free squad cup for Nepali players, run by a Nepali student in London.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Sign-up page",
+     "url": "https://whoscoming-showdown.netlify.app/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@mecheunfiltered"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The first one was played on 27 December 2026 at 5 PM UK time",
+    "The sign-up page worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
    "youtube": "",
    "added": "2026-12-29"
   }

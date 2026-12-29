@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T17:12Z",
+ "checked": "2026-12-29T00:53Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -1993,6 +1993,57 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "bg-hawks-ww",
+   "name": "Hawks Weekly War",
+   "org": "bg-hawks-esports",
+   "orgName": "Hawks Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 7000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "Cash is likely but not stated. The split is not shown",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://chat.whatsapp.com/JXNiunbLJbN01DW3Ws8r7V",
+   "page": "https://www.youtube.com/@hawksesports-heww",
+   "about": "Season 18 started on 28 December and runs a few days. A new season comes almost every week, so ask in the WhatsApp group for a slot in season 19. Pay only after they confirm your slot.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -3149,6 +3200,43 @@
    "why": [
     "Four seasons were played before, and the winners are on the site",
     "4,094 members on Discord",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-hawks-esports",
+   "name": "Hawks Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "Runs a BGMI weekly war for 17 teams, season after season, with live casting.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/JXNiunbLJbN01DW3Ws8r7V"
+    },
+    {
+     "label": "WhatsApp community",
+     "url": "https://chat.whatsapp.com/CIFjPo4SWin1Z46UOUfSxm"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@hawksesports-heww"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/hawks_esports_india/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Seasons 16 and 17 were streamed in December 2026, and season 18 started on 28 December",
+    "Both WhatsApp invites worked on 29 Dec 2026",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
