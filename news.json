@@ -1,5 +1,23 @@
 [
  {
+  "id": "aql-1",
+  "date": "2026-12-29",
+  "title": "Three-day online series from 5 January",
+  "text": "Papua Pro Series pays 2,000,000 rupiah to the top three and costs 35,000 a team. Also new from Indonesia: Mighty Organizer, with a cash tour that has reached season 60.",
+  "event": "aql-papua-pro",
+  "org": "aql-id",
+  "link": ""
+ },
+ {
+  "id": "bolong-1",
+  "date": "2026-12-29",
+  "title": "Duo room in Malaysia: sign up by 31 December",
+  "text": "300 ringgit for the duo that wins with 15 kills or more. 26 teams, on 6 January at 5:45 PM Indian time.",
+  "event": "bolong-duo",
+  "org": "bolong-my",
+  "link": ""
+ },
+ {
   "id": "bcn-1",
   "date": "2026-12-29",
   "title": "New from Indonesia: BCNTournament",

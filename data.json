@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T07:02Z",
+ "checked": "2026-12-29T07:57Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -25515,6 +25515,295 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "aql-papua-pro",
+   "name": "Papua Pro Series, season 1",
+   "org": "aql-id",
+   "orgName": "AQL Organizer (Papua, Indonesia)",
+   "regions": [
+    "Asia",
+    "Indonesia"
+   ],
+   "start": "2027-01-05",
+   "end": "2027-01-07",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 3,
+   "prize": {
+    "a": 2000000,
+    "c": "IDR",
+    "k": "total"
+   },
+   "prizeText": "Cash: 1,000,000 for first, 600,000 for second and 400,000 for third. They say it can go up if more sponsors join",
+   "fee": {
+    "a": 35000,
+    "c": "IDR"
+   },
+   "feeText": "35,000 rupiah per team. One team can buy more than one slot",
+   "register": "https://wa.me/6285822497209",
+   "page": "https://www.tiktok.com/@aql.organizer/video/7718605328341945618",
+   "about": "Online. Qualifiers on 5 and 6 January, grand final on 7 January, streamed on the YouTube channel Ranu Asgard. Match times are not stated. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2027-01-05",
+     "e": "2027-01-06",
+     "n": "Qualifiers"
+    },
+    {
+     "d": "2027-01-07",
+     "e": "2027-01-07",
+     "n": "Grand final"
+    }
+   ],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "aql-esi-cup",
+   "name": "ESI Papua January Cup, PUBG Mobile day",
+   "org": "aql-id",
+   "orgName": "AQL Organizer (Papua, Indonesia)",
+   "regions": [
+    "Asia",
+    "Indonesia"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": null,
+   "prizeText": "10,000,000 rupiah in total, shared by three different games. The PUBG Mobile part is not stated",
+   "fee": {
+    "a": 50000,
+    "c": "IDR"
+   },
+   "feeText": "50,000 rupiah per team",
+   "register": "https://wa.me/6285822497209",
+   "page": "https://www.tiktok.com/@aql.organizer/video/7722087022441008392",
+   "about": "In person in Jayapura, Indonesia, so it only suits teams who can be there. The poster names Jongen Van Oosten in Abepura and Papua Youth Creative Hub as venues. Ask which one is for PUBG and what time it starts.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "mighty-weekly",
+   "name": "Weekly MO Tour, next season",
+   "org": "mighty-id",
+   "orgName": "Mighty Organizer (Indonesia)",
+   "regions": [
+    "Asia",
+    "Indonesia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 1000000,
+    "c": "IDR",
+    "k": "total"
+   },
+   "prizeText": "1,000,000 rupiah in cash on most posters, and 1,500,000 in season 52. Ask for the current amount",
+   "fee": {
+    "a": 15000,
+    "c": "IDR"
+   },
+   "feeText": "15,000 rupiah per team on the November posters",
+   "register": "https://wa.me/6285836042405",
+   "page": "https://www.instagram.com/mightyorganizer.ofc/",
+   "about": "Two days of qualifiers with 4 matches, then a grand final with 5 matches. Season 60 played its final around 24 December, so ask the admin for the next season. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "mighty-mini",
+   "name": "MO Mini Grand Final",
+   "org": "mighty-id",
+   "orgName": "Mighty Organizer (Indonesia)",
+   "regions": [
+    "Asia",
+    "Indonesia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 500000,
+    "c": "IDR",
+    "k": "total"
+   },
+   "prizeText": "500,000 rupiah in cash. There is also a 1,000,000 version with a 75,000 fee",
+   "fee": {
+    "a": 35000,
+    "c": "IDR"
+   },
+   "feeText": "35,000 rupiah per team",
+   "register": "https://wa.me/6285836042405",
+   "page": "https://www.instagram.com/mightyorganizer.ofc/p/De3v98pH8k_/",
+   "about": "One evening, five matches, no qualifiers. The poster says it opens every day at 7 PM and 10 PM. Jakarta time is assumed here, which is 5:30 PM and 8:30 PM in India. The poster is from October but still pinned on their page, so check that tonight is on. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "19:00",
+     "22:00"
+    ],
+    "zone": "Asia/Jakarta",
+    "on": "daily"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bolong-duo",
+   "name": "Room Duo Maut",
+   "org": "bolong-my",
+   "orgName": "BolongXGaming (Malaysia, Singapore)",
+   "regions": [
+    "Asia",
+    "Malaysia",
+    "Singapore"
+   ],
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "regEnd": "2026-12-31",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 300,
+    "c": "MYR",
+    "k": "total"
+   },
+   "prizeText": "300 ringgit in cash, only if the winning duo has 15 kills and the chicken dinner",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://www.tiktok.com/@sundalxbolong/video/7723489105207725332",
+   "page": "https://www.tiktok.com/@sundalxbolong/video/7711308256576146709",
+   "about": "One duo room with only 26 teams. Sign-up is open from 25 to 31 December by TikTok message, and the room code comes on WhatsApp. Ask what happens to the prize if nobody reaches 15 kills. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1799237700000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
   }
  ],
  "orgs": [
@@ -34797,6 +35086,115 @@
    "logo": "",
    "lang": "id",
    "youtube": "bcntournament",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "aql-id",
+   "name": "AQL Organizer (Papua, Indonesia)",
+   "regions": [
+    "Asia",
+    "Indonesia"
+   ],
+   "about": "Event organiser from Jayapura. Runs in-person tournaments in the city, and an online series that starts in January 2027.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp, PUBG sign-up",
+     "url": "https://wa.me/6285822497209"
+    },
+    {
+     "label": "WhatsApp, second number",
+     "url": "https://wa.me/6281248585195"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@aql.organizer"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Prizes, fees and dates are written out in their own posts",
+    "They posted several Jayapura tournaments in December 2026",
+    "The online series is their first season, so there is no history for it yet",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "mighty-id",
+   "name": "Mighty Organizer (Indonesia)",
+   "regions": [
+    "Asia",
+    "Indonesia"
+   ],
+   "about": "Runs the Weekly MO Tour, a three-day cash tournament, and one-day finals in between. Finals are streamed.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp, admin 1",
+     "url": "https://wa.me/6285836042405"
+    },
+    {
+     "label": "WhatsApp, admin 2",
+     "url": "https://wa.me/62895331434477"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/8R9aMmNcbp"
+    },
+    {
+     "label": "Telegram, daily scrims",
+     "url": "https://t.me/SCRIMEM13"
+    },
+    {
+     "label": "Instagram: mightyorganizer.ofc",
+     "url": "https://www.instagram.com/mightyorganizer.ofc/"
+    },
+    {
+     "label": "YouTube: mightyteam.official",
+     "url": "https://www.youtube.com/@mightyteam.official"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The weekly tour reached season 60 in late December 2026",
+    "Finals were streamed on YouTube on 24, 25 and 27 December 2026",
+    "Prize and fee are printed on each poster",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
+   "youtube": "mightyteam.official",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "bolong-my",
+   "name": "BolongXGaming (Malaysia, Singapore)",
+   "regions": [
+    "Asia",
+    "Malaysia",
+    "Singapore"
+   ],
+   "about": "A small streamer who hosts custom rooms for players in Malaysia and Singapore.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "TikTok, message for a slot",
+     "url": "https://www.tiktok.com/@sundalxbolong"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The room was announced in November and the date was confirmed in late December 2026",
+    "Found only on TikTok, and the account is small",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ms",
+   "youtube": "",
    "added": "2026-12-29"
   }
  ],
