@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T13:01Z",
+ "checked": "2026-12-29T19:05Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -2220,38 +2220,6 @@
    ]
   },
   {
-   "id": "un-1864999",
-   "name": "Battleground Blitz",
-   "org": "bg-unstop",
-   "orgName": "Bennett University (BU), Greater Noida",
-   "regions": [
-    "India"
-   ],
-   "start": "",
-   "end": "",
-   "regEnd": "2027-03-01",
-   "ongoing": true,
-   "days": 0,
-   "prize": {
-    "a": 13000,
-    "c": "INR",
-    "k": "total"
-   },
-   "prizeText": "",
-   "fee": {
-    "a": 349,
-    "c": "INR"
-   },
-   "feeText": "or more, check if it is per team",
-   "register": "https://unstop.com/competitions/battleground-blitz-uphoria-2027-bennett-university-bu-greater-noida-1864999",
-   "page": "https://unstop.com/competitions/battleground-blitz-uphoria-2027-bennett-university-bu-greater-noida-1864999",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "about": "Played in person at the college, so check the travel cost. Many college events are only for students, so read who can join.\n\nIt’s a BGMI tournament in which participants play classic matches in squads and try to score as many points as possible through kills and team placement. Teams will compete through multiple rounds, and the squad that successfully dominates and tops the points table will be declared the winner of the tournament. Event Details Registration Fee: ₹499 (strictly non-refundable and non-transferable). Team Size: 4 members. Date: 14 February 2027. Mode: Offline. Eligibility: Current college students. Each squad must consist of players from one college only. Competition Format Round 1 – Prelims Registered squads will be divided into lobbies of up to 16 teams. Each lobby will use the same announced Cl"
-  },
-  {
    "id": "bg-4dead-next",
    "name": "4DEAD Esports free BGMI cup",
    "org": "bg-4dead",
@@ -2399,6 +2367,38 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "un-1864999",
+   "name": "Battleground Blitz",
+   "org": "bg-unstop",
+   "orgName": "Bennett University (BU), Greater Noida",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "2027-03-01",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 13000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 349,
+    "c": "INR"
+   },
+   "feeText": "or more, check if it is per team",
+   "register": "https://unstop.com/competitions/battleground-blitz-uphoria-2027-bennett-university-bu-greater-noida-1864999",
+   "page": "https://unstop.com/competitions/battleground-blitz-uphoria-2027-bennett-university-bu-greater-noida-1864999",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "about": "Played in person at the college, so check the travel cost. Many college events are only for students, so read who can join.\n\nIt’s a BGMI tournament in which participants play classic matches in squads and try to score as many points as possible through kills and team placement. Teams will compete through multiple rounds, and the squad that successfully dominates and tops the points table will be declared the winner of the tournament. Event Details Registration Fee: ₹499 (strictly non-refundable and non-transferable). Team Size: 4 members. Date: 14 February 2027. Mode: Offline. Eligibility: Current college students. Each squad must consist of players from one college only. Competition Format Round 1 – Prelims Registered squads will be divided into lobbies of up to 16 teams. Each lobby will use the same announced Cl"
   }
  ],
  "orgs": [
