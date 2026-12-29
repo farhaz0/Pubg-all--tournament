@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T03:39Z",
+ "checked": "2026-12-29T06:55Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -2076,6 +2076,120 @@
    "stages": [],
    "sched": null,
    "about": "Played in person at the college, so check the travel cost. Many college events are only for students, so read who can join.\n\nIt’s a BGMI tournament in which participants play classic matches in squads and try to score as many points as possible through kills and team placement. Teams will compete through multiple rounds, and the squad that successfully dominates and tops the points table will be declared the winner of the tournament. Event Details Registration Fee: ₹499 (strictly non-refundable and non-transferable). Team Size: 4 members. Date: 14 February 2027. Mode: Offline. Eligibility: Current college students. Each squad must consist of players from one college only. Competition Format Round 1 – Prelims Registered squads will be divided into lobbies of up to 16 teams. Each lobby will use the same announced Cl"
+  },
+  {
+   "id": "bg-savage-weekly",
+   "name": "SaVage Weekly Clash, season 8",
+   "org": "bg-savage",
+   "orgName": "SaVage Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 1000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "1,000 rupees on the season 7 poster. Season 8 is not announced yet",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://chat.whatsapp.com/L9Q57ZzhfMk6qFa7LLwa4Y",
+   "page": "https://www.youtube.com/watch?v=QcSTGjLmyyQ",
+   "about": "Season 7 finished on 27 December. Ask in the WhatsApp group when season 8 opens and what the slot costs.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-savage-daily",
+   "name": "SaVage daily scrims",
+   "org": "bg-savage",
+   "orgName": "SaVage Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 600,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "Cash: 140, 70, 40 and 30 rupees for the top four. The other 320 is only for three wins in a row with 65 or more kills",
+   "fee": {
+    "a": 30,
+    "c": "INR"
+   },
+   "feeText": "30 rupees per team",
+   "register": "https://www.savageesports.in",
+   "page": "https://www.savageesports.in",
+   "about": "Three matches on Erangel, Miramar and Rondo with 18 teams. On 29 December lobbies started at 1:30 PM, 3:30 PM, 7:30 PM and 9:30 PM. Register and pay on the website, then you get the group link for the room details.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "13:30",
+     "15:30",
+     "19:30",
+     "21:30"
+    ],
+    "zone": "Asia/Kolkata",
+    "on": "daily"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -3294,6 +3408,51 @@
    "why": [
     "The college is named on each page",
     "The college pays the prize, not Unstop, so ask the college before you travel"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-savage",
+   "name": "SaVage Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "Sells BGMI scrim slots on its own website, several lobbies a day, and runs a weekly tournament with a streamed final.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Website",
+     "url": "https://www.savageesports.in"
+    },
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/L9Q57ZzhfMk6qFa7LLwa4Y"
+    },
+    {
+     "label": "WhatsApp",
+     "url": "https://wa.me/916003142099"
+    },
+    {
+     "label": "WhatsApp, second number",
+     "url": "https://wa.me/919365034626"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@SaVageEsportsLive"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/savageesportsindia/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The website shows each lobby with its prizes, match times and the teams already in",
+    "Season 7 of the weekly tournament had its final in late December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
    "lang": "en",

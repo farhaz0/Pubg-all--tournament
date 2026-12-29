@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T06:01Z",
+ "checked": "2026-12-29T06:55Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -25467,6 +25467,54 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "bcn-scrim",
+   "name": "BCN prize scrims",
+   "org": "bcn-id",
+   "orgName": "BCNTournament (Indonesia)",
+   "regions": [
+    "Asia",
+    "Indonesia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prizes come from sponsors. The amount is not stated",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://chat.whatsapp.com/IWSGtx92tspLVXXQDvwb2a",
+   "page": "https://www.youtube.com/@bcntournament/streams",
+   "about": "Custom rooms streamed live almost every day in December. The room details are shown on the stream, and small tournaments are announced in the WhatsApp group. Ask what the next prize is, and whether a team from your country can join, before you pay anything.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -34694,6 +34742,61 @@
    "logo": "",
    "lang": "ur",
    "youtube": "Mr.esportslive",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "bcn-id",
+   "name": "BCNTournament (Indonesia)",
+   "regions": [
+    "Asia",
+    "Indonesia"
+   ],
+   "about": "A PUBG Mobile community from Manado that streams prize scrims almost every day and also runs small online tournaments.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group, small tournaments",
+     "url": "https://chat.whatsapp.com/IWSGtx92tspLVXXQDvwb2a"
+    },
+    {
+     "label": "WhatsApp group, scrims and tournaments",
+     "url": "https://chat.whatsapp.com/IbWzySr4fHlBymZW1CbVGZ"
+    },
+    {
+     "label": "WhatsApp",
+     "url": "https://wa.me/6285171108682"
+    },
+    {
+     "label": "Telegram, scrims and tournaments",
+     "url": "https://t.me/ScrimTournamentPubgMobileIndo"
+    },
+    {
+     "label": "Telegram, BCN squad scrims",
+     "url": "https://t.me/SCRIMSQUADBCN"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@bcntournament"
+    },
+    {
+     "label": "Instagram: bcntournament",
+     "url": "https://www.instagram.com/bcntournament/"
+    },
+    {
+     "label": "YouTube: bcntournament",
+     "url": "https://www.youtube.com/@bcntournament"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Streams go back to at least 2021 on their YouTube channels",
+    "They have also held an offline tournament, with winner photos on their Instagram",
+    "Both WhatsApp groups opened on 29 December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
+   "youtube": "bcntournament",
    "added": "2026-12-29"
   }
  ],
