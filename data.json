@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T13:55Z",
+ "checked": "2026-12-29T14:18Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -26547,6 +26547,63 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "db-rooms-bagi-kopi",
+   "name": "BEST Bagi Kopi, Jakarta",
+   "org": "db-rooms-id",
+   "orgName": "DB Rooms (Jakarta)",
+   "regions": [
+    "Indonesia",
+    "Asia"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 2000000,
+    "c": "IDR",
+    "k": "total"
+   },
+   "prizeText": "Paid in rupiah: 1,000,000 for first, 600,000 and 400,000",
+   "fee": {
+    "a": 100000,
+    "c": "IDR"
+   },
+   "feeText": "per team",
+   "register": "https://www.fastur.gg/tournaments/best-bagi-kopi-esports-tournament",
+   "page": "https://www.fastur.gg/organizers/db-rooms",
+   "about": "You must be there in person: Bagi Kopi Cilandak Barat, South Jakarta. Squads of 4, 20 teams. On 29 December, 4 teams had signed up. Sign-up closes at 11:30 AM Jakarta time on the day. You need a Fastur account to enter.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1800680400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
   }
  ],
  "orgs": [
@@ -36684,6 +36741,41 @@
    ],
    "logo": "",
    "lang": "pt",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "db-rooms-id",
+   "name": "DB Rooms (Jakarta)",
+   "regions": [
+    "Indonesia",
+    "Asia"
+   ],
+   "about": "Runs an in-person squad tournament at a cafe in South Jakarta. Teams sign up on the Fastur website.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Sign-up page",
+     "url": "https://www.fastur.gg/tournaments/best-bagi-kopi-esports-tournament"
+    },
+    {
+     "label": "Fastur profile",
+     "url": "https://www.fastur.gg/organizers/db-rooms"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://instagram.com/dbrooms.id"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The page shows the prize for each of the top three places, the venue and the number of teams signed up",
+    "Fastur, the website that takes the entries, marks this organiser as verified",
+    "This is the first event it lists there, so I cannot see any past winners or payments",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
    "youtube": "",
    "added": "2026-12-29"
   }
