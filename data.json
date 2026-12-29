@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T12:01Z",
+ "checked": "2026-12-29T13:05Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -26488,6 +26488,59 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "scrim-m12-daily",
+   "name": "Scrim M12, weekday squads",
+   "org": "scrim-m12",
+   "orgName": "Scrim M12 (Brazil)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Normal days: no prize stated. Christmas special: R$100, R$60 and R$25 for the MVP, plus R$10 for each map win",
+   "fee": null,
+   "feeText": "Christmas special: R$20 per team. Normal days: not stated",
+   "register": "https://chat.whatsapp.com/LhoVhrzTLqC7gIK8YBlPcU",
+   "page": "https://www.youtube.com/watch?v=S-gR7hzuU8g",
+   "about": "Four matches: Erangel, Rondo, Miramar and Erangel. Room details come at 7:53 PM Brazil time. Ask in the group when the next cash special is. No refund if a team drops out. Ask first whether a team from your country can join.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "20:00"
+    ],
+    "zone": "America/Sao_Paulo",
+    "on": "montuewedthufri"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -36591,6 +36644,40 @@
    ],
    "logo": "",
    "lang": "id",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "scrim-m12",
+   "name": "Scrim M12 (Brazil)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "Runs squad scrims on weekday evenings in Brazil, with a cash special at Christmas.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group, to register",
+     "url": "https://chat.whatsapp.com/LhoVhrzTLqC7gIK8YBlPcU"
+    },
+    {
+     "label": "WhatsApp, organiser",
+     "url": "https://wa.me/5583981856406"
+    },
+    {
+     "label": "Instagram: scrim.m12",
+     "url": "https://www.instagram.com/scrim.m12/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The Christmas special on 26 December 2026 was streamed with 19 teams on the list",
+    "Many scrims are streamed by the channel Caster Lugomes",
+    "Results tables are posted on its Instagram page",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "pt",
    "youtube": "",
    "added": "2026-12-29"
   }

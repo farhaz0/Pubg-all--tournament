@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T11:38Z",
+ "checked": "2026-12-29T13:01Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -2250,6 +2250,155 @@
    "stages": [],
    "sched": null,
    "about": "Played in person at the college, so check the travel cost. Many college events are only for students, so read who can join.\n\nIt’s a BGMI tournament in which participants play classic matches in squads and try to score as many points as possible through kills and team placement. Teams will compete through multiple rounds, and the squad that successfully dominates and tops the points table will be declared the winner of the tournament. Event Details Registration Fee: ₹499 (strictly non-refundable and non-transferable). Team Size: 4 members. Date: 14 February 2027. Mode: Offline. Eligibility: Current college students. Each squad must consist of players from one college only. Competition Format Round 1 – Prelims Registered squads will be divided into lobbies of up to 16 teams. Each lobby will use the same announced Cl"
+  },
+  {
+   "id": "bg-4dead-next",
+   "name": "4DEAD Esports free BGMI cup",
+   "org": "bg-4dead",
+   "orgName": "4DEAD Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 25000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "25,000 rupees cash in the last one",
+   "fee": null,
+   "feeText": "Free",
+   "register": "https://discord.gg/HmXEF6Mz8C",
+   "page": "https://www.youtube.com/watch?v=v_txrT-fA04",
+   "about": "Champions League season 2 reached its semi finals on 24 December, so its registration is over. The next cup is not announced yet. Join the Discord to see when the next one opens.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-t1-next",
+   "name": "T1 Esports BGMI series",
+   "org": "bg-t1esports",
+   "orgName": "T1 Esports (India)",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 5000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "5,000 rupees cash in the last one",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/jFJuK5C5yy",
+   "page": "https://www.youtube.com/watch?v=v3ESkvgrlfQ",
+   "about": "T1 Pro Series has just finished. The next series is not announced yet. Ask on Discord for the date and the entry fee.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bg-s7-girls",
+   "name": "Battlegrounds Girls Super Series, season 2",
+   "org": "bg-sector7",
+   "orgName": "Sector7 Events (S7)",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash. The amount is not announced yet",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.instagram.com/s7events_/",
+   "page": "https://www.instagram.com/s7events_/",
+   "about": "For girls only. The organiser says it is coming soon, with no date yet. Its events are often by invitation, so message them on Instagram and ask for a place.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -3553,6 +3702,102 @@
    "why": [
     "The Weekly War was in its 11th week in late December 2026, streamed on YouTube",
     "Hunterz Series season 2 had a 10,000 rupee prize, with its final on 29 December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-4dead",
+   "name": "4DEAD Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "Runs free BGMI cups with 25,000 to 30,000 rupee prizes, and T1, T2 and T3 scrims.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Discord, to register",
+     "url": "https://discord.gg/HmXEF6Mz8C"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@4DEADeSports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Champions League season 2 advertised 25,000 rupees with free entry and more than 600 slots",
+    "Its rounds were streamed in December 2026, and Summer Cup season 2 in July and August 2026",
+    "Its Discord has about 17,500 members",
+    "It says its events are verified by KRAFTON. I could not check that",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-t1esports",
+   "name": "T1 Esports (India)",
+   "regions": [
+    "India"
+   ],
+   "about": "Runs BGMI series and daily paid lobbies.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Discord, to register",
+     "url": "https://discord.gg/jFJuK5C5yy"
+    },
+    {
+     "label": "WhatsApp community",
+     "url": "https://chat.whatsapp.com/BbeZQYviKAiLjQmUxj182y"
+    },
+    {
+     "label": "Instagram: t1esports.official",
+     "url": "https://www.instagram.com/t1esports.official/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "T1 Pro Series paid places were 1,800, 800, 550, 400 and 350 rupees, with extra awards",
+    "The three-day grand final was streamed from 26 to 29 December 2026",
+    "Its Discord has about 1,000 members",
+    "It is not the Korean team called T1",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-sector7",
+   "name": "Sector7 Events (S7)",
+   "regions": [
+    "India"
+   ],
+   "about": "Runs short BGMI invitationals with 10,000 to 15,000 rupee prizes, some of them for girls only.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Instagram: s7events_",
+     "url": "https://www.instagram.com/s7events_/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@Sector7Events"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Legions Invitational Series, 10,000 rupees, finished on 27 December 2026",
+    "A girls-only event with 10,000 rupees was streamed from 20 to 23 December 2026",
+    "It says it is an approved KRAFTON vendor. I could not check that",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
