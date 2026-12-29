@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T08:56Z",
+ "checked": "2026-12-29T09:08Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -23025,34 +23025,34 @@
    "feeText": "Free. You send the IDs of four players who follow the channel",
    "register": "https://t.me/WrHesam",
    "page": "https://t.me/Esport_7s",
-   "about": "Groups on 29, 30 and 31 December, final on 1 and 2 January. Matches start at 10:30 PM in Iran, which is 12:30 AM in India. It was still open for registration on 28 December. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "about": "Groups on 29, 30 and 31 December, final on 1 and 2 January. Matches start at 10:30 PM in Iran, which is 12:30 AM in India. It was still open for registration on 28 December. Ask first whether a team from your country can join, and pay only after they say yes. On 28 December they wrote that mobile teams can also join, so expect players on other devices in the lobby.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
    "at": 1798570800000,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
+    "at",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
-    "stages",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
     "sched",
-    "at"
+    "stages",
+    "start"
    ]
   },
   {
@@ -25895,6 +25895,58 @@
    "register": "https://t.me/WOXA_pm",
    "page": "https://t.me/WOXA_SCRIMS1/9792",
    "about": "Straight to a final, no qualifiers. The one on 29 December was at 2:30 PM Indian time and is over. Ask when the next one is. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "persian-elite",
+   "name": "PUBG Mobile Persian Elite, next season",
+   "org": "pm-persian",
+   "orgName": "PUBG Mobile Persian (Iran)",
+   "regions": [
+    "Middle East",
+    "Iran"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 680,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "The last season advertised 200,000,000 Iranian toman, about $680. The next prize is not stated",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://discord.gg/pubg-mobile-persian-tm-1189247271171260547",
+   "page": "https://t.me/PUBG_MOBILE_PERSIAN1/493",
+   "about": "Season 4 is over and the next one is not announced yet. Last time 27 places were open and 12 teams were invited. Sign-up closed on 4 December, groups followed, and the final was on 26, 27 and 28 December. Join the Discord to see the next sign-up. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -35350,6 +35402,45 @@
    "logo": "",
    "lang": "uz",
    "youtube": "WOXApm",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "pm-persian",
+   "name": "PUBG Mobile Persian (Iran)",
+   "regions": [
+    "Middle East",
+    "Iran"
+   ],
+   "about": "Persian-language community that runs the PUBG Mobile Persian Elite, a team tournament with a cash prize. Season 4 finished on 28 December 2026.",
+   "members": "About 2,000",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/pubg-mobile-persian-tm-1189247271171260547"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/PUBG_MOBILE_PERSIAN1"
+    },
+    {
+     "label": "Instagram: pmp__org",
+     "url": "https://www.instagram.com/pmp__org"
+    },
+    {
+     "label": "YouTube: pubgmobilepersiian",
+     "url": "https://www.youtube.com/@pubgmobilepersiian"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "All three days of the last final are on their YouTube channel",
+    "About 2,000 members in their Discord",
+    "The name sounds official, but I found nothing that shows the game company runs it",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "fa",
+   "youtube": "pubgmobilepersiian",
    "added": "2026-12-29"
   }
  ],
