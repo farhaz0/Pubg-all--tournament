@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T09:08Z",
+ "checked": "2026-12-29T09:30Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -19049,45 +19049,45 @@
    ],
    "start": "2027-01-09",
    "end": "2027-01-24",
-   "regEnd": "",
+   "regEnd": "2027-01-08",
    "ongoing": true,
    "days": 6,
    "prize": {
-    "a": 600000,
+    "a": 40000,
     "c": "MYR",
-    "k": "for three games together"
+    "k": "total"
    },
-   "prizeText": "",
+   "prizeText": "RM 40,000 for the open category. The women and student categories have RM 40,000 each",
    "fee": null,
    "feeText": "Only for Malaysian citizens",
    "register": "https://linktr.ee/PialaPresidenAZH",
    "page": "https://klhype.com/kejohanan-esports-piala-presiden-azh-dilancar-tawar-hadiah-rm695500/",
-   "about": "Only Malaysian citizens aged 18 or more can play. Online round on 9 and 10 January, final in person from 21 to 24 January. Useful if you have a team or friends in Malaysia.",
+   "about": "Only Malaysian citizens aged 18 or more can play. Online round on 9 and 10 January, final in person from 21 to 24 January. Useful if you have a team or friends in Malaysia. Sign-up for PUBG Mobile closes on 8 January.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
+    "sched",
     "stages",
-    "sched"
+    "start"
    ]
   },
   {
@@ -25947,6 +25947,61 @@
    "register": "https://discord.gg/pubg-mobile-persian-tm-1189247271171260547",
    "page": "https://t.me/PUBG_MOBILE_PERSIAN1/493",
    "about": "Season 4 is over and the next one is not announced yet. Last time 27 places were open and 12 teams were invited. Sign-up closed on 4 December, groups followed, and the final was on 26, 27 and 28 December. Join the Discord to see the next sign-up. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "sss-monthly",
+   "name": "SSS (Scrim Saja Saja), next season",
+   "org": "onthego-sss",
+   "orgName": "Onthego Productions, SSS (Malaysia)",
+   "regions": [
+    "Asia",
+    "Malaysia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 2000,
+    "c": "MYR",
+    "k": "total"
+   },
+   "prizeText": "Season 14 has a prize pool of RM 2,000. Not stated yet for season 15",
+   "fee": {
+    "a": 0,
+    "c": "MYR"
+   },
+   "feeText": "Free",
+   "register": "https://discord.gg/9n6JWyzyb",
+   "page": "https://onthegoproductions.com/sss.html",
+   "about": "A new season every month. Sign-up is very short: for season 14 it was only 1 and 2 December, so join the Discord now. Dates for season 15 are not posted yet. Open qualifiers come first, then semi-finals and a three-day final. Matches start at 5:30 PM Indian time. The site says it is open to all, age 12 and above. Ask first whether a team from your country can join.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -35441,6 +35496,130 @@
    "logo": "",
    "lang": "fa",
    "youtube": "pubgmobilepersiian",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "onthego-sss",
+   "name": "Onthego Productions, SSS (Malaysia)",
+   "regions": [
+    "Asia",
+    "Malaysia"
+   ],
+   "about": "Runs Scrim Saja Saja, a free monthly PUBG Mobile tournament, since 2019 by their own site.",
+   "members": "About 4,000",
+   "contacts": [
+    {
+     "label": "Discord, sign-up dates",
+     "url": "https://discord.gg/9n6JWyzyb"
+    },
+    {
+     "label": "Email",
+     "url": "mailto:contact@onthegoproductions.com"
+    },
+    {
+     "label": "Tournament board",
+     "url": "https://onthegoproductions.com/tournaments.html"
+    },
+    {
+     "label": "TikTok: @scrimsajasaja",
+     "url": "https://www.tiktok.com/@scrimsajasaja"
+    },
+    {
+     "label": "Instagram: onthegocasts",
+     "url": "https://www.instagram.com/onthegocasts"
+    },
+    {
+     "label": "YouTube: onthegocasts",
+     "url": "https://www.youtube.com/@onthegocasts"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Named company with a website, and finals are streamed on YouTube",
+    "Their Discord has about 4,000 members",
+    "Their site also lists other PUBG Mobile tournaments in Malaysia",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ms",
+   "youtube": "onthegocasts",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "96-4hm",
+   "name": "96 Esports and 4HM Esports (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Two Pakistani teams that run the Legacy Cup together, plus daily custom rooms.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp, to register",
+     "url": "https://wa.me/971559291458"
+    },
+    {
+     "label": "YouTube: 96 Esports",
+     "url": "https://www.youtube.com/@96Esports-ofcl"
+    },
+    {
+     "label": "YouTube: 4HM Esports",
+     "url": "https://www.youtube.com/@hawkmasters4hm"
+    },
+    {
+     "label": "YouTube: 96Esports-ofcl",
+     "url": "https://www.youtube.com/@96Esports-ofcl"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Legacy Cup season 2 was streamed on YouTube, with semi-finals on 28 December 2026",
+    "18 teams in each lobby, with the slot list shown on the stream",
+    "The prize and entry fee are not stated on the pages I could open, so ask before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "96Esports-ofcl",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dhiraagu-mv",
+   "name": "Dhiraagu Gamers Guild (Maldives)",
+   "regions": [
+    "Asia",
+    "Maldives"
+   ],
+   "about": "Gaming programme of the Maldives phone company Dhiraagu. Its yearly DMGC event had a PUBG Mobile final with a prize pool of MVR 30,000, about $1,900, on 26 to 28 November 2026.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Website and sign-up",
+     "url": "https://dgg.mv"
+    },
+    {
+     "label": "Instagram: dhiraagu.gg",
+     "url": "https://www.instagram.com/dhiraagu.gg"
+    },
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/Dhiraagugamersguild"
+    },
+    {
+     "label": "YouTube: DhiraaguGG",
+     "url": "https://www.youtube.com/@DhiraaguGG"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Run by a phone company, and the finals are on YouTube",
+    "The 2026 event is over and the next one is not announced yet",
+    "The final is played in person in Malé",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "DhiraaguGG",
    "added": "2026-12-29"
   }
  ],

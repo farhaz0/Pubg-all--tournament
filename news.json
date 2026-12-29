@@ -1,5 +1,23 @@
 [
  {
+  "id": "sss-1",
+  "date": "2026-12-29",
+  "title": "New from Malaysia: SSS, free every month",
+  "text": "The last season had RM 2,000 and free entry. Sign-up is only open for about two days, so join the Discord early.",
+  "event": "sss-monthly",
+  "org": "onthego-sss",
+  "link": ""
+ },
+ {
+  "id": "azh-2",
+  "date": "2026-12-29",
+  "title": "Piala Presiden AZH closes on 8 January",
+  "text": "RM 40,000 for the PUBG Mobile open category. Only Malaysian citizens can play.",
+  "event": "piala-azh-27",
+  "org": "piala-azh",
+  "link": ""
+ },
+ {
   "id": "persian-1",
   "date": "2026-12-29",
   "title": "New from Iran: PUBG Mobile Persian",
