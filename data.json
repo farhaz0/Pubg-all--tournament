@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T04:56Z",
+ "checked": "2026-12-29T06:01Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -25358,6 +25358,115 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "mrxhvn-league",
+   "name": "MRxHVN League, season 22",
+   "org": "mrxhvn-pk",
+   "orgName": "MRxHVN Esports (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 15000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "15,000 on the season 21 poster, paid in Pakistani rupees in past seasons. Season 22 is not announced yet",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://wa.me/923113019136",
+   "page": "https://www.youtube.com/watch?v=0tfLHP0Av2g",
+   "about": "Season 21 played a semi-final on the night of 28 December, so its final should be soon. Ask for a slot in season 22. Each season goes through semi-finals, pre-finals and one final. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "mrxhvn-daily",
+   "name": "MRxHVN Daily Battle",
+   "org": "mrxhvn-pk",
+   "orgName": "MRxHVN Esports (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 4000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "Cash, from their 13 December poster: 1,700 for first, then 1,000, 800 and 500",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://wa.me/923243125797",
+   "page": "https://www.youtube.com/@Mr.esportslive/streams",
+   "about": "Four matches in one evening on Erangel, Miramar and Rondo. Rooms have been streamed at 8:10 PM and 10:40 PM Pakistan time, which is 8:40 PM and 11:10 PM in India. The prize can change from room to room. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "20:10",
+     "22:40"
+    ],
+    "zone": "Asia/Karachi",
+    "on": "daily"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -34540,6 +34649,51 @@
    "logo": "",
    "lang": "my",
    "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "mrxhvn-pk",
+   "name": "MRxHVN Esports (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "A new league season about every week or two, and paid daily battles in between. Matches are streamed with casting.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/IbbsTsxYjB5BVYzL5qtQox"
+    },
+    {
+     "label": "WhatsApp, league slots",
+     "url": "https://wa.me/923113019136"
+    },
+    {
+     "label": "WhatsApp, daily battle slots",
+     "url": "https://wa.me/923243125797"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@mr.beast70410"
+    },
+    {
+     "label": "Instagram: mrxhvn__",
+     "url": "https://www.instagram.com/mrxhvn__/"
+    },
+    {
+     "label": "YouTube: Mr.esportslive",
+     "url": "https://www.youtube.com/@Mr.esportslive"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Seasons 17, 19 and 20 all reached a streamed grand final between 30 November and 27 December 2026",
+    "The slot numbers are printed on their own posters",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "Mr.esportslive",
    "added": "2026-12-29"
   }
  ],
