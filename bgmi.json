@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T00:53Z",
+ "checked": "2026-12-29T03:39Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -2044,6 +2044,38 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "un-1864999",
+   "name": "Battleground Blitz",
+   "org": "bg-unstop",
+   "orgName": "Bennett University (BU), Greater Noida",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "2027-03-01",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 13000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 349,
+    "c": "INR"
+   },
+   "feeText": "or more, check if it is per team",
+   "register": "https://unstop.com/competitions/battleground-blitz-uphoria-2027-bennett-university-bu-greater-noida-1864999",
+   "page": "https://unstop.com/competitions/battleground-blitz-uphoria-2027-bennett-university-bu-greater-noida-1864999",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "about": "Played in person at the college, so check the travel cost. Many college events are only for students, so read who can join.\n\nIt’s a BGMI tournament in which participants play classic matches in squads and try to score as many points as possible through kills and team placement. Teams will compete through multiple rounds, and the squad that successfully dominates and tops the points table will be declared the winner of the tournament. Event Details Registration Fee: ₹499 (strictly non-refundable and non-transferable). Team Size: 4 members. Date: 14 February 2027. Mode: Offline. Eligibility: Current college students. Each squad must consist of players from one college only. Competition Format Round 1 – Prelims Registered squads will be divided into lobbies of up to 16 teams. Each lobby will use the same announced Cl"
   }
  ],
  "orgs": [
@@ -3238,6 +3270,30 @@
     "Seasons 16 and 17 were streamed in December 2026, and season 18 started on 28 December",
     "Both WhatsApp invites worked on 29 Dec 2026",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-unstop",
+   "name": "College events on Unstop",
+   "regions": [
+    "India"
+   ],
+   "members": "",
+   "about": "Unstop is the site where Indian colleges open registration for their events. Each event is run by its own college, Unstop only hosts the page.",
+   "contacts": [
+    {
+     "label": "BGMI events on Unstop",
+     "url": "https://unstop.com/all-opportunities?searchTerm=bgmi"
+    }
+   ],
+   "trust": "SOME",
+   "why": [
+    "The college is named on each page",
+    "The college pays the prize, not Unstop, so ask the college before you travel"
    ],
    "logo": "",
    "lang": "en",
