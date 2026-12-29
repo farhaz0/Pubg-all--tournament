@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T07:57Z",
+ "checked": "2026-12-29T08:56Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -25804,6 +25804,123 @@
     "sched",
     "at"
    ]
+  },
+  {
+   "id": "woxa-400",
+   "name": "WOXA Tournament",
+   "org": "woxa-uz",
+   "orgName": "WOXA SCRIMS (Uzbekistan)",
+   "regions": [
+    "Central Asia",
+    "Uzbekistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 400000,
+    "c": "UZS",
+    "k": "total"
+   },
+   "prizeText": "Cash. The last final paid 200,000 for first, 120,000 for second and 80,000 for third, by their own post",
+   "fee": {
+    "a": 6000,
+    "c": "UZS"
+   },
+   "feeText": "6,000 som or 45 roubles for a semi-final slot",
+   "register": "https://t.me/WOXA_pm",
+   "page": "https://t.me/WOXA_SCRIMS1/9791",
+   "about": "Two semi-finals an evening, and the top three teams of each go to the final. The current final is on 31 December. When one ends, the next usually starts within days. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "20:00",
+     "23:00"
+    ],
+    "zone": "Asia/Tashkent",
+    "on": "daily"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "woxa-150",
+   "name": "WOXA one-match-day final",
+   "org": "woxa-uz",
+   "orgName": "WOXA SCRIMS (Uzbekistan)",
+   "regions": [
+    "Central Asia",
+    "Uzbekistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 150000,
+    "c": "UZS",
+    "k": "total"
+   },
+   "prizeText": "150,000 som or 1,000 roubles in cash. The split is not stated",
+   "fee": {
+    "a": 13000,
+    "c": "UZS"
+   },
+   "feeText": "13,000 som or 90 roubles per team",
+   "register": "https://t.me/WOXA_pm",
+   "page": "https://t.me/WOXA_SCRIMS1/9792",
+   "about": "Straight to a final, no qualifiers. The one on 29 December was at 2:30 PM Indian time and is over. Ask when the next one is. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -35195,6 +35312,44 @@
    "logo": "",
    "lang": "ms",
    "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "woxa-uz",
+   "name": "WOXA SCRIMS (Uzbekistan)",
+   "regions": [
+    "Central Asia",
+    "Uzbekistan"
+   ],
+   "about": "Runs a small cash tournament every few days, with paid semi-finals each evening and a streamed final.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Telegram, message for a slot",
+     "url": "https://t.me/WOXA_pm"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/WOXA_SCRIMS1"
+    },
+    {
+     "label": "Telegram, payment proof",
+     "url": "https://t.me/WOXA_otzivx"
+    },
+    {
+     "label": "YouTube: WOXApm",
+     "url": "https://www.youtube.com/@WOXApm"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Results of their finals are posted in the channel with the amount for each place",
+    "They keep a separate channel for payment proof, but posts there are their own and I cannot check them",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uz",
+   "youtube": "WOXApm",
    "added": "2026-12-29"
   }
  ],
