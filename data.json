@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T00:01Z",
+ "checked": "2026-12-29T00:15Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -24203,6 +24203,59 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "n1-tajikistan-next",
+   "name": "N1 Tajikistan Tournament, season 3",
+   "org": "nvrmore",
+   "orgName": "NVRMORE (N1 Tajikistan)",
+   "regions": [
+    "Central Asia",
+    "Russia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 17500,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash in seasons 1 and 2, for the top three teams and the MVP",
+   "fee": null,
+   "feeText": "Free in the last two seasons. Extra slots were sold",
+   "register": "https://t.me/nvrmoreprojects",
+   "page": "https://t.me/nvrmoreprojects",
+   "about": "One evening, 16 teams, five matches, for teams from the CIS and Europe. The last ones started at 9 PM Moscow time, 11:30 PM in India. Season 3 is not announced yet, so join the group now. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -32806,6 +32859,44 @@
    "trust": "UNPROVEN",
    "why": [
     "The first event had its final on 27 December",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "nvrmore",
+   "name": "NVRMORE (N1 Tajikistan)",
+   "regions": [
+    "Central Asia",
+    "Russia",
+    "Europe"
+   ],
+   "about": "Runs one-night squad finals with free slots.",
+   "members": "102 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/nvrmore777"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/nvrmoreprojects"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/NVRMOREORG"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Season 1 on 26 December and season 2 on 27 December were both played, with results posted in the group",
+    "The group has a topic for prize payouts, but I cannot check that the money was really sent",
+    "Season 2 was streamed by Dektrian TV",
+    "Be careful: the same group also has a shop that sells UC and game accounts. Use it only for the cups",
     "The Telegram links worked on 29 Dec 2026",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
