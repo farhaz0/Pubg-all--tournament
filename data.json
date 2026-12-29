@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T04:08Z",
+ "checked": "2026-12-29T04:56Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -13727,15 +13727,26 @@
     "c": "USD"
    },
    "register": "https://esports.info.bd/tournaments/aobs-pubg-weekly-showdown",
-   "page": "https://esports.info.bd/news/pubg-monthly-clash",
-   "about": "Players from Bangladesh only. Played on PUBG Mobile Flash. Join as a squad of 4 to 6 or on your own.",
+   "page": "https://esports.info.bd/news/pubg-monthly-clash-my75y073",
+   "about": "Players from Bangladesh only. Played on PUBG Mobile Flash. Room for 32 squads of four or five, and 128 solo players who get matched with a team. The match date is not announced yet.",
    "results": [],
-   "prize": null,
-   "prizeText": "Not announced",
-   "feeText": "",
+   "prize": {
+    "a": 2000,
+    "c": "BDT",
+    "k": "total"
+   },
+   "prizeText": "Paid in taka. They say the pool will grow",
+   "feeText": "Free",
    "logo": "",
    "stages": [],
-   "sched": null
+   "sched": null,
+   "keep": [
+    "about",
+    "feeText",
+    "page",
+    "prize",
+    "prizeText"
+   ]
   },
   {
    "id": "nerg-scrims",
@@ -18357,35 +18368,35 @@
     "a": 0,
     "c": "IDR"
    },
-   "feeText": "",
-   "register": "https://asiaplaylive.com/turnamen/asiaplaylive-cup-s1",
+   "feeText": "Free",
+   "register": "https://wa.me/6281545910291",
    "page": "https://asiaplaylive.com/turnamen/asiaplaylive-cup-s1",
-   "about": "Online, three days. 74 of the 100 team slots were taken on 28 December, so register soon. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "about": "Online, three days. 84 of the 100 team slots were taken on 28 December, so register soon. Send the admin your team name, captain name, WhatsApp number, and the PUBG ID and nickname of each player. Ask first whether a team from your country can join.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
+    "sched",
     "stages",
-    "sched"
+    "start"
    ]
   },
   {
