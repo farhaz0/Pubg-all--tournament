@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T00:53Z",
+ "checked": "2026-12-29T01:57Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -24359,6 +24359,237 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "mup-10k",
+   "name": "MUP Tournament, 10,000 baht",
+   "org": "mup-th",
+   "orgName": "MUP Esports (Thailand)",
+   "regions": [
+    "Thailand"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-09",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 3,
+   "prize": {
+    "a": 10000,
+    "c": "THB",
+    "k": "total"
+   },
+   "prizeText": "Paid in baht: 5,000 for first, 3,000, 1,500 and 500",
+   "fee": {
+    "a": 289,
+    "c": "THB"
+   },
+   "feeText": "289 baht. The poster does not say if this is for the team or each player",
+   "register": "https://line.me/ti/g2/_R9_B_MSMyfKtqReQxGrlvD9ctQoRYmWeVwKyQ",
+   "page": "https://www.tiktok.com/@nuhzii1248/photo/7707588300994891009",
+   "about": "40 teams in two groups. The best 10 of each group reach the final. Six matches a night. The organiser posted on 27 December that slots were still open. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2027-01-07",
+     "e": "",
+     "n": "Group A"
+    },
+    {
+     "d": "2027-01-08",
+     "e": "",
+     "n": "Group B"
+    },
+    {
+     "d": "2027-01-09",
+     "e": "",
+     "n": "Final"
+    }
+   ],
+   "sched": null,
+   "at": 1799323500000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "mup-mini-18",
+   "name": "MUP Mini, 18 January",
+   "org": "mup-th",
+   "orgName": "MUP Esports (Thailand)",
+   "regions": [
+    "Thailand"
+   ],
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 3000,
+    "c": "THB",
+    "k": "total"
+   },
+   "prizeText": "Paid in baht: 1,800 for first, 900 and 300",
+   "fee": {
+    "a": 179,
+    "c": "THB"
+   },
+   "feeText": "179 baht. The poster does not say if this is for the team or each player",
+   "register": "https://line.me/ti/g2/_R9_B_MSMyfKtqReQxGrlvD9ctQoRYmWeVwKyQ",
+   "page": "https://www.tiktok.com/@nuhzii1248/photo/7710899368743914772",
+   "about": "One evening, 20 teams, six matches. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1800273600000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "mup-mini-25",
+   "name": "MUP Mini, 25 January",
+   "org": "mup-th",
+   "orgName": "MUP Esports (Thailand)",
+   "regions": [
+    "Thailand"
+   ],
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 3500,
+    "c": "THB",
+    "k": "total"
+   },
+   "prizeText": "Paid in baht: 2,000 for first, 1,000 and 500",
+   "fee": {
+    "a": 199,
+    "c": "THB"
+   },
+   "feeText": "199 baht. The poster does not say if this is for the team or each player",
+   "register": "https://line.me/ti/g2/_R9_B_MSMyfKtqReQxGrlvD9ctQoRYmWeVwKyQ",
+   "page": "https://www.tiktok.com/@nuhzii1248/video/7710968343829679378",
+   "about": "One evening, 20 teams, six matches. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1800878400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "5f2-birthday",
+   "name": "5F2 Birthday Tournament",
+   "org": "5f2-mm",
+   "orgName": "5F2 Esports (Myanmar)",
+   "regions": [
+    "Myanmar"
+   ],
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": null,
+   "prizeText": "Not stated for this one. Its New Year cup had 600,000 kyat and its two-day cup 300,000 kyat",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/+bPcJ8l-yC1s5ZTc1",
+   "page": "https://www.tiktok.com/@5f2esports/photo/7721312399860534549",
+   "about": "Only 40 teams. Sign-up was open on 20 December. The free New Year cup with 600,000 kyat is already full. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -33071,6 +33302,68 @@
    "lang": "en",
    "youtube": "",
    "added": "2026-12-29"
+  },
+  {
+   "id": "mup-th",
+   "name": "MUP Esports (Thailand)",
+   "regions": [
+    "Thailand"
+   ],
+   "about": "Runs short paid cups in Thailand with a live stream and live scores.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "LINE group",
+     "url": "https://line.me/ti/g2/_R9_B_MSMyfKtqReQxGrlvD9ctQoRYmWeVwKyQ"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@nuhzii1248"
+    },
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/people/MUNUIPUIEsports/61561149695564/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Posters give the date, the time, the fee and the prize for every place",
+    "The LINE group on the poster opened on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "5f2-mm",
+   "name": "5F2 Esports (Myanmar)",
+   "regions": [
+    "Myanmar"
+   ],
+   "about": "Runs two-day cups and bigger free cups for teams in Myanmar.",
+   "members": "203 Telegram members",
+   "contacts": [
+    {
+     "label": "Telegram group",
+     "url": "https://t.me/+bPcJ8l-yC1s5ZTc1"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@5f2esports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its Domination cup finished on 2 December 2026, and it posted the winners: 500,000, 250,000 and 150,000 kyat",
+    "The Telegram group had 203 members on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "my",
+   "youtube": "",
+   "added": "2026-12-29"
   }
  ],
  "safety": [
@@ -33141,6 +33434,7 @@
   "BRL": 5.648619,
   "KWD": 0.311233,
   "BHD": 0.376,
-  "OMR": 0.384497
+  "OMR": 0.384497,
+  "THB": 34.05
  }
 }

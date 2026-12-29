@@ -198,7 +198,7 @@ async def listing(browser, path):
 def rates(old):
     try:
         with urllib.request.urlopen('https://open.er-api.com/v6/latest/USD', timeout=20) as r: found = json.load(r)['rates']
-        return {c: found[c] for c in ('USD', 'INR', 'EUR', 'GBP', 'RUB', 'TRY', 'PKR', 'NPR', 'BDT', 'UZS', 'KZT', 'ETB', 'NGN', 'ZAR', 'MNT', 'IDR', 'MYR', 'EGP', 'SAR', 'AED', 'LKR', 'KGS', 'UAH', 'QAR', 'IQD', 'PHP', 'BRL', 'KWD', 'BHD', 'OMR') if c in found}
+        return {c: found[c] for c in ('USD', 'INR', 'EUR', 'GBP', 'RUB', 'TRY', 'PKR', 'NPR', 'BDT', 'UZS', 'KZT', 'ETB', 'NGN', 'ZAR', 'MNT', 'IDR', 'MYR', 'EGP', 'SAR', 'AED', 'LKR', 'KGS', 'UAH', 'QAR', 'IQD', 'PHP', 'BRL', 'KWD', 'BHD', 'OMR', 'THB') if c in found}
     except Exception as error:
         print('rates kept', error)
         return old
