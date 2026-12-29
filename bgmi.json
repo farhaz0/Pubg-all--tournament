@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T06:55Z",
+ "checked": "2026-12-29T11:04Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -2190,6 +2190,66 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "bg-weekly-war",
+   "name": "BGMI Weekly War",
+   "org": "bg-lobbyhunterz",
+   "orgName": "Lobby Hunterz and KXN Esports",
+   "regions": [
+    "India"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 5000,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "Cash: 2,000, 1,000, 600, 400 and 200 rupees for the top five, plus small awards. The listed parts add up to less than 5,000, so ask about the rest",
+   "fee": {
+    "a": 390,
+    "c": "INR"
+   },
+   "feeText": "390 rupees per team",
+   "register": "https://wa.me/917706072677",
+   "page": "https://www.youtube.com/watch?v=cv9grS9A6N0",
+   "about": "Monday to Friday, four matches a day from 9 PM to 11 PM, with 16 to 18 fixed teams. Book the slot on WhatsApp for the next week.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "21:00"
+    ],
+    "zone": "Asia/Kolkata",
+    "on": "montuewedthufri"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -3452,6 +3512,47 @@
    "why": [
     "The website shows each lobby with its prizes, match times and the teams already in",
     "Season 7 of the weekly tournament had its final in late December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-lobbyhunterz",
+   "name": "Lobby Hunterz and KXN Esports",
+   "regions": [
+    "India"
+   ],
+   "about": "Two organisers who run the BGMI Weekly War together. Lobby Hunterz also runs its own Hunterz Series.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp booking",
+     "url": "https://wa.me/917706072677"
+    },
+    {
+     "label": "WhatsApp booking, second number",
+     "url": "https://wa.me/918800859563"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@ENDGENESPORTS"
+    },
+    {
+     "label": "Instagram: lobby_huntez",
+     "url": "https://www.instagram.com/lobby_huntez/"
+    },
+    {
+     "label": "Instagram: kxn_Esport",
+     "url": "https://www.instagram.com/kxn_Esport/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The Weekly War was in its 11th week in late December 2026, streamed on YouTube",
+    "Hunterz Series season 2 had a 10,000 rupee prize, with its final on 29 December 2026",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",

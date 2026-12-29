@@ -1,5 +1,32 @@
 [
  {
+  "id": "na-1",
+  "date": "2026-12-29",
+  "title": "Cash scrims in North America",
+  "text": "Eight new servers for the USA, Canada and Latin America, with cash scrims on Monday, Thursday and Friday. Cash amounts are not stated, so ask on their Discord.",
+  "event": "",
+  "org": "na-una",
+  "link": ""
+ },
+ {
+  "id": "98-1",
+  "date": "2026-12-29",
+  "title": "98 Scrims System added",
+  "text": "Pakistan: tiered scrims every Saturday and Sunday at 10:40 PM Indian time, with a WhatsApp community to join.",
+  "event": "98-weekend",
+  "org": "",
+  "link": ""
+ },
+ {
+  "id": "khemora-1",
+  "date": "2026-12-29",
+  "title": "Free solo event in Ethiopia",
+  "text": "3,000 birr for the top 3 on 6 February. Registration opens on 31 January.",
+  "event": "khemora-last-chance",
+  "org": "",
+  "link": ""
+ },
+ {
   "id": "dmr-1",
   "date": "2026-12-29",
   "title": "Two new organisers: DMR and Hayati",

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T09:57Z",
+ "checked": "2026-12-29T11:04Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -26028,6 +26028,372 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "98-weekend",
+   "name": "98 Scrims Tier 1 weekend",
+   "org": "98-scrims",
+   "orgName": "98 Scrims System (Pakistan)",
+   "regions": [
+    "Pakistan",
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated, ask first",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://chat.whatsapp.com/H4fXNQlA6lf6KlV3x9WabO",
+   "page": "https://linktr.ee/98.SCRIMS.SYSTEM",
+   "about": "Eight matches over Saturday and Sunday on Erangel, Miramar and Rondo. The top 2 teams go straight to the tournament final, and the top 14 keep their place for next weekend. New teams ask in the WhatsApp community. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "22:10"
+    ],
+    "zone": "Asia/Karachi",
+    "on": "satsun"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "na-4ud-mon",
+   "name": "4UnderDAWG Monday cash scrims",
+   "org": "na-4ud",
+   "orgName": "4UnderDAWG (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash, amount not stated",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://discord.gg/KnTCmbxeb7",
+   "page": "https://www.nxtstage.org/servers",
+   "about": "Sign up on their Discord. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "19:00"
+    ],
+    "zone": "America/New_York",
+    "on": "mon"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "na-eg-mon",
+   "name": "Enchanted Garden Monday cash scrims",
+   "org": "na-eg",
+   "orgName": "Enchanted Garden (USA, Latin America)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash, amount not stated",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://discord.gg/dArBXbZGNw",
+   "page": "https://www.nxtstage.org/servers",
+   "about": "Sign up on their Discord. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "19:00"
+    ],
+    "zone": "America/New_York",
+    "on": "mon"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "na-unholy-thu",
+   "name": "Unholy Thursday cash scrims",
+   "org": "na-unholy",
+   "orgName": "Unholy Scrims (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash, amount not stated",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://discord.gg/BTCw5NZ4d4",
+   "page": "https://www.nxtstage.org/servers",
+   "about": "Every Thursday. The start time is not stated. Sign up on their Discord. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "na-dragon-fri",
+   "name": "Dragon Realm Friday cash scrims",
+   "org": "na-dragon",
+   "orgName": "Dragon Realm (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash, amount not stated",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://discord.gg/TgAvTtaf9X",
+   "page": "https://www.nxtstage.org/servers",
+   "about": "Sign up on their Discord. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "19:00"
+    ],
+    "zone": "America/New_York",
+    "on": "fri"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "na-una-fri",
+   "name": "UNA Friday cash scrims",
+   "org": "na-una",
+   "orgName": "United North America (Canada, USA)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash, amount not stated",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://discord.gg/vsFnSgJMyy",
+   "page": "https://www.nxtstage.org/servers",
+   "about": "Sign up on their Discord. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "19:00"
+    ],
+    "zone": "America/New_York",
+    "on": "fri"
+   },
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "khemora-last-chance",
+   "name": "Last Chance Standing, solo",
+   "org": "khemora",
+   "orgName": "Khemora Esports (Ethiopia)",
+   "regions": [
+    "Africa"
+   ],
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 3000,
+    "c": "ETB",
+    "k": "total"
+   },
+   "prizeText": "3,000 birr cash for the top 3",
+   "fee": null,
+   "feeText": "Free",
+   "register": "https://khemoraesports.com/tournaments",
+   "page": "https://khemoraesports.com/tournaments",
+   "about": "Solo battle royale for 100 players. Registration opens on 31 January at 12:43 PM Ethiopian time. You need an account on their website. Ask first whether players from your country can be paid.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1801922400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
   }
  ],
  "orgs": [
@@ -35706,6 +36072,359 @@
    "logo": "",
    "lang": "ur",
    "youtube": "HAYATIISLIVE",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "98-scrims",
+   "name": "98 Scrims System (Pakistan)",
+   "regions": [
+    "Pakistan",
+    "Asia"
+   ],
+   "about": "Runs PUBG Mobile scrims in three tiers every weekend, a Weekend Clash final, and its own Underdog League.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp community",
+     "url": "https://chat.whatsapp.com/H4fXNQlA6lf6KlV3x9WabO"
+    },
+    {
+     "label": "WhatsApp, admin",
+     "url": "https://wa.me/923319627297"
+    },
+    {
+     "label": "All links",
+     "url": "https://linktr.ee/98.SCRIMS.SYSTEM"
+    },
+    {
+     "label": "Instagram: 98_scrims_system",
+     "url": "https://www.instagram.com/98_scrims_system/"
+    },
+    {
+     "label": "YouTube: 98scrimsSystem-98",
+     "url": "https://www.youtube.com/@98scrimsSystem-98"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Streams its matches with Urdu casting almost every week",
+    "The Underdog League finished season 7 on 9 December 2026",
+    "Over 900 posts on Instagram",
+    "The prize and the entry fee are not stated, so ask before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "98scrimsSystem-98",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "na-xo",
+   "name": "Xo Esports (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "North American server with regular cash scrims and bigger events.",
+   "members": "2,314",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/WCzEhhp29u"
+    },
+    {
+     "label": "Listed on Next Stage Events",
+     "url": "https://www.nxtstage.org/servers"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Says its events have prizes of 1,000 dollars and more",
+    "No dated event is shown in public right now",
+    "The prize per night and the entry fee are not stated in public",
+    "Games run on evening time in North America, which is early morning in India",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "na-4ud",
+   "name": "4UnderDAWG (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "North American server with cash scrims every Monday and normal scrims every Saturday.",
+   "members": "1,146",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/KnTCmbxeb7"
+    },
+    {
+     "label": "Instagram: 4underdawg",
+     "url": "https://www.instagram.com/4underdawg/"
+    },
+    {
+     "label": "Listed on Next Stage Events",
+     "url": "https://www.nxtstage.org/servers"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Works together with Next Stage Events, which keeps the results and rankings",
+    "The prize per night and the entry fee are not stated in public",
+    "Games run on evening time in North America, which is early morning in India",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "na-eg",
+   "name": "Enchanted Garden (USA, Latin America)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "New server for North and Latin America with cash scrims every Monday.",
+   "members": "196",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/dArBXbZGNw"
+    },
+    {
+     "label": "Listed on Next Stage Events",
+     "url": "https://www.nxtstage.org/servers"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Only started running scrims in December 2026, so it has little history",
+    "The prize per night and the entry fee are not stated in public",
+    "Games run on evening time in North America, which is early morning in India",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "na-unholy",
+   "name": "Unholy Scrims (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "North American server with cash scrims every Thursday.",
+   "members": "1,834",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/BTCw5NZ4d4"
+    },
+    {
+     "label": "Instagram: unholy_scrims",
+     "url": "https://www.instagram.com/unholy_scrims/"
+    },
+    {
+     "label": "Listed on Next Stage Events",
+     "url": "https://www.nxtstage.org/servers"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Has posted scrim results on Instagram since 2025",
+    "The prize per night and the entry fee are not stated in public",
+    "Games run on evening time in North America, which is early morning in India",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "na-dragon",
+   "name": "Dragon Realm (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "North American server with cash scrims every Friday.",
+   "members": "844",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/TgAvTtaf9X"
+    },
+    {
+     "label": "Instagram: dragon_realm___",
+     "url": "https://www.instagram.com/dragon_realm___/"
+    },
+    {
+     "label": "Listed on Next Stage Events",
+     "url": "https://www.nxtstage.org/servers"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The scrim day and time are written on its own server page",
+    "The prize per night and the entry fee are not stated in public",
+    "Games run on evening time in North America, which is early morning in India",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "na-una",
+   "name": "United North America (Canada, USA)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "Runs cash scrims every Friday and the UNA Gala, a three-day tournament for 64 teams.",
+   "members": "1,002",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/vsFnSgJMyy"
+    },
+    {
+     "label": "Website",
+     "url": "https://www.unaorg.com"
+    },
+    {
+     "label": "Listed on Next Stage Events",
+     "url": "https://www.nxtstage.org/servers"
+    },
+    {
+     "label": "YouTube: una-org",
+     "url": "https://www.youtube.com/@una-org"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The UNA Gala in July 2026 had a 1,000 dollar prize, and the finals are on YouTube",
+    "Its website says it holds a third-party tournament licence",
+    "No new Gala date is announced yet",
+    "The prize per night and the entry fee are not stated in public",
+    "Games run on evening time in North America, which is early morning in India",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "una-org",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "na-mariposa",
+   "name": "Mariposa Esports (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "North American community with cash scrims every week.",
+   "members": "1,383",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/vUJgMUjJEW"
+    },
+    {
+     "label": "Listed on Next Stage Events",
+     "url": "https://www.nxtstage.org/servers"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The day of the week is not stated in public",
+    "The prize per night and the entry fee are not stated in public",
+    "Games run on evening time in North America, which is early morning in India",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "na-forsaken",
+   "name": "Forsaken (USA, Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "North American cash scrim server that also has a WhatsApp group.",
+   "members": "449",
+   "contacts": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/pFfHywm3Tg"
+    },
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/LThDNURfGILClBw2u7kQsg"
+    },
+    {
+     "label": "Instagram: forsaken_pubgm",
+     "url": "https://www.instagram.com/forsaken_pubgm/"
+    },
+    {
+     "label": "Listed on Next Stage Events",
+     "url": "https://www.nxtstage.org/servers"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The scrim days are not stated in public",
+    "The prize per night and the entry fee are not stated in public",
+    "Games run on evening time in North America, which is early morning in India",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "khemora",
+   "name": "Khemora Esports (Ethiopia)",
+   "regions": [
+    "Africa"
+   ],
+   "about": "Ethiopian tournament website with PUBG Mobile lobbies, in English and Amharic.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Tournaments",
+     "url": "https://khemoraesports.com/tournaments"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/2ynEhcag6N"
+    },
+    {
+     "label": "Telegram",
+     "url": "https://t.me/khemoraesports"
+    },
+    {
+     "label": "Instagram: khemora_esports",
+     "url": "https://www.instagram.com/khemora_esports/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Shows the prize, the entry and the free places for each tournament on its website",
+    "Announced a 6,000 birr PUBG solo event in October 2026",
+    "Very small so far: 14 people on Discord",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
    "added": "2026-12-29"
   }
  ],
