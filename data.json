@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T11:38Z",
+ "checked": "2026-12-29T12:01Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -26394,6 +26394,100 @@
     "sched",
     "about"
    ]
+  },
+  {
+   "id": "phantom-mm-next",
+   "name": "Phantom eSports open tournament",
+   "org": "phantom-mm",
+   "orgName": "Phantom eSports (Myanmar)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Last time: 1,000,000 kyat cash (600,000, 250,000 and 150,000 for the top three)",
+   "fee": null,
+   "feeText": "Last time: 10,000 kyat per team",
+   "register": "https://t.me/Phantomesport9_bot",
+   "page": "https://www.tiktok.com/@phantomgaming576/video/7715253815401794836",
+   "about": "The last one had six groups of 25 teams, then semi finals and a grand final of six matches. It ended on 28 December. Ask the Telegram bot when the next one opens. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "d2gmly-jan2",
+   "name": "D2GMLY Fastour, in person",
+   "org": "d2gmly",
+   "orgName": "D2GMLY Organizer (Ternate, Indonesia)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": null,
+   "prizeText": "Cash, grows with the number of teams. Exact amount not stated",
+   "fee": null,
+   "feeText": "50,000 rupiah per team last time",
+   "register": "https://wa.me/6282196661645",
+   "page": "https://www.tiktok.com/@d2gmly.organizer/video/7724648102379982100",
+   "about": "You must be there in person: Siloa Coffee, Maliaro, Ternate, Indonesia. The organiser plans the next one for Saturday 2 January if enough teams want it, so ask on WhatsApp that it is confirmed. Last time there were 16 places.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -36424,6 +36518,79 @@
    ],
    "logo": "",
    "lang": "en",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "phantom-mm",
+   "name": "Phantom eSports (Myanmar)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Runs large open squad tournaments and paid scrims in Myanmar.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Telegram bot, scrim and tournament group",
+     "url": "https://t.me/Phantomesport9_bot"
+    },
+    {
+     "label": "Telegram, founder",
+     "url": "https://t.me/Phantom6784"
+    },
+    {
+     "label": "TikTok: @phantomgaming576",
+     "url": "https://www.tiktok.com/@phantomgaming576"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its December 2026 tournament advertised 1,000,000 kyat for 150 teams",
+    "The grand final was streamed on 28 December by the creator I am Sammy, for almost three hours",
+    "The next tournament is not announced yet",
+    "Small TikTok page with about 240 followers",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "my",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "d2gmly",
+   "name": "D2GMLY Organizer (Ternate, Indonesia)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Runs in-person PUBG Mobile tournaments on Saturday nights at Siloa Coffee in Ternate, North Maluku.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp, to register",
+     "url": "https://wa.me/6282196661645"
+    },
+    {
+     "label": "WhatsApp, second number",
+     "url": "https://wa.me/6285190612869"
+    },
+    {
+     "label": "TikTok: @d2gmly.organizer",
+     "url": "https://www.tiktok.com/@d2gmly.organizer"
+    },
+    {
+     "label": "Instagram: d2gmly.organizer",
+     "url": "https://www.instagram.com/d2gmly.organizer/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Says it has been running since 2019",
+    "Held events on 19 and 26 December 2026 and posted videos from them",
+    "The prize grows with the number of teams, so ask for the exact amount before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
    "youtube": "",
    "added": "2026-12-29"
   }
