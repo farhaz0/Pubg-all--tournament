@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T03:39Z",
+ "checked": "2026-12-29T04:08Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -24760,6 +24760,593 @@
     "sched",
     "about"
    ]
+  },
+  {
+   "id": "gp-heroic",
+   "name": "Heroic Battle Arena",
+   "org": "gp-np",
+   "orgName": "GP Esports (Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Not stated in the videos, so ask before you pay",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://wa.me/9779829591493",
+   "page": "https://www.youtube.com/@gpesportsnepal",
+   "about": "Season 51 ends tonight, 29 December, at about 8:25 PM Indian time, with 20 teams. Season 52 should be next. A final takes two or three evenings. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "",
+     "n": "Season 51, last final day"
+    }
+   ],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "next-scrimfun",
+   "name": "Scrim Fun by NEXT Esport, next one",
+   "org": "next-id",
+   "orgName": "NEXT Esport (Indonesia)",
+   "regions": [
+    "Indonesia",
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 1000000,
+    "c": "IDR",
+    "k": "total"
+   },
+   "prizeText": "Paid in rupiah in the last one: 400,000 for first, 300,000, 200,000, and 100,000 for the team with most kills",
+   "fee": null,
+   "feeText": "Free. The last one asked you to follow their TikTok",
+   "register": "https://wa.me/6285924606590",
+   "page": "https://www.tiktok.com/@issar_99/video/7720534682344901940",
+   "about": "The last one was on 26 December: four matches in one evening, at 6:30 PM Indian time. The next date is not announced yet, so write on WhatsApp and ask. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "sxb-233",
+   "name": "SXB Scrims season 233",
+   "org": "sxb-uz",
+   "orgName": "SXB Scrims (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "start": "2026-12-29",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 400000,
+    "c": "UZS",
+    "k": "total"
+   },
+   "prizeText": "Paid in Uzbek sum. The split is not stated",
+   "fee": {
+    "a": 6000,
+    "c": "UZS"
+   },
+   "feeText": "6,000 sum or 50 roubles for a VIP semi-final slot",
+   "register": "https://t.me/MIKKIY1",
+   "page": "https://t.me/SXB_SCRIM/35119",
+   "about": "18 teams in a room. Semi-final rooms tonight at 8:30 PM and 11:30 PM Indian time. The season 232 final is also tonight at 11:30 PM, and a VIP place in it is 30,000 sum. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "",
+     "n": "Semi-finals"
+    }
+   ],
+   "sched": {
+    "times": [
+     "20:00",
+     "23:00"
+    ],
+    "zone": "Asia/Tashkent",
+    "on": "daily"
+   },
+   "at": 1798556400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "regnum-1m",
+   "name": "REGNUM Scrims Tournament",
+   "org": "regnum-uz",
+   "orgName": "REGNUM Scrims (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "start": "2026-12-29",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 1000000,
+    "c": "UZS",
+    "k": "total"
+   },
+   "prizeText": "Paid in Uzbek sum. The split is not stated",
+   "fee": {
+    "a": 7000,
+    "c": "UZS"
+   },
+   "feeText": "7,000 sum for a quarter-final slot, or 20,000 sum to start in the semi-final",
+   "register": "https://t.me/regnum_staf",
+   "page": "https://t.me/REGNUM_SCRIMS/1484",
+   "about": "18 teams in a room and the top three go on. Rooms tonight at 8:30 PM and 11:30 PM Indian time. The final date is not posted yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "",
+     "n": "Quarter-finals and semi-finals"
+    }
+   ],
+   "sched": {
+    "times": [
+     "20:00",
+     "23:00"
+    ],
+    "zone": "Asia/Tashkent",
+    "on": "daily"
+   },
+   "at": 1798556400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "otash-146",
+   "name": "OTASH Scrims season 146",
+   "org": "otash-uz",
+   "orgName": "OTASH Scrims (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "start": "2026-12-29",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 300000,
+    "c": "UZS",
+    "k": "total"
+   },
+   "prizeText": "Paid in Uzbek sum. The split is not stated",
+   "fee": {
+    "a": 5000,
+    "c": "UZS"
+   },
+   "feeText": "5,000 sum or 35 roubles for a semi-final slot",
+   "register": "https://t.me/otashscrims",
+   "page": "https://t.me/OTASH_SCRIMS/12398",
+   "about": "Up to 20 teams in a room and the top three reach the final. Semi-final rooms tonight at 8:30 PM and 11:30 PM Indian time. The season 145 final is also tonight at 11:30 PM, 20,000 sum a slot. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "",
+     "n": "Semi-finals"
+    }
+   ],
+   "sched": {
+    "times": [
+     "20:00",
+     "23:00"
+    ],
+    "zone": "Asia/Tashkent",
+    "on": "daily"
+   },
+   "at": 1798556400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "union31-30dec",
+   "name": "Alliance Legion 31 Tournament",
+   "org": "union31",
+   "orgName": "UNION31 and Alliance Legion",
+   "regions": [
+    "Russia"
+   ],
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 5000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Paid in roubles: 2,500 for first, 1,500 for second and 1,000 for third",
+   "fee": {
+    "a": 250,
+    "c": "RUB"
+   },
+   "feeText": "250 roubles for a VIP slot. Other ways in are not stated",
+   "register": "https://t.me/kladmen_mydak_w",
+   "page": "https://t.me/union31comm/5035",
+   "about": "Squads, four matches in one evening: Erangel, Miramar, Rondo and Erangel, streamed on Twitch. The post says 21:00 without a time zone. I read it as Moscow time, which is 11:30 PM in India. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-30",
+     "e": "",
+     "n": "All four matches"
+    }
+   ],
+   "sched": null,
+   "at": 1798653600000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "meta-sparta-1",
+   "name": "META x SPARTA TDM Tournament",
+   "org": "meta-sparta",
+   "orgName": "META and SPARTA (TDM)",
+   "regions": [
+    "Russia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 3000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Paid in roubles. The split is not stated",
+   "fee": {
+    "a": 75,
+    "c": "RUB"
+   },
+   "feeText": "75 roubles a player, or 100 for a VIP slot. They say any currency is fine",
+   "register": "https://t.me/METAmng",
+   "page": "https://t.me/meta_organization/723",
+   "about": "32 players, one against one. Slots were still open on the night of 28 December. The start date is not stated, so ask.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "ws-phone16",
+   "name": "WS Only Phone TDM number 16",
+   "org": "ws-tdm",
+   "orgName": "WS Organization (TDM)",
+   "regions": [
+    "Russia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 1000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Paid in roubles",
+   "fee": {
+    "a": 50,
+    "c": "RUB"
+   },
+   "feeText": "50 roubles or 30 hryvnias a player",
+   "register": "https://t.me/WATCHMMME",
+   "page": "https://t.me/ws_organization/8631",
+   "about": "32 players, phones only, no tablets. 22 of 32 places were taken on the night of 28 December. It starts when it is full.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bee-finals",
+   "name": "BEE Finals, 9 PM",
+   "org": "bee-iq",
+   "orgName": "BEE Muharba (Iraq)",
+   "regions": [
+    "Iraq",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 35,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash: $30 for first and $5 for second on 25 December. It was a little less on 26 December",
+   "fee": null,
+   "feeText": "2 Asiacell credit a team",
+   "register": "https://t.me/R_S_4_H",
+   "page": "https://t.me/FinalBee_MUHARBA/39380",
+   "about": "One final in the evening at 9 PM Iraq time, 11:30 PM in India. The last one posted was on 26 December, so ask when the next one is. On 28 December they also promised a free cup with $20 every week. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "lzx-wow3",
+   "name": "LZX WOW Tournament volume 3",
+   "org": "lzx-mm",
+   "orgName": "LZX Esports (Myanmar)",
+   "regions": [
+    "Myanmar",
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash, 200,000 kyat in total: 100,000 for first, 60,000 and 40,000",
+   "fee": null,
+   "feeText": "15,000 kyat a team",
+   "register": "https://t.me/lzxwowtourgp",
+   "page": "https://t.me/lzxesports/2716",
+   "about": "16 teams. 13 places were open on 24 December. There is no fixed start date: you agree the time with the other team. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -33624,6 +34211,324 @@
    "logo": "",
    "lang": "ur",
    "youtube": "01ESPORTsPK",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "gp-np",
+   "name": "GP Esports (Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "Runs Heroic Battle Arena, with a new season every three or four days and the final streamed.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Phone or WhatsApp",
+     "url": "https://wa.me/9779829591493"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@gp_esportsnpl"
+    },
+    {
+     "label": "YouTube: gpesportsnepal",
+     "url": "https://www.youtube.com/@gpesportsnepal"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Seasons 47 to 51 all had their finals streamed between 17 and 29 December 2026",
+    "The phone number is on their TikTok page. I could not check that it answers",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "gpesportsnepal",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "next-id",
+   "name": "NEXT Esport (Indonesia)",
+   "regions": [
+    "Indonesia",
+    "Asia"
+   ],
+   "about": "Runs free one-evening cups with cash for the top three.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp",
+     "url": "https://wa.me/6285924606590"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@issar_99"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The cup planned for 26 December 2026 was played, and a results table was posted the next day",
+    "The poster gives the prize for each place and a WhatsApp number",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "id",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "sxb-uz",
+   "name": "SXB Scrims (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "about": "A new season almost every day: semi-final rooms and a final, streamed on YouTube.",
+   "members": "About 3,200",
+   "contacts": [
+    {
+     "label": "Telegram, slots",
+     "url": "https://t.me/MIKKIY1"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/SXB_SCRIM"
+    },
+    {
+     "label": "YouTube: MIKKIY_1",
+     "url": "https://www.youtube.com/@MIKKIY_1"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Season 232 and season 233 are both posted on their channel for 29 December 2026",
+    "Their channel also points to a shop that sells game accounts. Do not buy accounts, only play",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uz",
+   "youtube": "MIKKIY_1",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "regnum-uz",
+   "name": "REGNUM Scrims (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "about": "Scrims with quarter-final, semi-final and final rooms on their own evenings.",
+   "members": "About 2,000",
+   "contacts": [
+    {
+     "label": "Telegram, slots",
+     "url": "https://t.me/regnum_staf"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/REGNUM_SCRIMS"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Rooms were posted for both 28 and 29 December 2026",
+    "Their channel also points to a shop that sells game accounts. Do not buy accounts, only play",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uz",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "otash-uz",
+   "name": "OTASH Scrims (Uzbekistan)",
+   "regions": [
+    "Uzbekistan",
+    "Central Asia"
+   ],
+   "about": "Short seasons of two evenings: semi-final rooms, then the final, with a stream.",
+   "members": "About 1,900",
+   "contacts": [
+    {
+     "label": "Telegram, slots",
+     "url": "https://t.me/otashscrims"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/OTASH_SCRIMS"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "They post the points table after each room",
+    "Season 145 and season 146 are both posted for 29 December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "uz",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "union31",
+   "name": "UNION31 and Alliance Legion",
+   "regions": [
+    "Russia"
+   ],
+   "about": "A Russian community with free custom rooms and paid squad cups.",
+   "members": "About 3,200",
+   "contacts": [
+    {
+     "label": "Telegram, slots",
+     "url": "https://t.me/kladmen_mydak_w"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/union31comm"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "They post rooms and winners on the same evening",
+    "The prize split for the 30 December cup is written in the post",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "meta-sparta",
+   "name": "META and SPARTA (TDM)",
+   "regions": [
+    "Russia",
+    "Europe"
+   ],
+   "about": "Two Telegram organisers running one-player TDM cups together.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Telegram, slots",
+     "url": "https://t.me/METAmng"
+    },
+    {
+     "label": "META channel",
+     "url": "https://t.me/meta_organization"
+    },
+    {
+     "label": "SPARTA channel",
+     "url": "https://t.me/spartaORG"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The same cup is posted on both channels",
+    "Known TDM players are listed as invited",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ws-tdm",
+   "name": "WS Organization (TDM)",
+   "regions": [
+    "Russia",
+    "Europe"
+   ],
+   "about": "Small TDM cups every few days, some for phone players only.",
+   "members": "About 7,000",
+   "contacts": [
+    {
+     "label": "Telegram, slots",
+     "url": "https://t.me/WATCHMMME"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/ws_organization"
+    },
+    {
+     "label": "Slots channel",
+     "url": "https://t.me/ws_tournaments"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Results of phone cup number 14 were posted on 27 December 2026",
+    "Their channel has about 7,000 members",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "bee-iq",
+   "name": "BEE Muharba (Iraq)",
+   "regions": [
+    "Iraq",
+    "Middle East"
+   ],
+   "about": "Paid evening finals for squads, and a free cup now and then.",
+   "members": "About 3,200",
+   "contacts": [
+    {
+     "label": "Telegram, slots",
+     "url": "https://t.me/R_S_4_H"
+    },
+    {
+     "label": "Telegram, second contact",
+     "url": "https://t.me/imaR3em"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/FinalBee_MUHARBA"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Team lists and results were posted for 25 and 26 December 2026",
+    "They say the 25 December prize was handed over the same night. I cannot check that",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ar",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "lzx-mm",
+   "name": "LZX Esports (Myanmar)",
+   "regions": [
+    "Myanmar",
+    "Asia"
+   ],
+   "about": "Daily scrims and small cups in World of Wonder rooms.",
+   "members": "About 3,900",
+   "contacts": [
+    {
+     "label": "Telegram group, WOW cup",
+     "url": "https://t.me/lzxwowtourgp"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/lzxesports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "They posted the top three of WOW cup volume 2 on 24 December 2026",
+    "Scrim tables are posted for most evenings",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "my",
+   "youtube": "",
    "added": "2026-12-29"
   }
  ],
