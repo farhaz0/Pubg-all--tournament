@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T23:54Z",
+ "checked": "2026-12-29T00:01Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -23902,6 +23902,307 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "sdm-s35",
+   "name": "SDM Tournament, season 35",
+   "org": "sdm",
+   "orgName": "SDM Tournament (Soleil, Derskaya, Milena)",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "2026-12-27",
+   "end": "2027-01-06",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 11,
+   "prize": {
+    "a": 12000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash. The split is not stated",
+   "fee": {
+    "a": 100,
+    "c": "RUB"
+   },
+   "feeText": "for a VIP slot in the first round. Free slots need the sponsor links",
+   "register": "https://t.me/tournament_by_s",
+   "page": "https://t.me/DERSKAYA03",
+   "about": "The top 7 of each first-round group and the top 3 of each later group go on. Tonight is the last chance to enter the first round. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2026-12-29",
+     "e": "2026-12-29",
+     "n": "Last first-round groups, 8:30 PM and 11:30 PM Indian time"
+    },
+    {
+     "d": "2026-12-30",
+     "e": "2026-12-30",
+     "n": "Quarter-finals, first day, 8:30 PM and 11:30 PM"
+    },
+    {
+     "d": "2027-01-02",
+     "e": "2027-01-03",
+     "n": "Quarter-finals"
+    },
+    {
+     "d": "2027-01-05",
+     "e": "2027-01-05",
+     "n": "Semi-finals, 8:30 PM and 11:30 PM"
+    },
+    {
+     "d": "2027-01-06",
+     "e": "2027-01-06",
+     "n": "Final, streamed by KALAMBOOR"
+    }
+   ],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "sambuka-next",
+   "name": "SPAGO and SAMBUKA Tournament, next season",
+   "org": "sambuka",
+   "orgName": "SPAGO and SAMBUKA, by BANTES",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 425,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last final. First $145, second $100, third $70, fourth $50, and $10 for each match won",
+   "fee": {
+    "a": 300,
+    "c": "RUB"
+   },
+   "feeText": "for a quarter-final VIP slot in the last one",
+   "register": "https://t.me/bantesmng",
+   "page": "https://t.me/bantestour",
+   "about": "The last season ended on 24 December. The next one is not announced yet, so watch the channel. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "pubgmkz-wow",
+   "name": "WOW Tournament by ELITE TEAM, next one",
+   "org": "pubgmkz",
+   "orgName": "PUBGM KZ and ELITE TEAM (Kazakhstan)",
+   "regions": [
+    "Central Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 60000,
+    "c": "KZT",
+    "k": "total"
+   },
+   "prizeText": "Cash in the last one. The split is not stated",
+   "fee": {
+    "a": 2500,
+    "c": "KZT"
+   },
+   "feeText": "per team in the last one",
+   "register": "https://t.me/amanek_pm",
+   "page": "https://t.me/pubgmkaz",
+   "about": "4 against 4, played in one evening on 28 December. The next one is not announced yet. The channel also posts other Kazakh events and has a chat for clan leaders. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "verrel-next",
+   "name": "VERREL clan event, next one",
+   "org": "verrel",
+   "orgName": "VERREL (KRISTALL and IMPOSIBLE event)",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 7000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash is not confirmed. The posts say a prize fund of 7,000 roubles for the top three",
+   "fee": {
+    "a": 450,
+    "c": "RUB"
+   },
+   "feeText": "for a semi-final slot in the last one, 500 roubles for the final. 13 slots were free",
+   "register": "https://t.me/ver_mngr",
+   "page": "https://t.me/kristallnevi",
+   "about": "The first one was on 26 and 27 December. The next one is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "zveri-newyear",
+   "name": "ZVERIvDELE New Year event",
+   "org": "zveri",
+   "orgName": "ZVERIvDELE and MAYBE",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 10000,
+    "c": "RUB",
+    "k": "total"
+   },
+   "prizeText": "Cash is not confirmed. The post says a prize fund of 10,000 roubles",
+   "fee": null,
+   "feeText": "Invite only. The first four teams of the ranking week got a slot",
+   "register": "https://t.me/pycb14",
+   "page": "https://t.me/zverivdele1990",
+   "about": "The ranking week ran from about 22 to 28 December. The date of the event is not stated. Ask the admin if any slots are left. Practice rooms run every night at 9 PM Moscow time, 11:30 PM in India. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -31653,6 +31954,10 @@
     {
      "label": "Telegram group: registration",
      "url": "https://t.me/SPACE_ONE_ORG"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/zverivdele1990"
     }
    ],
    "trust": "UNPROVEN",
@@ -32370,6 +32675,137 @@
    "trust": "UNPROVEN",
    "why": [
     "Season 7 was advertised with 15,000 roubles, and the announcement was planned for 19 December",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "sdm",
+   "name": "SDM Tournament (Soleil, Derskaya, Milena)",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Squad cups for 130 teams, one season after another.",
+   "members": "1,188 in the Telegram group",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/kulimdewi"
+    },
+    {
+     "label": "Telegram: slots, second admin",
+     "url": "https://t.me/mlllen"
+    },
+    {
+     "label": "Telegram group: registration",
+     "url": "https://t.me/tournament_by_s"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/DERSKAYA03"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Season 34 started on 10 December and season 35 on 27 December",
+    "The full schedule and the first-round results are posted in the group",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "sambuka",
+   "name": "SPAGO and SAMBUKA, by BANTES",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Squad cup run by the BANTES tour channel, which also posts slots for other cups.",
+   "members": "1,002 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/bantesmng"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/bantestour"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The final on 24 December was streamed by KALAMBOOR with 18 teams",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ru",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "pubgmkz",
+   "name": "PUBGM KZ and ELITE TEAM (Kazakhstan)",
+   "regions": [
+    "Central Asia"
+   ],
+   "about": "Kazakh news channel that also runs its own events in the WOW mode of PUBG Mobile.",
+   "members": "2,345 on Telegram",
+   "contacts": [
+    {
+     "label": "Telegram: registration",
+     "url": "https://t.me/amanek_pm"
+    },
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/pubgmkaz"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its event on 28 December was finished and streamed by RAIN",
+    "The Telegram links worked on 29 Dec 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "kk",
+   "youtube": "",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "verrel",
+   "name": "VERREL (KRISTALL and IMPOSIBLE event)",
+   "regions": [
+    "Russia",
+    "Central Asia",
+    "Europe"
+   ],
+   "about": "Clan event played in two days, streamed by MALAYA on Twitch.",
+   "members": "2,500 on the KRISTALL channel",
+   "contacts": [
+    {
+     "label": "Telegram: slots",
+     "url": "https://t.me/ver_mngr"
+    },
+    {
+     "label": "Telegram: KRISTALL",
+     "url": "https://t.me/kristallnevi"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The first event had its final on 27 December",
     "The Telegram links worked on 29 Dec 2026",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
