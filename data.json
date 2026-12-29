@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T09:30Z",
+ "checked": "2026-12-29T09:57Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -35620,6 +35620,92 @@
    "logo": "",
    "lang": "en",
    "youtube": "DhiraaguGG",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dmr-winter",
+   "name": "DMR Hudz and DMR James",
+   "regions": [
+    "Pakistan",
+    "Worldwide"
+   ],
+   "about": "Two Urdu-speaking streamers who run PUBG Mobile tournaments together. They say prizes include cash, X-Suits and the Royale Pass.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group, room updates",
+     "url": "https://chat.whatsapp.com/KDANvjiB6qQBb8GHkm2pAi"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/VKEz2Sj"
+    },
+    {
+     "label": "YouTube: DMR Hudz",
+     "url": "https://www.youtube.com/@DMRHUDZ"
+    },
+    {
+     "label": "YouTube: DMR James",
+     "url": "https://www.youtube.com/@dmrjames"
+    },
+    {
+     "label": "YouTube: DMRHUDZ",
+     "url": "https://www.youtube.com/@DMRHUDZ"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Two winter tournaments in December 2026, both streamed with several days of finals",
+    "The second one was in its finals on 28 December",
+    "The cash amount and the entry fee are not stated, so ask before you pay",
+    "Their country is not stated",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "DMRHUDZ",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "hayati-live",
+   "name": "Hayati Is Live (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Streamer who runs the Hayati Royal League and almost daily custom rooms in PUBG Mobile, with cash rewards and UC.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/K2D998C6beX8u8MWKNVW3Q"
+    },
+    {
+     "label": "WhatsApp, to register",
+     "url": "https://wa.me/923247627340"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@HAYATIISLIVE"
+    },
+    {
+     "label": "TikTok: @hayyati_017",
+     "url": "https://www.tiktok.com/@hayyati_017"
+    },
+    {
+     "label": "YouTube: HAYATIISLIVE",
+     "url": "https://www.youtube.com/@HAYATIISLIVE"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Season 1 of the league had its grand final on YouTube on 25 December 2026",
+    "Advertises tournament sign-up on WhatsApp",
+    "The cash amount and the entry fee are not stated, so ask before you pay",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
+   "youtube": "HAYATIISLIVE",
    "added": "2026-12-29"
   }
  ],
