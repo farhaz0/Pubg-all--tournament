@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T19:05Z",
+ "checked": "2026-12-29T23:35Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -78,7 +78,7 @@
   },
   {
    "id": "zievb3sd80kaj9vyvgwwi3yq",
-   "name": "RKS Organisations - Event 100$",
+   "name": "RKS Events",
    "org": "soqn0womiympg3qmyozuu13t",
    "orgName": "RKS Organisation",
    "regions": [
@@ -87,26 +87,27 @@
     "Middle East"
    ],
    "start": "2026-12-26",
-   "end": "2026-12-26",
+   "end": "2026-12-29",
    "regEnd": "",
    "ongoing": false,
-   "days": 1,
-   "prize": {
-    "a": 100.0,
-    "c": "USD",
-    "k": "total"
-   },
+   "days": 4,
+   "prize": null,
    "fee": null,
    "register": "https://discord.gg/dftV46pmH",
    "page": "https://pubgm.eu/tournaments/rks-organisations-event-100~zievb3sd80kaj9vyvgwwi3yq",
-   "about": "This is One Night Event with 4 MAPS the Winner Take 100$ Prizepool !",
+   "about": "Multiple One Night Events",
    "results": [],
    "logo": "https://api.euroelite.online/uploads/large_628_A34_F6_4_F68_4076_9854_DFFE_5_D4_FC_042_1_c9c187d7d4.png",
    "stages": [
     {
      "d": "2026-12-26",
      "e": "2026-12-26",
-     "n": "CS Event 100$"
+     "n": "Final #1"
+    },
+    {
+     "d": "2026-12-29",
+     "e": "2026-12-29",
+     "n": "Final #2"
     }
    ],
    "sched": null
@@ -26511,7 +26512,20 @@
    "register": "https://discord.gg/nerg",
    "page": "https://pubgm.eu/tournaments/nerg-scrims~hcp2b4wh52sh2pmtrft3u4pb",
    "about": "NERG Scrims – Every Day\n\nDaily PUBG MOBILE scrims hosted by NERG ORGANIZATION.\n\nSchedule: • Every day – 20:00 CET • Friday, Saturday & Sunday – also 16:00 and 23:00 CET\n\nAll scrims are qualifiers: the best teams advance to the NERG Community Tournament.",
-   "results": [],
+   "results": [
+    {
+     "team": "LA",
+     "prize": ""
+    },
+    {
+     "team": "LE",
+     "prize": ""
+    },
+    {
+     "team": "SS",
+     "prize": ""
+    }
+   ],
    "logo": "https://api.euroelite.online/uploads/20_cet_react_8451c879b5.png",
    "stages": [
     {
@@ -26552,7 +26566,12 @@
    "register": "https://t.me/noodarcy",
    "page": "https://pubgm.eu/tournaments/female-event-by-makan-team~vy6tsmmgu2b5vkkc32t7b4nr",
    "about": "FEMALE EVENT\n\nBy MAKAN TEAM\n\nPrizepool: 20$ Input: FREE Date: 29.12 Time: 19:30CET",
-   "results": [],
+   "results": [
+    {
+     "team": "THE VANGUARDS",
+     "prize": "20 USD"
+    }
+   ],
    "logo": "https://api.euroelite.online/uploads/large_IMG_4412_38a33320ad.jpg",
    "stages": [
     {
