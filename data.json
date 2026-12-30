@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T21:39Z",
+ "checked": "2026-12-30T23:38Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -26514,15 +26514,15 @@
    "about": "NERG Scrims – Every Day\n\nDaily PUBG MOBILE scrims hosted by NERG ORGANIZATION.\n\nSchedule: • Every day – 20:00 CET • Friday, Saturday & Sunday – also 16:00 and 23:00 CET\n\nAll scrims are qualifiers: the best teams advance to the NERG Community Tournament.",
    "results": [
     {
-     "team": "LA",
+     "team": "LAST Team",
      "prize": ""
     },
     {
-     "team": "LE",
+     "team": "251 ESPORTS",
      "prize": ""
     },
     {
-     "team": "SS",
+     "team": "SLAY ESPORTS",
      "prize": ""
     }
    ],
@@ -26532,6 +26532,11 @@
      "d": "2026-12-28",
      "e": "2026-12-31",
      "n": "Training"
+    },
+    {
+     "d": "2026-12-30",
+     "e": "2026-12-30",
+     "n": "Training2"
     }
    ],
    "sched": {
@@ -26699,6 +26704,79 @@
     "sched",
     "about"
    ]
+  },
+  {
+   "id": "qpaciwt62znlkua7kc9e5v68",
+   "name": "National League GSA 5.0",
+   "org": "midql1k58b9b9wyi3jhokkxj",
+   "orgName": "PUBG MOBILE GERMANY",
+   "regions": [
+    "Europe"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-02-25",
+   "regEnd": "2027-02-18",
+   "ongoing": false,
+   "days": 50,
+   "prize": {
+    "a": 250.0,
+    "c": "EUR",
+    "k": "total"
+   },
+   "fee": null,
+   "register": "https://discord.gg/pubgmde",
+   "page": "https://pubgm.eu/tournaments/national-league-gsa-50~qpaciwt62znlkua7kc9e5v68",
+   "about": "The PUBG MOBILE National League GSA (PMNL) is back for its fifth edition: eight qualifiers in January and February, the Final on 25.02.2027. The winner of the Final earns a slot in the PUBG MOBILE Grass Root Spring 2027.\n\nRegistration: open now until 18.02.2027 on the PUBG MOBILE Germany Discord.\n\nQualifiers\n\nQualifier\tDate\nJan Qualification 1\t07.01.2027\nJan Qualification 2\t14.01.2027\nJan Qualification 3\t16.01.2027\nJan Qualification 4\t21.01.2027\nJan Qualification 5\t28.01.2027\nFeb Qualification 6\t04.02.2027\nFeb Qualification 7\t11.02.2027\nFeb Qualification 8\t18.02.2027\n\nThe top 2 of every qualifier advance to the Final (16 teams). The winner of each qualifier receives €20.\n\nFinal 25.02.2027. Prize pool €250:\n\nPlace\tPrize\n1st\t€125\n2nd\t€75\n3rd\t€50\n\nFirst place also qualifies for the Grass Root Spring 2027.",
+   "results": [],
+   "logo": "https://api.euroelite.online/uploads/national_league_gsa_logo_7f9c4b5d2e.png",
+   "stages": [
+    {
+     "d": "2027-01-07",
+     "e": "2027-01-07",
+     "n": "Jan Qualification 1"
+    },
+    {
+     "d": "2027-01-14",
+     "e": "2027-01-14",
+     "n": "Jan Qualification 2"
+    },
+    {
+     "d": "2027-01-16",
+     "e": "2027-01-16",
+     "n": "Jan Qualification 3"
+    },
+    {
+     "d": "2027-01-21",
+     "e": "2027-01-21",
+     "n": "Jan Qualification 4"
+    },
+    {
+     "d": "2027-01-28",
+     "e": "2027-01-28",
+     "n": "Jan Qualification 5"
+    },
+    {
+     "d": "2027-02-04",
+     "e": "2027-02-04",
+     "n": "Feb Qualification 6"
+    },
+    {
+     "d": "2027-02-11",
+     "e": "2027-02-11",
+     "n": "Feb Qualification 7"
+    },
+    {
+     "d": "2027-02-18",
+     "e": "2027-02-18",
+     "n": "Feb Qualification 8"
+    },
+    {
+     "d": "2027-02-25",
+     "e": "2027-02-25",
+     "n": "Final"
+    }
+   ],
+   "sched": null
   }
  ],
  "orgs": [
