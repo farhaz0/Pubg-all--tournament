@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:56Z",
+ "checked": "2026-12-31T22:00Z",
  "events": [
   {
    "id": "bg-wiec-27",
@@ -2465,6 +2465,62 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "bg-killerking-ny",
+   "name": "Haryana New Year BGMI tournament",
+   "org": "bg-killerking",
+   "orgName": "Killer King K1C (Haryana)",
+   "regions": [
+    "India"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 4700,
+    "c": "INR",
+    "k": "total"
+   },
+   "prizeText": "Cash: 2,000, 1,000 and 500 rupees for the top three, then smaller prizes down to 50th place",
+   "fee": {
+    "a": 0,
+    "c": "INR"
+   },
+   "feeText": "Free, but you must subscribe, follow on Instagram and join the WhatsApp group",
+   "register": "https://wa.me/918816856053",
+   "page": "https://www.youtube.com/watch?v=GroR0mjENSA",
+   "about": "Up to 500 players and five matches in two rounds. The top 20 of each match go to round 2. It runs from 10 AM to 11:50 PM on 1 January. Room IDs are given in the WhatsApp group.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798777800000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
   }
  ],
  "orgs": [
@@ -3898,6 +3954,39 @@
     "Its Weekly War is in season 60 and four of its evenings were streamed up to 31 December 2026",
     "It also streams and takes entries for the 20,000 rupee cup by Leader Esports",
     "The prize and the entry fee of its own matches are not shown on the stream page",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": ""
+  },
+  {
+   "id": "bg-killerking",
+   "name": "Killer King K1C (Haryana)",
+   "regions": [
+    "India"
+   ],
+   "about": "A small BGMI streamer from Haryana running a New Year tournament.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp",
+     "url": "https://wa.me/918816856053"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@killerking-k1c"
+    },
+    {
+     "label": "Instagram: killerkingk1c1",
+     "url": "https://www.instagram.com/killerkingk1c1/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The New Year event on 1 January 2027 is the first one seen from this channel",
+    "The channel had about 150 subscribers, so it is very small",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
