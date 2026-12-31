@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T19:02Z",
+ "checked": "2026-12-31T19:57Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -23600,59 +23600,70 @@
   },
   {
    "id": "ayduza-s10",
-   "name": "AYDUZA Scrims, season 10",
+   "name": "AYDUZA Scrims, 500,000 sum",
    "org": "ayduza",
    "orgName": "AYDUZA Tournament (Uzbekistan)",
    "regions": [
     "Uzbekistan",
     "Central Asia"
    ],
-   "start": "2026-12-29",
-   "end": "",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
    "regEnd": "",
-   "ongoing": true,
-   "days": 0,
+   "ongoing": false,
+   "days": 3,
    "prize": {
     "a": 500000,
     "c": "UZS",
     "k": "total"
    },
-   "prizeText": "Cash",
+   "prizeText": "500,000 Uzbek sum cash. The split is not stated",
    "fee": {
     "a": 8000,
     "c": "UZS"
    },
-   "feeText": "for a semi-final slot. A final slot was 35,000 som before",
+   "feeText": "8,000 sum or 80 roubles for a semi-final slot",
    "register": "https://t.me/ayduza_staf",
    "page": "https://t.me/ayduza_tournament",
-   "about": "Semi-finals at 8 PM and 11 PM Uzbek time, 8:30 PM and 11:30 PM in India. The top 3 go to the final. The day of the final is not stated. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "about": "Semi-finals tonight, 1 January, at 8:30 PM and 11:30 PM Indian time. The top three of each room go to the final on 3 January. It will be streamed. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
-   "stages": [],
+   "stages": [
+    {
+     "d": "2027-01-01",
+     "e": "",
+     "n": "Semi-finals"
+    },
+    {
+     "d": "2027-01-03",
+     "e": "",
+     "n": "Final"
+    }
+   ],
    "sched": null,
-   "at": 1798556400000,
+   "at": 1798815600000,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
+    "at",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
-    "stages",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
     "sched",
-    "at"
+    "stages",
+    "start"
    ]
   },
   {
@@ -24921,7 +24932,7 @@
     "Uzbekistan",
     "Central Asia"
    ],
-   "start": "2026-12-29",
+   "start": "2027-01-01",
    "end": "",
    "regEnd": "",
    "ongoing": true,
@@ -24931,7 +24942,7 @@
     "c": "UZS",
     "k": "total"
    },
-   "prizeText": "Paid in Uzbek sum. The split is not stated",
+   "prizeText": "300,000 Uzbek sum cash. The split is not stated",
    "fee": {
     "a": 5000,
     "c": "UZS"
@@ -24939,12 +24950,12 @@
    "feeText": "5,000 sum or 35 roubles for a semi-final slot",
    "register": "https://t.me/otashscrims",
    "page": "https://t.me/OTASH_SCRIMS/12398",
-   "about": "Up to 20 teams in a room and the top three reach the final. Semi-final rooms tonight at 8:30 PM and 11:30 PM Indian time. The season 145 final is also tonight at 11:30 PM, 20,000 sum a slot. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "about": "Up to 20 teams in a room and the top three reach the final. Semi-final rooms on 1 January at 8:30 PM and 11:30 PM Indian time. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [
     {
-     "d": "2026-12-29",
+     "d": "2027-01-01",
      "e": "",
      "n": "Semi-finals"
     }
@@ -24957,29 +24968,29 @@
     "zone": "Asia/Tashkent",
     "on": "daily"
    },
-   "at": 1798556400000,
+   "at": 1798815600000,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
+    "at",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
-    "stages",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
     "sched",
-    "at"
+    "stages",
+    "start"
    ]
   },
   {
@@ -27291,6 +27302,111 @@
    "logo": "",
    "stages": [],
    "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "bope-weekly",
+   "name": "BOPE Saturday prize scrim",
+   "org": "bope-br",
+   "orgName": "BOPE Eventos (Brazil)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 185,
+    "c": "BRL",
+    "k": "total"
+   },
+   "prizeText": "Cash: R$80, R$40, R$25 for the best player and R$10 for each of the 4 map wins",
+   "fee": null,
+   "feeText": "There is a fee, but the amount is not stated",
+   "register": "https://wa.me/5512982463142",
+   "page": "https://www.youtube.com/watch?v=ULOxbr3UBGo",
+   "about": "Squads, four matches, 8 PM in Brazil, which is 4:30 AM on Sunday in India. The last one seen was on 19 December, so ask on WhatsApp for the next Saturday. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "ctl-daily",
+   "name": "CTL Daily Battle",
+   "org": "ctl-pk",
+   "orgName": "CTL Scrims (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prize not stated, ask first",
+   "fee": null,
+   "feeText": "Not stated, ask first",
+   "register": "https://chat.whatsapp.com/Jf2HbrLOX9K3kTHUeaIuAc",
+   "page": "https://www.youtube.com/@rockybwlive/streams",
+   "about": "Squad rooms at 8:45 PM and 11:10 PM Indian time on most evenings. The last ones seen were on 27 and 28 December. Ask in the WhatsApp group for a slot, the prize and the fee.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": {
+    "times": [
+     "20:15",
+     "22:40"
+    ],
+    "zone": "Asia/Karachi",
+    "on": "daily"
+   },
    "keep": [
     "name",
     "org",
@@ -37582,6 +37698,78 @@
    ],
    "logo": "",
    "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "bope-br",
+   "name": "BOPE Eventos (Brazil)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "Runs a paid squad scrim on Saturday nights, plus the BOPE League and the BESL cup.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/EWsdg2F9O1c9fQPfDESyY3"
+    },
+    {
+     "label": "WhatsApp, to register",
+     "url": "https://wa.me/5512982463142"
+    },
+    {
+     "label": "Instagram: bope_eventos",
+     "url": "https://www.instagram.com/bope_eventos/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@PMBLOFICIAL"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The weekly prize scrim came back at the end of October 2026 and reached week 6 on 19 December",
+    "BOPE League season 4 ended in September 2026",
+    "The BESL December cup, run with Sparta League, ended on 15 December 2026",
+    "It says there is no refund if a team drops out",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "pt",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "ctl-pk",
+   "name": "CTL Scrims (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "Runs two scrim rooms on most evenings, streamed by the caster Rocky BW.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group of the caster",
+     "url": "https://chat.whatsapp.com/Jf2HbrLOX9K3kTHUeaIuAc"
+    },
+    {
+     "label": "Instagram: ctlscrims.pk",
+     "url": "https://www.instagram.com/ctlscrims.pk/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@rockybwlive"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The CTL Daily Battle was streamed on most days from 16 to 28 December 2026",
+    "The WhatsApp group belongs to the caster. It says it shares scrims, tournaments and cash challenges",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ur",
    "youtube": "",
    "added": "2027-01-01"
   }
