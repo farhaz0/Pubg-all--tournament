@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T22:40Z",
+ "checked": "2026-12-31T22:50Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -27006,118 +27006,6 @@
    ]
   },
   {
-   "id": "sspreg-mxfiik6h6h0a5",
-   "name": "Envy Showdown",
-   "org": "sspreg",
-   "orgName": "ENVY ESPORTS",
-   "regions": [
-    "Pakistan",
-    "Nepal",
-    "Bangladesh"
-   ],
-   "start": "2027-01-06",
-   "end": "2027-01-09",
-   "regEnd": "2027-01-03",
-   "ongoing": false,
-   "days": 4,
-   "prize": {
-    "a": 10000.0,
-    "c": "PKR",
-    "k": "total"
-   },
-   "prizeText": "",
-   "fee": {
-    "a": 350.0,
-    "c": "PKR"
-   },
-   "feeText": "per team",
-   "register": "https://sspstatify.com/tournaments",
-   "page": "https://sspstatify.com/tournaments",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "about": "Starts 6 January, 12:00 PM Indian time. Registration closes 3 January, 5:30 AM. 18 of 32 slots are free. Prizes: 1st-PKR 5000 2nd - PKR 3000 3RD - PKR 2000. You need a team login on the site. Ask if a team from your country can join before you pay.",
-   "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
-    "days",
-    "prize",
-    "prizeText",
-    "fee",
-    "feeText",
-    "register",
-    "page",
-    "results",
-    "logo",
-    "stages",
-    "sched",
-    "about"
-   ]
-  },
-  {
-   "id": "sspreg-my5sfbcgwcw88",
-   "name": "Jok Esports Winter Tournament",
-   "org": "sspreg",
-   "orgName": "JOKESPORTS",
-   "regions": [
-    "Pakistan",
-    "Nepal",
-    "Bangladesh"
-   ],
-   "start": "2027-01-15",
-   "end": "2027-01-17",
-   "regEnd": "2027-01-13",
-   "ongoing": false,
-   "days": 3,
-   "prize": {
-    "a": 6000.0,
-    "c": "PKR",
-    "k": "total"
-   },
-   "prizeText": "",
-   "fee": {
-    "a": 450.0,
-    "c": "PKR"
-   },
-   "feeText": "per team",
-   "register": "https://sspstatify.com/tournaments",
-   "page": "https://sspstatify.com/tournaments",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "about": "Starts 15 January, 8:30 PM Indian time. Registration closes 13 January, 12:30 AM. 29 of 32 slots are free. Prizes: 1st - 3000 2nd - 1500 3rd - 1000 4th - free slot TOP KILLS - 500. The site does not name the currency, I took PKR. Ask if a team from your country can join before you pay.",
-   "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
-    "days",
-    "prize",
-    "prizeText",
-    "fee",
-    "feeText",
-    "register",
-    "page",
-    "results",
-    "logo",
-    "stages",
-    "sched",
-    "about"
-   ]
-  },
-  {
    "id": "e18-mini",
    "name": "18+ Esports 1 day mini league",
    "org": "esports-18plus",
@@ -27631,6 +27519,118 @@
     "logo",
     "stages",
     "sched"
+   ]
+  },
+  {
+   "id": "sspreg-mxfiik6h6h0a5",
+   "name": "Envy Showdown",
+   "org": "sspreg",
+   "orgName": "ENVY ESPORTS",
+   "regions": [
+    "Pakistan",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "regEnd": "2027-01-03",
+   "ongoing": false,
+   "days": 4,
+   "prize": {
+    "a": 10000.0,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 350.0,
+    "c": "PKR"
+   },
+   "feeText": "per team",
+   "register": "https://sspstatify.com/tournaments",
+   "page": "https://sspstatify.com/tournaments",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "about": "Starts 6 January, 12:00 PM Indian time. Registration closes 3 January, 5:30 AM. 18 of 32 slots are free. Prizes: 1st-PKR 5000 2nd - PKR 3000 3RD - PKR 2000. You need a team login on the site. Ask if a team from your country can join before you pay.",
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "about"
+   ]
+  },
+  {
+   "id": "sspreg-my5sfbcgwcw88",
+   "name": "Jok Esports Winter Tournament",
+   "org": "sspreg",
+   "orgName": "JOKESPORTS",
+   "regions": [
+    "Pakistan",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "regEnd": "2027-01-13",
+   "ongoing": false,
+   "days": 3,
+   "prize": {
+    "a": 6000.0,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": {
+    "a": 450.0,
+    "c": "PKR"
+   },
+   "feeText": "per team",
+   "register": "https://sspstatify.com/tournaments",
+   "page": "https://sspstatify.com/tournaments",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "about": "Starts 15 January, 8:30 PM Indian time. Registration closes 13 January, 12:30 AM. 29 of 32 slots are free. Prizes: 1st - 3000 2nd - 1500 3rd - 1000 4th - free slot TOP KILLS - 500. The site does not name the currency, I took PKR. Ask if a team from your country can join before you pay.",
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "about"
    ]
   }
  ],
