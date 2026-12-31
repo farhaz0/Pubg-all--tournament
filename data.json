@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T22:00Z",
+ "checked": "2026-12-31T22:40Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -27585,6 +27585,53 @@
     "sched",
     "at"
    ]
+  },
+  {
+   "id": "drip-jora-next",
+   "name": "Drip Jora Scrims, next one",
+   "org": "drip-jora",
+   "orgName": "Drip Jora Scrims (Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Next prize not stated. The September poster offered cash of $220, $120, $100 and $80 for the top four",
+   "fee": null,
+   "feeText": "Not stated. The September poster said $40 per team",
+   "register": "https://wa.me/17057612558",
+   "page": "https://www.tiktok.com/@d.r.i.p.j.o.r.a/photo/7680756582862327058",
+   "about": "No new date is announced. The last night had 14 teams and four matches: Erangel, Miramar, Rondo, Erangel, from 7 to 9 PM Eastern time on a Sunday. The caption said $560 in prizes, but the four prizes on the poster add up to $520. It does not say if these are US or Canadian dollars. Send a WhatsApp message and ask when the next night is. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -38014,6 +38061,36 @@
    ],
    "logo": "",
    "lang": "ar",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "drip-jora",
+   "name": "Drip Jora Scrims (Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "A Punjabi player who runs paid Sunday scrims on the North America server.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp +1 705-761-2558, from the poster",
+     "url": "https://wa.me/17057612558"
+    },
+    {
+     "label": "TikTok: d.r.i.p.j.o.r.a",
+     "url": "https://www.tiktok.com/@d.r.i.p.j.o.r.a"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The only scrim poster seen is for 6 September 2026, so it is not known if there will be another",
+    "The WhatsApp number has an Ontario, Canada area code",
+    "The TikTok page had about 470 followers on 1 January 2027, so it is small",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
    "youtube": "",
    "added": "2027-01-01"
   }
