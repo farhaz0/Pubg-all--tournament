@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T22:50Z",
+ "checked": "2026-12-31T22:59Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -27632,6 +27632,62 @@
     "sched",
     "about"
    ]
+  },
+  {
+   "id": "fcb-m416-tdm",
+   "name": "FCB M416 TDM Tournament",
+   "org": "fcb-gaming",
+   "orgName": "FightingCowBoy, FCB Gaming (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "regEnd": "2027-01-12",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 25000,
+    "c": "PKR",
+    "k": "total"
+   },
+   "prizeText": "Cash: 20,000 for the winning team and 5,000 for the player with the most kills",
+   "fee": {
+    "a": 1000,
+    "c": "PKR"
+   },
+   "feeText": "per team",
+   "register": "https://fcbgaming.waqasajmal001.workers.dev/",
+   "page": "https://fcbgaming.waqasajmal001.workers.dev/",
+   "about": "4v4 team deathmatch with the M416, four players and one substitute. It starts on Friday 15 January at 10:30 PM Indian time. Only the start day is given, and the last cup took five days. Sign-up closes on 12 January at 10:30 PM Indian time. Fill in the form on the website or write on WhatsApp. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1800032400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
   }
  ],
  "orgs": [
@@ -38087,6 +38143,48 @@
     "The only scrim poster seen is for 6 September 2026, so it is not known if there will be another",
     "The WhatsApp number has an Ontario, Canada area code",
     "The TikTok page had about 470 followers on 1 January 2027, so it is small",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "fcb-gaming",
+   "name": "FightingCowBoy, FCB Gaming (Pakistan)",
+   "regions": [
+    "Pakistan"
+   ],
+   "about": "A Pakistani PUBG Mobile streamer who runs 4v4 TDM cups and a custom room every night at 10:30 PM Indian time.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp for team sign-up, 0340 4241551",
+     "url": "https://wa.me/923404241551"
+    },
+    {
+     "label": "Website with the sign-up form",
+     "url": "https://fcbgaming.waqasajmal001.workers.dev/"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@fightingcowboy9955"
+    },
+    {
+     "label": "TikTok: Zak00ta",
+     "url": "https://www.tiktok.com/@Zak00ta"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/8VnZKRMeXH"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The first cup, TDM Clash, had a pool of 12,000 Pakistani rupees and was free to enter",
+    "That cup was streamed from the round of 16 on 25 December to the final on 29 December 2026",
+    "The YouTube channel had about 565 subscribers and the Discord 2 members on 1 January 2027, so it is small",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
