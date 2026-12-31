@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:29Z",
+ "checked": "2026-12-31T19:02Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -27105,6 +27105,214 @@
     "sched",
     "about"
    ]
+  },
+  {
+   "id": "e18-mini",
+   "name": "18+ Esports 1 day mini league",
+   "org": "esports-18plus",
+   "orgName": "18+ Esports (Nepal)",
+   "regions": [
+    "Nepal",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 15000,
+    "c": "NPR",
+    "k": "total"
+   },
+   "prizeText": "15,000 Nepali rupees cash in season 10, more if over 16 teams join",
+   "fee": {
+    "a": 1150,
+    "c": "NPR"
+   },
+   "feeText": "1,150 Nepali rupees a team in season 10",
+   "register": "https://discord.gg/6drg2R9Be",
+   "page": "https://www.youtube.com/@8teenesports/streams",
+   "about": "Five matches in one night on the Middle East server, starting about 3:30 AM Indian time. Season 10 was on 31 December. Ask on Discord for the next date. The season 10 poster said \"Nepali players not allowed\" and an older one said only Middle East and Europe players can join, so ask who can play before you pay.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "e18-pro",
+   "name": "18+ Esports paid pro league",
+   "org": "esports-18plus",
+   "orgName": "18+ Esports (Nepal)",
+   "regions": [
+    "Nepal",
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 50000,
+    "c": "NPR",
+    "k": "total"
+   },
+   "prizeText": "50,000 Nepali rupees cash in the last one, 100,000 in September",
+   "fee": null,
+   "feeText": "7,000 Nepali rupees a team for the 100,000 league. Not stated for the 50,000 one",
+   "register": "https://discord.gg/6drg2R9Be",
+   "page": "https://www.youtube.com/@8teenesports/streams",
+   "about": "Three or four nights, four matches a night, about 3:30 AM Indian time, on the Middle East server. The last one ended on 28 December. The next is not announced yet, so join the Discord to get a slot early. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "ca-community",
+   "name": "CA Community Series",
+   "org": "ca-agency",
+   "orgName": "CA Agency (Sri Lanka)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 200,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "$200 and up in season 3. The poster does not say if it is cash",
+   "fee": {
+    "a": 6,
+    "c": "USD"
+   },
+   "feeText": "$6 or 1,950 Sri Lankan rupees in season 3",
+   "register": "https://chat.whatsapp.com/IxH6fQHTinc3DF67g61wNR",
+   "page": "https://www.youtube.com/watch?v=Pit5XjiDkio",
+   "about": "Open to all regions, phones only. Season 3 was played in October 2026. The next season is not announced yet, so ask in the WhatsApp group.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "nifty-wwl",
+   "name": "Weekend Warriors League, next volume",
+   "org": "nifty-era",
+   "orgName": "Nifty Era (Bhutan)",
+   "regions": [
+    "Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Prize not stated, ask on Discord",
+   "fee": null,
+   "feeText": "Not stated, ask on Discord",
+   "register": "https://discord.gg/X4tQ72yqbQ",
+   "page": "https://www.youtube.com/watch?v=9EmIhPF75GQ",
+   "about": "A two-day final with teams mostly from Bhutan. Volume 35 has just finished. The next one is not announced yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -37279,6 +37487,103 @@
    "lang": "id",
    "youtube": "",
    "added": "2026-12-29"
+  },
+  {
+   "id": "esports-18plus",
+   "name": "18+ Esports (Nepal)",
+   "regions": [
+    "Nepal",
+    "Middle East"
+   ],
+   "about": "Runs short paid leagues on the Middle East server, mostly with Nepali teams. Prizes go from 7,500 to 100,000 Nepali rupees.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Discord, to register",
+     "url": "https://discord.gg/6drg2R9Be"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@8teenesports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its 100,000 rupee league was streamed for four days in September 2026, with an entry fee of 7,000 rupees",
+    "A 50,000 rupee league was streamed from 26 to 28 December 2026, and a 15,000 rupee one on 31 December",
+    "Its Discord has about 420 members",
+    "The Discord link ends on 11 January 2027. After that, look for the new link on its YouTube posters",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ne",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "ca-agency",
+   "name": "CA Agency (Sri Lanka)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "Runs the CA Community Series, and manages and streams paid leagues for many Sri Lankan organisers.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp group",
+     "url": "https://chat.whatsapp.com/IxH6fQHTinc3DF67g61wNR"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@CANZER_AGENCY77"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Its channel has streamed paid leagues almost every month since March 2026",
+    "December 2026 had Warriors Battle season 3, Zyvex Masters League and the Yakuza Classics Tournament",
+    "Teams from the Maldives, India and the UAE have played in leagues it streamed",
+    "The WhatsApp group it gave as its main group is now called CA STORES, so ask there for the tournament group",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "nifty-era",
+   "name": "Nifty Era (Bhutan)",
+   "regions": [
+    "Asia"
+   ],
+   "about": "A Bhutanese group, also active in Perth, Australia. Runs the Weekend Warriors League, NEBS and paid scrims.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "Discord, to register",
+     "url": "https://discord.gg/X4tQ72yqbQ"
+    },
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/niftygoatbht"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@niftygoat"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Weekend Warriors League volume 35 had its grand finals at the end of December 2026",
+    "It announced a 1,500 Australian dollar cup in Perth in August 2026",
+    "Its Discord, Nifty Verse, has about 2,200 members and its Facebook page about 22,000 followers",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
   }
  ],
  "safety": [
