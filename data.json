@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T19:57Z",
+ "checked": "2026-12-31T21:10Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -27429,6 +27429,109 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "ny-wale-700",
+   "name": "New York Ale Scrims, $700",
+   "org": "ny-wale",
+   "orgName": "New York Ale, hosted by Champion Plays (USA)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 1,
+   "prize": {
+    "a": 700,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash: $400, $200 and $100 for the top three",
+   "fee": {
+    "a": 40,
+    "c": "USD"
+   },
+   "feeText": "per team",
+   "register": "https://www.tiktok.com/@championplays05",
+   "page": "https://www.tiktok.com/@championplays05/photo/7724184688520088863",
+   "about": "One night, 18 teams, five matches: Rondo, Erangel, Miramar, Erangel, Miramar. The stream starts at 7:00 AM and the first match at 7:30 AM on Monday 4 January, Indian time. That is Sunday 9 PM in New York. The poster gives no phone number, so send a message on TikTok. The server is not stated. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1799028000000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "laddi-300",
+   "name": "Laddi Scrims, next one",
+   "org": "laddi-scrims",
+   "orgName": "Laddi Scrims (Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Next prize not stated. The last poster offered cash of CA$150, CA$100 and CA$50, about $215 in all",
+   "fee": null,
+   "feeText": "Not stated. The last poster said 10, most likely Canadian dollars",
+   "register": "https://wa.me/919478422827",
+   "page": "https://www.tiktok.com/@laddixgaming971/photo/7590732408450796820",
+   "about": "No date is announced. Send a WhatsApp message and ask when the next night is. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -37770,6 +37873,67 @@
    ],
    "logo": "",
    "lang": "ur",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "ny-wale",
+   "name": "New York Ale, hosted by Champion Plays (USA)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "Punjabi players in New York. The scrims are streamed by Champion Plays.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "TikTok: championplays05, message here to register",
+     "url": "https://www.tiktok.com/@championplays05"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@CHAMPIONPLAYS05"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The $700 night on 3 January 2027 is the first paid event seen on this page",
+    "On 31 December the page said some spots were still left",
+    "The TikTok page had about 200 followers and the YouTube channel about 980 on 1 January 2027, so it is small",
+    "No WhatsApp, Discord or payment details are shown in public",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "laddi-scrims",
+   "name": "Laddi Scrims (Canada)",
+   "regions": [
+    "Americas"
+   ],
+   "about": "Paid scrims for Punjabi players, with prizes in Canadian dollars and Punjabi commentary.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp, from the 2026 poster",
+     "url": "https://wa.me/919478422827"
+    },
+    {
+     "label": "TikTok: laddixgaming971",
+     "url": "https://www.tiktok.com/@laddixgaming971"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The last scrim poster seen is for 3 January 2026, so nothing new has been seen for a year",
+    "Earlier ones were posted in October 2025, and the page thanked the teams afterwards",
+    "The TikTok page was still active in October 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
    "youtube": "",
    "added": "2027-01-01"
   }
