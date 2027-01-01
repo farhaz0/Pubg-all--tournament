@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T10:56Z",
+ "checked": "2027-01-01T11:57Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -13572,14 +13572,14 @@
     "Russia"
    ],
    "start": "2027-01-02",
-   "end": "2027-01-02",
+   "end": "2027-01-03",
    "regEnd": "",
    "ongoing": false,
-   "days": 1,
+   "days": 2,
    "fee": null,
    "register": "https://bigplay.gg/en/esports-mobile-tournaments/bpl-157-s17-pubg-mobile",
    "page": "https://bigplay.gg/en/esports-mobile-tournaments/bpl-157-s17-pubg-mobile",
-   "about": "Starts at 18:00 Moscow time (20:30 in India, 20:45 in Nepal). Squads, tiers 1, 2 and pro. 30 of 42 teams had applied.",
+   "about": "Semi-final on 2 January at 18:00 Moscow time (20:30 in India, 20:45 in Nepal), final on 3 January. Squads, tiers 1, 2 and pro, which means stronger teams. On 1 January the site still took teams.",
    "results": [],
    "prize": {
     "a": 200.0,
@@ -13591,7 +13591,12 @@
    "logo": "",
    "stages": [],
    "sched": null,
-   "at": 1798902000000
+   "at": 1798902000000,
+   "keep": [
+    "about",
+    "days",
+    "end"
+   ]
   },
   {
    "id": "bigplay-duo-masters-challenge-178-pubg-mobile",
@@ -28308,6 +28313,54 @@
     "stages",
     "sched",
     "at"
+   ]
+  },
+  {
+   "id": "bigplay-january",
+   "name": "BIGPLAY, all cups from 8 to 30 January",
+   "org": "bigplay",
+   "orgName": "BIGPLAY",
+   "regions": [
+    "Worldwide",
+    "Russia"
+   ],
+   "start": "",
+   "end": "2027-01-30",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash: $100 for each BigDraft and $200 for each Pro League cup. The last duo cups paid UC, 1,950 each",
+   "fee": null,
+   "feeText": "BigDraft #222 is free. For later cups, check the page before you apply",
+   "register": "https://bigplay.gg/en/esports-mobile-tournaments/pubg-mobile",
+   "page": "https://t.me/showmatchpro/7384",
+   "about": "BigDraft is for newer teams and runs Monday to Thursday: #223 on 11 to 14, #224 on 18 to 21 and #225 on 25 to 28 January. Pro League is for stronger teams (tier 1 and 2), with the semi-final on Friday and the final on Saturday: 8 and 9, 15 and 16, 22 and 23, 29 and 30 January. Duo cups are on the Saturdays 9, 16, 23 and 30 January. Recent cups started at 8:30 PM Indian time, and duos at 7:30 PM. Each cup opens for teams on the site a few days before.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
    ]
   }
  ],

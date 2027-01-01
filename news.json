@@ -1,5 +1,14 @@
 [
  {
+  "id": "bigplay-jan",
+  "date": "2027-01-01",
+  "title": "BIGPLAY: the plan for January",
+  "text": "Cash cups every week. $100 BigDraft cups for newer teams run Monday to Thursday, and $200 Pro League cups for stronger teams are on Friday and Saturday. All the dates are on the tournament page.",
+  "event": "bigplay-january",
+  "org": "bigplay",
+  "link": ""
+ },
+ {
   "id": "bounty-1jan",
   "date": "2027-01-01",
   "title": "Tonight: three free UC rooms",
