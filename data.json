@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T20:30Z",
+ "checked": "2027-01-01T22:54Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -24869,7 +24869,7 @@
     "Uzbekistan",
     "Central Asia"
    ],
-   "start": "2027-01-01",
+   "start": "2027-01-02",
    "end": "",
    "regEnd": "",
    "ongoing": true,
@@ -24886,13 +24886,13 @@
    },
    "feeText": "7,000 sum for a quarter-final slot, or 20,000 sum to start in the semi-final",
    "register": "https://t.me/regnum_staf",
-   "page": "https://t.me/REGNUM_SCRIMS/1513",
-   "about": "18 teams in a room and the top three go on. Rooms tonight, 1 January, at 8:30 PM and 11:30 PM Indian time. This afternoon they still had slots for both. The final date is not posted. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/REGNUM_SCRIMS/1527",
+   "about": "18 teams in a room and the top three go on. Rooms on 2 January at 8:30 PM and 11:30 PM Indian time, with slots open when posted. The final date is not posted. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [
     {
-     "d": "2027-01-01",
+     "d": "2027-01-02",
      "e": "",
      "n": "Quarter-finals and semi-finals"
     }
@@ -24905,7 +24905,7 @@
     "zone": "Asia/Tashkent",
     "on": "daily"
    },
-   "at": 1798826400000,
+   "at": 1798912800000,
    "keep": [
     "about",
     "at",
@@ -24932,14 +24932,14 @@
   },
   {
    "id": "otash-146",
-   "name": "OTASH Scrims season 146",
+   "name": "OTASH Scrims, seasons 146 and 147",
    "org": "otash-uz",
    "orgName": "OTASH Scrims (Uzbekistan)",
    "regions": [
     "Uzbekistan",
     "Central Asia"
    ],
-   "start": "2027-01-01",
+   "start": "2027-01-02",
    "end": "",
    "regEnd": "",
    "ongoing": true,
@@ -24949,22 +24949,22 @@
     "c": "UZS",
     "k": "total"
    },
-   "prizeText": "300,000 Uzbek sum cash. The split is not stated",
+   "prizeText": "300,000 Uzbek sum cash for each season. The split is not stated",
    "fee": {
     "a": 5000,
     "c": "UZS"
    },
-   "feeText": "5,000 sum or 35 roubles for a semi-final slot",
+   "feeText": "5,000 sum or 35 roubles for a season 147 semi-final slot; 20,000 sum or 150 roubles for the season 146 final",
    "register": "https://t.me/otashscrims",
-   "page": "https://t.me/OTASH_SCRIMS/12398",
-   "about": "Up to 20 teams in a room and the top three reach the final. Semi-final rooms on 1 January at 8:30 PM and 11:30 PM Indian time. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/OTASH_SCRIMS/12461",
+   "about": "On 2 January: season 147 semi-finals at 8:30 PM and 11:30 PM Indian time, and the season 146 final at 11:30 PM. Up to 20 teams in a room. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [
     {
-     "d": "2027-01-01",
+     "d": "2027-01-02",
      "e": "",
-     "n": "Semi-finals"
+     "n": "Season 146 final, season 147 semi-finals"
     }
    ],
    "sched": {
@@ -24975,7 +24975,7 @@
     "zone": "Asia/Tashkent",
     "on": "daily"
    },
-   "at": 1798815600000,
+   "at": 1798912800000,
    "keep": [
     "about",
     "at",
@@ -25174,55 +25174,57 @@
   },
   {
    "id": "bee-finals",
-   "name": "BEE Finals, 9 PM",
+   "name": "BEE final, 2 January",
    "org": "bee-iq",
    "orgName": "BEE Muharba (Iraq)",
    "regions": [
     "Iraq",
     "Middle East"
    ],
-   "start": "",
-   "end": "",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
    "regEnd": "",
    "ongoing": true,
-   "days": 0,
+   "days": 1,
    "prize": {
-    "a": 35,
+    "a": 50,
     "c": "USD",
     "k": "total"
    },
-   "prizeText": "Cash: $30 for first and $5 for second on 25 December. It was a little less on 26 December",
+   "prizeText": "Cash: $45 for first. Second and third get a free slot",
    "fee": null,
-   "feeText": "2 Asiacell credit a team",
+   "feeText": "3 Asiacell credit a team",
    "register": "https://t.me/R_S_4_H",
-   "page": "https://t.me/FinalBee_MUHARBA/39380",
-   "about": "One final in the evening at 9 PM Iraq time, 11:30 PM in India. The last one posted was on 26 December, so ask when the next one is. On 28 December they also promised a free cup with $20 every week. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/FinalBee_MUHARBA/39520",
+   "about": "One final at 11:00 Iraq time, taken as 11 PM, which is 1:30 AM on 3 January in India. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
+    "at",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
+    "sched",
     "stages",
-    "sched"
-   ]
+    "start"
+   ],
+   "at": 1798920000000
   },
   {
    "id": "lzx-wow3",
