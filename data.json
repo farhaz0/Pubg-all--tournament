@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T22:59Z",
+ "checked": "2027-01-01T00:00Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -27688,6 +27688,120 @@
     "sched",
     "at"
    ]
+  },
+  {
+   "id": "mzr-150",
+   "name": "MZR Esports Tournament, 150 euros",
+   "org": "mzr-esports",
+   "orgName": "MZR Esports (Mauritius)",
+   "regions": [
+    "Africa"
+   ],
+   "start": "2027-01-10",
+   "end": "2027-01-31",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 5,
+   "prize": {
+    "a": 150,
+    "c": "EUR",
+    "k": "total"
+   },
+   "prizeText": "Cash: 100 euros for the winning team and 50 for the best player of the final",
+   "fee": null,
+   "feeText": "Free",
+   "register": "https://www.tiktok.com/@mzr.esports",
+   "page": "https://www.tiktok.com/@mzr.esports/video/7725228277308165409",
+   "about": "Sign-up was due to close on 31 December, but the last poster still showed 12 of 32 places open, so message quickly and ask. Send your full team name, logo and player list by message on TikTok. The posts are aimed at teams in Mauritius. Five match days: groups on 10 and 11 January, second chance on 23 January, final on 30 and 31 January. The start time is not stated. Ask first whether a team from your country can join.",
+   "results": [],
+   "logo": "",
+   "stages": [
+    {
+     "d": "2027-01-10",
+     "e": "2027-01-11",
+     "n": "Groups"
+    },
+    {
+     "d": "2027-01-23",
+     "e": "2027-01-23",
+     "n": "Second chance"
+    },
+    {
+     "d": "2027-01-30",
+     "e": "2027-01-31",
+     "n": "Final"
+    }
+   ],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "khatra-next",
+   "name": "Khatra Playz custom cup, next one",
+   "org": "khatra-playz",
+   "orgName": "Khatra Playz (Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Next prize not stated. The 30 December cup listed cash of 3,000 Nepali rupees for the winner, 1,200 for the best player and 200 for each match win",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.tiktok.com/@khatraplayz",
+   "page": "https://www.youtube.com/watch?v=7wRW5P3xGO8",
+   "about": "No new date is announced. The last one had four matches in one night: two on Erangel, one on Miramar and one on Rondo. Watch the TikTok page or send a message to ask for the next date. Ask first whether a team from your country can join.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -38185,6 +38299,70 @@
     "The first cup, TDM Clash, had a pool of 12,000 Pakistani rupees and was free to enter",
     "That cup was streamed from the round of 16 on 25 December to the final on 29 December 2026",
     "The YouTube channel had about 565 subscribers and the Discord 2 members on 1 January 2027, so it is small",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "mzr-esports",
+   "name": "MZR Esports (Mauritius)",
+   "regions": [
+    "Africa"
+   ],
+   "about": "Master Zigzag Rangers, a team in Mauritius that is running its first public PUBG Mobile tournament.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "TikTok: mzr.esports, message here to register",
+     "url": "https://www.tiktok.com/@mzr.esports"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The first posts seen are from 28 December 2026, so there is no history to check",
+    "The TikTok page had 36 followers on 1 January 2027, so it is very small",
+    "No phone number, WhatsApp or Discord is shown in public",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "khatra-playz",
+   "name": "Khatra Playz (Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "A Nepali streamer who runs small cash cups: one-night squad customs and 1v1 TDM.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "TikTok: khatraplayz, message here to register",
+     "url": "https://www.tiktok.com/@khatraplayz"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@khatraXplayz"
+    },
+    {
+     "label": "Discord, Khatra Gang",
+     "url": "https://discord.gg/dfcte9C2jV"
+    },
+    {
+     "label": "Instagram: khatra.playz",
+     "url": "https://www.instagram.com/khatra.playz/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "A 5,000 Nepali rupee squad cup was streamed on 30 December 2026",
+    "A 1v1 TDM cup was also announced for the end of December",
+    "The TikTok page has about 18,000 followers and the YouTube channel about 3,900",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
