@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T13:56Z",
+ "checked": "2027-01-01T14:58Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -25117,7 +25117,7 @@
   },
   {
    "id": "ws-phone16",
-   "name": "WS Only Phone TDM number 16",
+   "name": "WS phone TDM cup",
    "org": "ws-tdm",
    "orgName": "WS Organization (TDM)",
    "regions": [
@@ -25141,33 +25141,33 @@
    },
    "feeText": "50 roubles or 30 hryvnias a player",
    "register": "https://t.me/WATCHMMME",
-   "page": "https://t.me/ws_organization/8631",
-   "about": "32 players, phones only, no tablets. 22 of 32 places were taken on the night of 28 December. It starts when it is full.",
+   "page": "https://t.me/ws_organization/8686",
+   "about": "32 players, phones only, no tablets. 13 of 32 places were taken on the evening of 1 January. It starts when it is full.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
+    "sched",
     "stages",
-    "sched"
+    "start"
    ]
   },
   {
@@ -28527,6 +28527,59 @@
     "stages",
     "sched",
     "at"
+   ]
+  },
+  {
+   "id": "sanjay-next",
+   "name": "Sanjay 1v1 TDM cup, ask for the next one",
+   "org": "sanjay-tdm",
+   "orgName": "Sanjay Organisation (1v1 TDM)",
+   "regions": [
+    "Worldwide",
+    "Nepal",
+    "Europe"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 100,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash, for the last cup on 22 December. Earlier cups had $80 to $350",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.tiktok.com/@sanjaylama848",
+   "page": "https://www.tiktok.com/@sanjaylama848/video/7722147086367575297",
+   "about": "One against one, a knockout with 8 or 16 players, usually over a few evenings. The next date is not announced yet. Sanjay goes live every evening, so you can ask there. Ask first whether players from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
    ]
   }
  ],
@@ -39351,6 +39404,35 @@
    ],
    "logo": "",
    "lang": "ar",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "sanjay-tdm",
+   "name": "Sanjay Organisation (1v1 TDM)",
+   "regions": [
+    "Worldwide",
+    "Nepal",
+    "Europe"
+   ],
+   "about": "A caster who runs 1v1 TDM cups live on TikTok, with players from Nepal, Türkiye, Syria, Britain, the USA and more.",
+   "members": "14,500 TikTok followers",
+   "contacts": [
+    {
+     "label": "TikTok: sanjaylama848",
+     "url": "https://www.tiktok.com/@sanjaylama848"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Posts since August 2026 show cups of $350, $300, $100 and $80, with the winners named",
+    "The last one ended on 22 December 2026 with a $100 prize",
+    "In one final a player left over a device check, and the organisers decided the winner",
+    "No public entry form was found, so you have to ask",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
    "youtube": "",
    "added": "2027-01-01"
   }
