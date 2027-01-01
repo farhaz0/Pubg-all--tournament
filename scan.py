@@ -18,7 +18,7 @@ MATCH = re.compile(r'scrim|tourn|prize ?pool|league|\bcup\b|championship|invitat
 OTHER = re.compile(r'bgm[il1]|bgis|free ?fire|\bff\b|cheat|hack|metro|roblox|fortnite|valorant|delta ?force|blood ?strike|call of duty|codm|honor of kings|'
                    r'scarfall|pubg ?:? ?pc|\bemulator hack|battlegrounds mobile india|efootball|clash of clans|чит|метро|how to|reaction|highlights?|montage|'
                    r'giveaway|\bapps?\b|فري فاير|هكر|ميترو|₹', re.I)
-OFFICIAL = re.compile(r'\b(PMGC|PMWC|PMSL|PMGO|PMNC|PMCL|PMWR|PMRC|PEL|WEC ?26|IESF|EWC)\b|global championship|world cup', re.I)
+OFFICIAL = re.compile(r'\b(PMGC|PMWC|PMSL|PMGO|PMNC|PMCL|PMCC|PMCI|PMWR|PMRC|PEL|WEC ?26|IESF|EWC)\b|global championship|world cup', re.I)
 INDIA = re.compile(r'\bupi\b|₹|\binr\b|paytm|phonepe', re.I)
 
 # region, currency, words that give the country away
@@ -143,7 +143,7 @@ def read(video, about, links, rates, today):
     """The event for one stream, or None when it isn't a PUBG Mobile match with a real money prize."""
     plain = re.sub(r'#\S+', '', about)
     text = video['title'] + '\n' + plain
-    if not GAME.search(video['title'] + '\n' + about) or OFFICIAL.search(video['title']) or INDIA.search(text): return None
+    if not GAME.search(video['title'] + '\n' + about) or OFFICIAL.search(video['title']) or 'pubgmobileofficial' in video['handle'].lower() or INDIA.search(text): return None
     if re.search(r'bgm[il1]\b|free ?fire', plain, re.I): return None
     if re.search(r'pubg ?:? ?pc\b|battlegrounds plus|(only|sirf) pc\b', text, re.I): return None  # The computer game.
     where = place(text)

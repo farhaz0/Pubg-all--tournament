@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T03:45Z",
+ "checked": "2027-01-01T03:57Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -25737,8 +25737,8 @@
    },
    "feeText": "6,000 som or 45 roubles for a semi-final slot",
    "register": "https://t.me/WOXA_pm",
-   "page": "https://t.me/WOXA_SCRIMS1/9791",
-   "about": "Two semi-finals an evening, and the top three teams of each go to the final. The current final is on 31 December. When one ends, the next usually starts within days. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/WOXA_SCRIMS1/9850",
+   "about": "Two semi-finals an evening, and the top three teams of each go to the final. A final is today, 1 January, at 11:30 PM Indian time, and a place straight in the final costs 30,000 som or 210 roubles. When one ends, the next usually starts within days. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -25751,26 +25751,26 @@
     "on": "daily"
    },
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
+    "sched",
     "stages",
-    "sched"
+    "start"
    ]
   },
   {
@@ -25782,11 +25782,11 @@
     "Central Asia",
     "Uzbekistan"
    ],
-   "start": "",
-   "end": "",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
    "regEnd": "",
    "ongoing": true,
-   "days": 0,
+   "days": 1,
    "prize": {
     "a": 150000,
     "c": "UZS",
@@ -25799,34 +25799,36 @@
    },
    "feeText": "13,000 som or 90 roubles per team",
    "register": "https://t.me/WOXA_pm",
-   "page": "https://t.me/WOXA_SCRIMS1/9792",
-   "about": "Straight to a final, no qualifiers. The one on 29 December was at 2:30 PM Indian time and is over. Ask when the next one is. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/WOXA_SCRIMS1/9851",
+   "about": "Straight to a final, no qualifiers. The next one is today, 1 January, at 2:30 PM Indian time. They run one every few days, so ask for the date after that. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
    "sched": null,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
+    "at",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
+    "sched",
     "stages",
-    "sched"
-   ]
+    "start"
+   ],
+   "at": 1798794000000
   },
   {
    "id": "persian-elite",
@@ -27842,36 +27844,6 @@
    ]
   },
   {
-   "id": "auto-pubgmobileofficialindonesia",
-   "name": "2026 PMCC ID | NATIONAL LEAGUE - DAY 4",
-   "org": "auto-pubgmobileofficialindonesia",
-   "orgName": "PUBG MOBILE Indonesia",
-   "regions": [
-    "Asia"
-   ],
-   "start": "",
-   "end": "",
-   "regEnd": "",
-   "ongoing": true,
-   "days": 0,
-   "prize": {
-    "a": 180000000.0,
-    "c": "IDR",
-    "k": "total"
-   },
-   "prizeText": "",
-   "fee": null,
-   "feeText": "Not stated",
-   "register": "https://discord.gg/pubgmid",
-   "page": "https://www.youtube.com/watch?v=BivDoZHzS2E",
-   "about": "Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\n🔥 2026 PMCC ID | NATIONAL LEAGUE - DAY 4\n\nPanggung persaingan esports antarkampus terbesar kembali hadir!\n\nSetelah melewati babak kualifikasi yang penuh aksi, strategi, dan persaingan sengit, kini 24 tim kampus terbaik dari seluruh Indonesia siap membuktikan kemampuan mereka di babak 2026 PMCC ID NATIONAL LEAGUE!\n\nPerjalanan menuju GRAND FINALS semakin menegangkan. Dari 24 tim yang bertanding, hanya 16 tim terbaik yang berhak melaju ke babak puncak. Siapakah yang mampu bertahan, dan kampus manakah yang harus mengakhiri perjuangannya di National League?\n\nSaksikan pertarungan sengit, momen clutch, rotasi tak terduga, hingga strategi terbaik dari para mahasiswa yang siap mengharumkan nama kampus masing-masing!\n\n🏆 TOTAL PRIZE POOL: Rp180.000.000\n\n📅 JADWAL PERTANDINGAN\n\nOnline Playoffs: 21–22 November 2026\nCampus National League Week 1: 19–20 Desember 2026\nCampus National League Week 2: 26–27",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "seen": "2027-01-01"
-  },
-  {
    "id": "sspreg-mxfiik6h6h0a5",
    "name": "Envy Showdown",
    "org": "sspreg",
@@ -27981,6 +27953,53 @@
     "stages",
     "sched",
     "about"
+   ]
+  },
+  {
+   "id": "f3b-next",
+   "name": "Azerbaijan Masters, next one",
+   "org": "f3b-az",
+   "orgName": "F3B Esports, Azerbaijan Masters",
+   "regions": [
+    "Central Asia"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Next prize not stated. The 8 December one listed 50 manat in cash (about 29 US dollars) and a desk fan",
+   "fee": null,
+   "feeText": "Last time: 6 manat per team, about 3.50 US dollars",
+   "register": "https://www.tiktok.com/@f3besports",
+   "page": "https://www.tiktok.com/@f3besports/video/7716150447853014293",
+   "about": "No new date is announced. The last one had 20 teams and five matches in one night: Rondo, two on Erangel and two on Miramar, from 8:00 PM in Azerbaijan (9:30 PM Indian time). Call, or message on TikTok, to ask for the next date. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
    ]
   }
  ],
@@ -38615,41 +38634,34 @@
    "added": "2027-01-01"
   },
   {
-   "id": "auto-pubgmobileofficialindonesia",
-   "name": "PUBG MOBILE Indonesia",
+   "id": "f3b-az",
+   "name": "F3B Esports, Azerbaijan Masters",
    "regions": [
-    "Asia"
+    "Central Asia"
    ],
-   "about": "Streams PUBG Mobile matches. Found by an automatic search, so nobody has checked it yet.",
+   "about": "A team from Azerbaijan that ran a one-night cash tournament, streamed live.",
    "members": "",
-   "trust": "UNPROVEN",
-   "why": [
-    "Last seen streaming on 1 Jan 2027",
-    "Nobody has checked whether winners are really paid, so ask past winners before you pay"
-   ],
    "contacts": [
     {
-     "label": "Discord",
-     "url": "https://discord.gg/pubgmid"
+     "label": "Phone: +994 77 112 70 03, shown on the poster",
+     "url": "tel:+994771127003"
     },
     {
-     "label": "Instagram",
-     "url": "https://instagram.com/pubgmobile.esports.id"
-    },
-    {
-     "label": "Facebook",
-     "url": "https://www.facebook.com/pubgmesportid"
-    },
-    {
-     "label": "YouTube: pubgmobileofficialindonesia",
-     "url": "https://www.youtube.com/@pubgmobileofficialindonesia"
+     "label": "TikTok: f3besports",
+     "url": "https://www.tiktok.com/@f3besports"
     }
    ],
+   "trust": "UNPROVEN",
+   "why": [
+    "One tournament seen so far, on 8 December 2026",
+    "The poster gave the prize, the entry, the maps and a phone number",
+    "The TikTok page has about 3,150 followers and no new post since 6 December 2026",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
    "logo": "",
-   "lang": "id",
-   "youtube": "pubgmobileofficialindonesia",
-   "added": "2027-01-01",
-   "seen": "2027-01-01"
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
   }
  ],
  "safety": [
