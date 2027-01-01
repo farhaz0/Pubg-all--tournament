@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T00:00Z",
+ "checked": "2027-01-01T01:01Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -27802,6 +27802,100 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "freakgod-next",
+   "name": "Freak Fam TDM tournament, next one",
+   "org": "freakgod-tdm",
+   "orgName": "Freak Fam TDM (Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Next prize not stated. The October 2026 poster showed a 50K prize pool, most likely Nepali rupees, and did not say if it is cash",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://wa.me/447349119557",
+   "page": "https://www.tiktok.com/@freakgod01/video/7693027494059969844",
+   "about": "No new date is announced. The October cup had 64 places, 1v1 TDM, and was played at 9:00 PM Nepal time (8:45 PM Indian time). The places open live on TikTok, so follow the page or ask on WhatsApp for the next date. The poster also shows a payment number, so expect an entry fee and ask how much it is. Ask first whether a player from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "lpm-next",
+   "name": "Liga Professional Mauritius, next season",
+   "org": "lpm-mauritius",
+   "orgName": "Liga Professional Mauritius",
+   "regions": [
+    "Africa"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Next prize not stated. Season 5 listed 25,000 Mauritian rupees (about 535 US dollars): 20,000, 3,500 and 1,500 for the top three. The poster did not say if it is cash",
+   "fee": null,
+   "feeText": "Season 5 was 500 Mauritian rupees per team",
+   "register": "https://wa.me/23058237442",
+   "page": "https://www.tiktok.com/@jfkbulu/video/7688769952429559047",
+   "about": "Season 5 is over and no new date is announced. It had 64 teams with up to five players each, played online on weekends from 10 October to the final on 1 November 2026. Message on WhatsApp to ask about the next season. Ask first whether a player from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -38361,8 +38455,72 @@
    "trust": "UNPROVEN",
    "why": [
     "A 5,000 Nepali rupee squad cup was streamed on 30 December 2026",
-    "A 1v1 TDM cup was also announced for the end of December",
+    "TDM and custom cups were also posted in October, November and December 2026",
     "The TikTok page has about 18,000 followers and the YouTube channel about 3,900",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "freakgod-tdm",
+   "name": "Freak Fam TDM (Nepal)",
+   "regions": [
+    "Nepal"
+   ],
+   "about": "FreakGod, a Nepali TikTok streamer, runs 1v1 TDM cups that are played live at night.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp +44 7349 119557, shown on the October poster",
+     "url": "https://wa.me/447349119557"
+    },
+    {
+     "label": "TikTok: freakgod01",
+     "url": "https://www.tiktok.com/@freakgod01"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The October 2026 cup was posted round by round, from four groups to the quarter finals",
+    "A second cup, the WOA x AD Nepal TDM ranking, opened in November 2026",
+    "The TikTok page has about 14,800 followers",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "lpm-mauritius",
+   "name": "Liga Professional Mauritius",
+   "regions": [
+    "Africa"
+   ],
+   "about": "A squad league in Mauritius, run by Akumo, Bulu and Mathieu. They speak French, Creole and English.",
+   "members": "",
+   "contacts": [
+    {
+     "label": "WhatsApp +230 5823 7442, shown on the poster",
+     "url": "https://wa.me/23058237442"
+    },
+    {
+     "label": "WhatsApp +230 5928 7742",
+     "url": "https://wa.me/23059287742"
+    },
+    {
+     "label": "TikTok: jfkbulu, the founder",
+     "url": "https://www.tiktok.com/@jfkbulu"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "The September 2026 poster was for season 5",
+    "The poster gave the prize for each place, the entry fee and a full list of match dates",
+    "Since November the founder has posted mostly about another game, so ask if season 6 is planned",
     "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
    ],
    "logo": "",
