@@ -1,5 +1,23 @@
 [
  {
+  "id": "nevermore-2jan",
+  "date": "2027-01-01",
+  "title": "Tomorrow: 4v4 cup in the Balkans",
+  "text": "Never More clan gives 5,000 UC for first place and 2,500 UC for second. Groups play on 2 January and the final is on 3 January. Sign up on their Discord. Your four players need the same clan tag.",
+  "event": "never-more-bootcamp",
+  "org": "never-more",
+  "link": ""
+ },
+ {
+  "id": "japan-1jan",
+  "date": "2027-01-01",
+  "title": "New: prize rooms in Japan",
+  "text": "WisTeria Village opens a free prize room every third Sunday, and the next one should be on 17 January. Many rooms in Japan use the Korea and Japan version of the game, so ask before the day.",
+  "event": "wisteria-pmwc-47",
+  "org": "wisteria",
+  "link": ""
+ },
+ {
   "id": "shamssi-1jan",
   "date": "2027-01-01",
   "title": "New: free solo rooms in the Middle East",
