@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T06:51Z",
+ "checked": "2027-01-01T07:01Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -28001,6 +28001,53 @@
     "stages",
     "sched"
    ]
+  },
+  {
+   "id": "shamssi-rooms",
+   "name": "Shamssi solo rooms, next night",
+   "org": "shamssi",
+   "orgName": "Shamssi (8Shamssi)",
+   "regions": [
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "UC, not cash. On 28 December each of the ten winners was promised 325 UC",
+   "fee": null,
+   "feeText": "Free, no sign-up",
+   "register": "https://www.tiktok.com/@8shamssi",
+   "page": "https://www.tiktok.com/@8shamssi/video/7723655449194564897",
+   "about": "Ten solo rooms in one evening, with one winner in each. The next date is not announced. On the night you open his live stream on Kick or TikTok, take the room number from the screen and join. The last one started at 6:00 PM in Syria, which is 8:30 PM Indian time.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
   }
  ],
  "orgs": [
@@ -38660,6 +38707,48 @@
    ],
    "logo": "",
    "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "shamssi",
+   "name": "Shamssi (8Shamssi)",
+   "regions": [
+    "Middle East"
+   ],
+   "about": "Arabic streamer who opens free solo rooms on his live stream. His posts are aimed at Syria, Jordan and Egypt.",
+   "members": "1,340 TikTok followers",
+   "contacts": [
+    {
+     "label": "WhatsApp group: 8ShamssiFanz",
+     "url": "https://chat.whatsapp.com/BRdnyKpdOMtJmkhkTnxma0"
+    },
+    {
+     "label": "TikTok: 8shamssi",
+     "url": "https://www.tiktok.com/@8shamssi"
+    },
+    {
+     "label": "Kick, live stream",
+     "url": "https://kick.com/8shamssi"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/tpswr6fBG"
+    },
+    {
+     "label": "Instagram: 8shamssi",
+     "url": "https://www.instagram.com/8shamssi/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "One room night seen so far, on 28 December 2026. His poster gave the date, the time and the prize for each room",
+    "The prize is UC, not money",
+    "His YouTube also advertises sites that promise free UC with one click. Stay away from those, and never give anyone your game password",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ar",
    "youtube": "",
    "added": "2027-01-01"
   }
