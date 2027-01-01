@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T09:03Z",
+ "checked": "2027-01-01T09:57Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -24862,7 +24862,7 @@
     "Uzbekistan",
     "Central Asia"
    ],
-   "start": "2026-12-29",
+   "start": "2027-01-01",
    "end": "",
    "regEnd": "",
    "ongoing": true,
@@ -24879,13 +24879,13 @@
    },
    "feeText": "7,000 sum for a quarter-final slot, or 20,000 sum to start in the semi-final",
    "register": "https://t.me/regnum_staf",
-   "page": "https://t.me/REGNUM_SCRIMS/1484",
-   "about": "18 teams in a room and the top three go on. Rooms tonight at 8:30 PM and 11:30 PM Indian time. The final date is not posted yet. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/REGNUM_SCRIMS/1513",
+   "about": "18 teams in a room and the top three go on. Rooms tonight, 1 January, at 8:30 PM and 11:30 PM Indian time. This afternoon they still had slots for both. The final date is not posted. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [
     {
-     "d": "2026-12-29",
+     "d": "2027-01-01",
      "e": "",
      "n": "Quarter-finals and semi-finals"
     }
@@ -24898,29 +24898,29 @@
     "zone": "Asia/Tashkent",
     "on": "daily"
    },
-   "at": 1798556400000,
+   "at": 1798826400000,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
+    "at",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
-    "stages",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
     "sched",
-    "at"
+    "stages",
+    "start"
    ]
   },
   {
@@ -28180,6 +28180,58 @@
    "register": "https://www.youtube.com/@%E3%81%BE%E3%81%95%E6%B1%9A%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB/streams",
    "page": "https://www.youtube.com/watch?v=cM33vQVDN2I",
    "about": "The next date is not announced. In December it was two games at 6:30 PM Indian time, for duos, and solo players could join too. He explains the rules on the stream. Ask him which version of the game the room uses, because many rooms in Japan do not take global accounts.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "pmmse-s5",
+   "name": "PMMSE season 5, global open",
+   "org": "pmmse",
+   "orgName": "PMMSE, Myanmar Star Esport",
+   "regions": [
+    "Myanmar",
+    "Southeast Asia",
+    "Asia"
+   ],
+   "start": "2027-02-01",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": null,
+   "prizeText": "Cash, 800,000 Myanmar kyat. First 400,000, second 200,000, third 120,000, fourth 80,000",
+   "fee": {
+    "a": 2,
+    "c": "USD"
+   },
+   "feeText": "$2 a team from abroad, 10,000 kyat for teams in Myanmar",
+   "register": "https://t.me/mayyoonmimiaung",
+   "page": "https://t.me/MyanmarStarEsport/3680",
+   "about": "Open to teams from every country, and registration opened on 1 January. It starts on 1 February. The start time, the last day and the closing date for teams are not stated. At the official rate the full prize is about $380 (₹35,700), but the kyat is often worth much less in real life. So ask how they pay winners outside Myanmar before you send the $2. To register you send your team name and logo.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -35808,7 +35860,7 @@
     "Southeast Asia",
     "Asia"
    ],
-   "about": "Free squad tournaments with cash prizes, a new season every few weeks.",
+   "about": "Squad tournaments with cash prizes, a new season every few weeks. Season 4 was free, season 5 has a small entry fee.",
    "members": "2,240 on the Telegram channel",
    "contacts": [
     {
