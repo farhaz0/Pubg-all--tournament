@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T12:41Z",
+ "checked": "2027-01-01T13:56Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -23854,13 +23854,13 @@
    },
    "prizeText": "Cash. The split is not stated",
    "fee": {
-    "a": 100,
+    "a": 300,
     "c": "RUB"
    },
-   "feeText": "for a VIP slot in the first round. Free slots need the sponsor links",
+   "feeText": "for a VIP slot in the quarter-final on 1 January",
    "register": "https://t.me/tournament_by_s",
-   "page": "https://t.me/DERSKAYA03",
-   "about": "The top 7 of each first-round group and the top 3 of each later group go on. Tonight is the last chance to enter the first round. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/DERSKAYA03/1740",
+   "about": "The first round is over. On 1 January they still sold places straight into the quarter-final at 11:30 PM Indian time, where the top 3 teams go on. Write to kulimdewi on Telegram. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [
@@ -23892,26 +23892,26 @@
    ],
    "sched": null,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
+    "sched",
     "stages",
-    "sched"
+    "start"
    ]
   },
   {
@@ -28361,6 +28361,172 @@
     "stages",
     "sched",
     "about"
+   ]
+  },
+  {
+   "id": "marwa-next",
+   "name": "Marwa $500 TDM cup, ask for the next one",
+   "org": "marwa-tdm",
+   "orgName": "Marwa Tournament (Saudi Arabia)",
+   "regions": [
+    "Middle East"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 500,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash, for the cup on 2 January. The split is not stated",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://t.me/marwa_gmaing",
+   "page": "https://t.me/marwa_gmaing/254",
+   "about": "One against one. The cup on 2 January starts at 8 PM Saudi time, 10:30 PM in India, and its eight places are already taken. You can watch it and ask how to get into the next one. The November cup was for pairs and had 32 teams. Marwa says a bigger cup follows if this stream reaches 4,000 viewers. Ask first whether players from your country can join.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched"
+   ]
+  },
+  {
+   "id": "limitless-3jan",
+   "name": "LIMITLESS VIP final, 3 January",
+   "org": "limitless",
+   "orgName": "LIMITLESS",
+   "regions": [
+    "Russia",
+    "Europe",
+    "Central Asia"
+   ],
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 120,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Cash. The split is not stated",
+   "fee": {
+    "a": 12,
+    "c": "USD"
+   },
+   "feeText": "per team for a VIP slot, or 1,000 roubles",
+   "register": "https://t.me/ups_Lina",
+   "page": "https://t.me/Limitless_pubgm/14963",
+   "about": "One evening, straight to the final. It starts at 21:00. The post names no time zone, so I took Moscow time, which is 11:30 PM in India. Write to ups_Lina or neMeow on Telegram for a slot. Their last two finals paid three teams each, by their own posts. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1798999200000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "bee-free-7jan",
+   "name": "BEE free cup, 7 January",
+   "org": "bee-iq",
+   "orgName": "BEE Muharba (Iraq)",
+   "regions": [
+    "Iraq",
+    "Middle East"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 1,
+   "prize": {
+    "a": 20,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "$20 in cash by their post. First place gets $10, and second and third get a free place in another cup",
+   "fee": {
+    "a": 0,
+    "c": "USD"
+   },
+   "feeText": "Free",
+   "register": "https://t.me/Fighting_BEEbot",
+   "page": "https://t.me/FinalBee_MUHARBA/39479",
+   "about": "Squad cup on Thursday at 9:00. I took 9 PM Iraq time, which is 11:30 PM in India. To enter, send your team tag and logo to their Telegram bot. Ask first whether a team from your country can join.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1799344800000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
    ]
   }
  ],
@@ -39146,6 +39312,45 @@
    ],
    "logo": "",
    "lang": "en",
+   "youtube": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "marwa-tdm",
+   "name": "Marwa Tournament (Saudi Arabia)",
+   "regions": [
+    "Middle East"
+   ],
+   "about": "Saudi streamer who runs knockout TDM cups on a live stream, about once or twice a month.",
+   "members": "53,500 TikTok followers",
+   "contacts": [
+    {
+     "label": "Telegram channel",
+     "url": "https://t.me/marwa_gmaing"
+    },
+    {
+     "label": "TikTok: iMarrwwa",
+     "url": "https://www.tiktok.com/@.mrr905"
+    },
+    {
+     "label": "Instagram: marwa_q65",
+     "url": "https://www.instagram.com/marwa_q65/"
+    },
+    {
+     "label": "Website with all links",
+     "url": "https://xxmarwa.carrd.co/"
+    }
+   ],
+   "trust": "UNPROVEN",
+   "why": [
+    "Cup posters are public for October, November 2026 and January 2027",
+    "The same player names come back from cup to cup",
+    "The Telegram channel names the organiser and commentator for each cup",
+    "I found no public entry form, so you have to ask",
+    "I cannot see whether winners were actually paid, so start with the smallest entry and ask past winners"
+   ],
+   "logo": "",
+   "lang": "ar",
    "youtube": "",
    "added": "2027-01-01"
   }

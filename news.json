@@ -1,5 +1,14 @@
 [
  {
+  "id": "jan1-eve",
+  "date": "2027-01-01",
+  "title": "New: a $120 final on Sunday and a free cup",
+  "text": "LIMITLESS plays a $120 final on Sunday 3 January at 11:30 PM Indian time, $12 a team. BEE from Iraq has a free cup on Thursday 7 January with $20. Also new: Marwa from Saudi Arabia, who runs $500 TDM cups.",
+  "event": "limitless-3jan",
+  "org": "limitless",
+  "link": ""
+ },
+ {
   "id": "bigplay-jan",
   "date": "2027-01-01",
   "title": "BIGPLAY: the plan for January",
