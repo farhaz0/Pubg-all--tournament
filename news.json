@@ -1,5 +1,14 @@
 [
  {
+  "id": "bounty-1jan",
+  "date": "2027-01-01",
+  "title": "Tonight: three free UC rooms",
+  "text": "Bounty Company opens two squad rooms at 9:35 PM and 10:20 PM and a solo room at 11:05 PM Indian time. The solo winner is promised 1,800 UC. The room ID comes in their Telegram channel five minutes before. Record your match.",
+  "event": "bounty-1jan",
+  "org": "bounty",
+  "link": ""
+ },
+ {
   "id": "pmmse5-1jan",
   "date": "2027-01-01",
   "title": "Registration open: PMMSE season 5",
