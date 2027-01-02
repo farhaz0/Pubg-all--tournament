@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T20:00Z",
+ "checked": "2027-01-02T20:42Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -28613,6 +28613,120 @@
    ]
   },
   {
+   "id": "bigplay-bpl-158-s17-pubg-mobile",
+   "name": "BPL#158 S17: PUBG Mobile",
+   "org": "bigplay",
+   "orgName": "BIGPLAY",
+   "regions": [
+    "Worldwide",
+    "Russia"
+   ],
+   "start": "2027-01-08",
+   "end": "",
+   "regEnd": "",
+   "ongoing": false,
+   "days": 0,
+   "prize": {
+    "a": 200,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "Advertised prize; payout not independently confirmed.",
+   "fee": null,
+   "feeText": "Not stated on public listing; check before entering.",
+   "register": "https://bigplay.gg/en/esports-mobile-tournaments/bpl-158-s17-pubg-mobile",
+   "page": "https://bigplay.gg/en/esports-mobile-tournaments/bpl-158-s17-pubg-mobile",
+   "about": "Organizer lists registration as active. Starts 08 Jan, 08:30 PM IST. Closing date, end date, entry requirements and available slots are not stated on the listing; check the event details.",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "at": 1799420400000,
+   "keep": [
+    "name",
+    "org",
+    "orgName",
+    "regions",
+    "start",
+    "end",
+    "regEnd",
+    "ongoing",
+    "days",
+    "prize",
+    "prizeText",
+    "fee",
+    "feeText",
+    "register",
+    "page",
+    "about",
+    "results",
+    "logo",
+    "stages",
+    "sched",
+    "at"
+   ]
+  },
+  {
+   "id": "auto-çukur_mvp",
+   "name": "МОЙ ПЕРВЫЙ ТУРНИР В PUBG MOBILE! ПРИЗОВОЙ ФОНД $100",
+   "org": "auto-çukur_mvp",
+   "orgName": "çukur gaming ",
+   "regions": [
+    "Worldwide"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 100.0,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.youtube.com/@çukur_mvp",
+   "page": "https://www.youtube.com/watch?v=ut34noms8bc",
+   "about": "Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\n",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "seen": "2027-01-03"
+  },
+  {
+   "id": "auto-NIKLOSTDM",
+   "name": "KAZAKHSTAN TAKES 1ST PLACE FOR THE 2ND TIME IN A $3000 PRIZE POOL TOURNAMENT",
+   "org": "auto-NIKLOSTDM",
+   "orgName": "NIKLOS SHORTS ",
+   "regions": [
+    "Worldwide"
+   ],
+   "start": "",
+   "end": "",
+   "regEnd": "",
+   "ongoing": true,
+   "days": 0,
+   "prize": {
+    "a": 3000.0,
+    "c": "USD",
+    "k": "total"
+   },
+   "prizeText": "",
+   "fee": null,
+   "feeText": "Not stated",
+   "register": "https://www.youtube.com/@NIKLOSTDM",
+   "page": "https://www.youtube.com/watch?v=_r7iZ-vXf3I",
+   "about": "Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\n",
+   "results": [],
+   "logo": "",
+   "stages": [],
+   "sched": null,
+   "seen": "2027-01-03"
+  },
+  {
    "id": "sspreg-mxfiik6h6h0a5",
    "name": "Envy Showdown",
    "org": "sspreg",
@@ -28624,7 +28738,7 @@
    ],
    "start": "2027-01-06",
    "end": "2027-01-09",
-   "regEnd": "2027-01-03",
+   "regEnd": "2027-01-04",
    "ongoing": false,
    "days": 4,
    "prize": {
@@ -28644,7 +28758,7 @@
    "logo": "",
    "stages": [],
    "sched": null,
-   "about": "Starts 6 January, 12:00 PM Indian time. Registration closes 3 January, 5:30 AM. 17 of 32 slots are free. Prizes: 1st-PKR 5000 2nd - PKR 3000 3RD - PKR 2000. You need a team login on the site. Ask if a team from your country can join before you pay.",
+   "about": "Starts 6 January, 12:00 PM Indian time. Registration closes 4 January, 6:30 AM. 17 of 32 slots are free. Prizes: 1st-PKR 5000 2nd - PKR 3000 3RD - PKR 2000. You need a team login on the site. Ask if a team from your country can join before you pay.",
    "keep": [
     "name",
     "org",
@@ -28722,60 +28836,6 @@
     "stages",
     "sched",
     "about"
-   ]
-  },
-  {
-   "id": "bigplay-bpl-158-s17-pubg-mobile",
-   "name": "BPL#158 S17: PUBG Mobile",
-   "org": "bigplay",
-   "orgName": "BIGPLAY",
-   "regions": [
-    "Worldwide",
-    "Russia"
-   ],
-   "start": "2027-01-08",
-   "end": "",
-   "regEnd": "",
-   "ongoing": false,
-   "days": 0,
-   "prize": {
-    "a": 200,
-    "c": "USD",
-    "k": "total"
-   },
-   "prizeText": "Advertised prize; payout not independently confirmed.",
-   "fee": null,
-   "feeText": "Not stated on public listing; check before entering.",
-   "register": "https://bigplay.gg/en/esports-mobile-tournaments/bpl-158-s17-pubg-mobile",
-   "page": "https://bigplay.gg/en/esports-mobile-tournaments/bpl-158-s17-pubg-mobile",
-   "about": "Organizer lists registration as active. Starts 08 Jan, 08:30 PM IST. Closing date, end date, entry requirements and available slots are not stated on the listing; check the event details.",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "at": 1799420400000,
-   "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
-    "days",
-    "prize",
-    "prizeText",
-    "fee",
-    "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
-    "logo",
-    "stages",
-    "sched",
-    "at"
    ]
   }
  ],
@@ -39656,6 +39716,56 @@
    "youtube": "i4.TORNADO",
    "added": "2027-01-02",
    "seen": "2027-01-02"
+  },
+  {
+   "id": "auto-çukur_mvp",
+   "name": "çukur gaming ",
+   "regions": [
+    "Worldwide"
+   ],
+   "about": "Streams PUBG Mobile matches. Found by an automatic search, so nobody has checked it yet.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Last seen streaming on 3 Jan 2027",
+    "Nobody has checked whether winners are really paid, so ask past winners before you pay"
+   ],
+   "contacts": [
+    {
+     "label": "YouTube: çukur_mvp",
+     "url": "https://www.youtube.com/@çukur_mvp"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "çukur_mvp",
+   "added": "2027-01-03",
+   "seen": "2027-01-03"
+  },
+  {
+   "id": "auto-NIKLOSTDM",
+   "name": "NIKLOS SHORTS ",
+   "regions": [
+    "Worldwide"
+   ],
+   "about": "Streams PUBG Mobile matches. Found by an automatic search, so nobody has checked it yet.",
+   "members": "",
+   "trust": "UNPROVEN",
+   "why": [
+    "Last seen streaming on 3 Jan 2027",
+    "Nobody has checked whether winners are really paid, so ask past winners before you pay"
+   ],
+   "contacts": [
+    {
+     "label": "YouTube: NIKLOSTDM",
+     "url": "https://www.youtube.com/@NIKLOSTDM"
+    }
+   ],
+   "logo": "",
+   "lang": "en",
+   "youtube": "NIKLOSTDM",
+   "added": "2027-01-03",
+   "seen": "2027-01-03"
   }
  ],
  "safety": [
