@@ -145,7 +145,7 @@ def read(video, about, links, rates, today):
     text = video['title'] + '\n' + plain
     if not GAME.search(video['title'] + '\n' + about) or OFFICIAL.search(video['title']) or 'pubgmobileofficial' in video['handle'].lower() or INDIA.search(text): return None
     if re.search(r'bgm[il1]\b|free ?fire', plain, re.I): return None
-    if re.search(r'pubg ?:? ?pc\b|battlegrounds plus|(only|sirf) pc\b', text, re.I): return None  # The computer game.
+    if re.search(r'pubg ?:? ?(pc|battlegrounds)\b|battlegrounds plus|(only|sirf) pc\b', text, re.I): return None  # The computer game.
     where = place(text)
     money = prize(video['title'], where and where[1]) or prize(plain, where and where[1])
     if not money or money['c'] not in rates: return None
@@ -302,8 +302,12 @@ def main(count, start=None):
     except (Refused, OSError, ValueError, KeyError, TypeError) as error: print('SSP could not be read:', error)
     try: bgmi(today, now)
     except (Refused, OSError, ValueError, KeyError, TypeError) as error: print('Unstop could not be read:', error)
+    # Additional public organizer pages; independent of the YouTube pass.
+    from public_sources import refresh
+    extra = refresh(data, now)
+    print(extra, 'new public-source events', flush=True)
     prune(data, today)
-    if searched: data['checked'] = now.strftime('%Y-%m-%dT%H:%MZ')
+    if searched or extra: data['checked'] = now.strftime('%Y-%m-%dT%H:%MZ')
     with open('data.json', 'w', encoding='utf-8') as f: json.dump(data, f, ensure_ascii=False, indent=1)
     print(searched, 'searches,', added, 'matches with a prize')
 

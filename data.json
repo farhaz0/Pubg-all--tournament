@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T08:28Z",
+ "checked": "2027-01-02T11:25Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -18417,7 +18417,7 @@
    ],
    "start": "2027-01-17",
    "end": "2027-01-17",
-   "regEnd": "",
+   "regEnd": "2027-01-17",
    "ongoing": false,
    "days": 1,
    "prize": {
@@ -18429,8 +18429,8 @@
    "fee": null,
    "feeText": "Not stated, ask on Discord",
    "register": "https://www.gt2.gg/schedule?date=2027-01-17&month=1&year=2027",
-   "page": "",
-   "about": "100 dollars for first and 50 for second. Up to 32 squads, 4 matches. Registration closes at 3:00 PM Indian time on the same day.",
+   "page": "https://www.gt2.gg/schedule?date=2027-01-17&month=1&year=2027",
+   "about": "PUBG Mobile squad event. Starts 4:30 PM IST on 17 January; registration closes 3:00 PM IST that day. Advertised $150 prize pool: $100 first, $50 second. Up to 32 squads, four matches. Check official schedule for eligibility and fees. Payout not independently confirmed.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -28500,36 +28500,6 @@
    "register": "https://www.youtube.com/@i4.TORNADO",
    "page": "https://www.youtube.com/watch?v=9_SIrJgrHb0",
    "about": "Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\n🔥 10 LAKH KA MUQABLA START! 🔥\nPUBG MOBILE UNIVERSITY TOURNAMENT LIVE 🏆\n\nWelcome to the BIGGEST University Tournament of Pakistan! 10 Lakh Prize Pool on the line and the battle starts NOW!\n\n⚡ Watch the best university squads fight for the ultimate glory - LIVE\n💰 Prize Pool: 10,00,000 PKR\n🎮 Game: PUBG MOBILE\n🏫 Tournament: Official University Championship\n\n🔴 LIVE NOW - Don't miss a single moment!\n👉 Support your favourite team in the chat\n👉 Like, Share & Subscribe for all matches\n\n📢 Who will take the 10 LAKH? Comment your prediction!\n\nFollow for more updates:\nSubscribe and press the Bell Icon 🔔",
-   "results": [],
-   "logo": "",
-   "stages": [],
-   "sched": null,
-   "seen": "2027-01-02"
-  },
-  {
-   "id": "auto-GT2website",
-   "name": "PUBG: BATTLEGROUNDS LIVE | GT2.GG Season 4 – Series 1 | Squad | $350 Prize Pool",
-   "org": "auto-GT2website",
-   "orgName": "GT2",
-   "regions": [
-    "Middle East"
-   ],
-   "start": "",
-   "end": "",
-   "regEnd": "",
-   "ongoing": true,
-   "days": 0,
-   "prize": {
-    "a": 350.0,
-    "c": "USD",
-    "k": "total"
-   },
-   "prizeText": "",
-   "fee": null,
-   "feeText": "Not stated",
-   "register": "https://www.youtube.com/@GT2website",
-   "page": "https://www.youtube.com/watch?v=NKoWJC4TrKo",
-   "about": "Streamed on YouTube this week. This round may be over already, so ask when the next one starts and if there is a slot.\n\nWatch the GT2.GG Season 4 opener live as PUBG squads compete for a $350 prize pool. Follow Group A and Group B back to back on this same broadcast.\n\nSunday, December 27, 2026\n3:00 PM Dubai (UTC+4) • 11:00 AM UTC\n\nSquad · Esports Mode · Up to 32 teams\nMap order: Erangel → Miramar → Taego → Erangel\n\nOfficial schedule and tournament details\nhttps://www.gt2.gg/schedule?year=2026...",
    "results": [],
    "logo": "",
    "stages": [],
@@ -39630,31 +39600,6 @@
    "logo": "",
    "lang": "ur",
    "youtube": "i4.TORNADO",
-   "added": "2027-01-02",
-   "seen": "2027-01-02"
-  },
-  {
-   "id": "auto-GT2website",
-   "name": "GT2",
-   "regions": [
-    "Middle East"
-   ],
-   "about": "Streams PUBG Mobile matches. Found by an automatic search, so nobody has checked it yet.",
-   "members": "",
-   "trust": "UNPROVEN",
-   "why": [
-    "Last seen streaming on 2 Jan 2027",
-    "Nobody has checked whether winners are really paid, so ask past winners before you pay"
-   ],
-   "contacts": [
-    {
-     "label": "YouTube: GT2website",
-     "url": "https://www.youtube.com/@GT2website"
-    }
-   ],
-   "logo": "",
-   "lang": "ar",
-   "youtube": "GT2website",
    "added": "2027-01-02",
    "seen": "2027-01-02"
   }
