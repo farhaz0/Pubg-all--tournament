@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T06:07Z",
+ "checked": "2027-01-02T07:54Z",
  "events": [
   {
    "id": "tme65a2dwgiyfjzj4lygtq2v",
@@ -24792,14 +24792,14 @@
   },
   {
    "id": "sxb-233",
-   "name": "SXB Scrims season 233",
+   "name": "SXB Scrims, seasons 233 and 234",
    "org": "sxb-uz",
    "orgName": "SXB Scrims (Uzbekistan)",
    "regions": [
     "Uzbekistan",
     "Central Asia"
    ],
-   "start": "2026-12-29",
+   "start": "2027-01-02",
    "end": "",
    "regEnd": "",
    "ongoing": true,
@@ -24809,22 +24809,22 @@
     "c": "UZS",
     "k": "total"
    },
-   "prizeText": "Paid in Uzbek sum. The split is not stated",
+   "prizeText": "400,000 Uzbek sum cash for each season. The split is not stated",
    "fee": {
     "a": 6000,
     "c": "UZS"
    },
-   "feeText": "6,000 sum or 50 roubles for a VIP semi-final slot",
+   "feeText": "6,000 sum or 50 roubles for a season 234 VIP semi-final slot; 30,000 sum or 215 roubles for the season 233 final",
    "register": "https://t.me/MIKKIY1",
-   "page": "https://t.me/SXB_SCRIM/35119",
-   "about": "18 teams in a room. Semi-final rooms tonight at 8:30 PM and 11:30 PM Indian time. The season 232 final is also tonight at 11:30 PM, and a VIP place in it is 30,000 sum. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/SXB_SCRIM/35261",
+   "about": "18 teams in a room. On 2 January: season 234 semi-finals at 8:30 PM and 11:30 PM Indian time, and the season 233 final at 11:30 PM. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [
     {
-     "d": "2026-12-29",
+     "d": "2027-01-02",
      "e": "",
-     "n": "Semi-finals"
+     "n": "Season 233 final, season 234 semi-finals"
     }
    ],
    "sched": {
@@ -24835,29 +24835,29 @@
     "zone": "Asia/Tashkent",
     "on": "daily"
    },
-   "at": 1798556400000,
+   "at": 1798912800000,
    "keep": [
-    "name",
-    "org",
-    "orgName",
-    "regions",
-    "start",
-    "end",
-    "regEnd",
-    "ongoing",
+    "about",
+    "at",
     "days",
-    "prize",
-    "prizeText",
+    "end",
     "fee",
     "feeText",
-    "register",
-    "page",
-    "about",
-    "results",
     "logo",
-    "stages",
+    "name",
+    "ongoing",
+    "org",
+    "orgName",
+    "page",
+    "prize",
+    "prizeText",
+    "regEnd",
+    "regions",
+    "register",
+    "results",
     "sched",
-    "at"
+    "stages",
+    "start"
    ]
   },
   {
@@ -25729,7 +25729,7 @@
     "Central Asia",
     "Uzbekistan"
    ],
-   "start": "",
+   "start": "2027-01-02",
    "end": "",
    "regEnd": "",
    "ongoing": true,
@@ -25746,8 +25746,8 @@
    },
    "feeText": "6,000 som or 45 roubles for a semi-final slot",
    "register": "https://t.me/WOXA_pm",
-   "page": "https://t.me/WOXA_SCRIMS1/9850",
-   "about": "Two semi-finals an evening, and the top three teams of each go to the final. A final is today, 1 January, at 11:30 PM Indian time, and a place straight in the final costs 30,000 som or 210 roubles. When one ends, the next usually starts within days. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/WOXA_SCRIMS1/9877",
+   "about": "Two semi-finals an evening, and the top three teams of each go to the final. Semi-finals are on 2 January at 8:30 PM and 11:30 PM Indian time. One of their posts gives 4 January for a final, so ask which final your slot is for. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -25761,6 +25761,7 @@
    },
    "keep": [
     "about",
+    "at",
     "days",
     "end",
     "fee",
@@ -25780,7 +25781,8 @@
     "sched",
     "stages",
     "start"
-   ]
+   ],
+   "at": 1798912800000
   },
   {
    "id": "woxa-150",
@@ -25791,8 +25793,8 @@
     "Central Asia",
     "Uzbekistan"
    ],
-   "start": "2027-01-01",
-   "end": "2027-01-01",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
    "regEnd": "",
    "ongoing": true,
    "days": 1,
@@ -25808,8 +25810,8 @@
    },
    "feeText": "13,000 som or 90 roubles per team",
    "register": "https://t.me/WOXA_pm",
-   "page": "https://t.me/WOXA_SCRIMS1/9851",
-   "about": "Straight to a final, no qualifiers. The next one is today, 1 January, at 2:30 PM Indian time. They run one every few days, so ask for the date after that. Ask first whether a team from your country can join, and pay only after they say yes.",
+   "page": "https://t.me/WOXA_SCRIMS1/9878",
+   "about": "Straight to a final, no qualifiers. The next one is on 2 January at 2:30 PM Indian time. They run one every few days, so ask for the date after that. Ask first whether a team from your country can join, and pay only after they say yes.",
    "results": [],
    "logo": "",
    "stages": [],
@@ -25837,7 +25839,7 @@
     "stages",
     "start"
    ],
-   "at": 1798794000000
+   "at": 1798880400000
   },
   {
    "id": "persian-elite",
